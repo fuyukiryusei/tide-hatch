@@ -1,0 +1,2702 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+<Item class="Workspace" referent="RBX14">
+<Properties>
+<string name="Name">Workspace</string>
+</Properties>
+</Item>
+<Item class="Lighting" referent="RBX15">
+<Properties>
+<string name="Name">Lighting</string>
+</Properties>
+</Item>
+<Item class="ReplicatedStorage" referent="RBX9">
+<Properties>
+<string name="Name">ReplicatedStorage</string>
+</Properties>
+<Item class="ModuleScript" referent="RBX7">
+<Properties>
+<string name="Name">Config</string>
+<ProtectedString name="Source"><![CDATA[-- Tide Hatch shared config. Server and client both require this module.
+
+local Config = {}
+
+Config.SurfaceY = 46
+Config.Width = 148
+Config.ZoneLength = 176
+Config.ZoneGap = 28
+Config.StartZ = 24
+Config.MaxLevel = 25
+Config.InventoryCap = 160
+Config.BaseSwim = 42
+Config.BaseMagnet = 9
+Config.DataStoreName = "TideHatch_v1"
+
+Config.Rarities = {
+	Common = { rank = 1, color = { 197, 213, 220 } },
+	Rare = { rank = 2, color = { 90, 196, 255 } },
+	Epic = { rank = 3, color = { 255, 140, 90 } },
+	Legendary = { rank = 4, color = { 255, 196, 70 } },
+	Mythic = { rank = 5, color = { 255, 96, 140 } },
+	Secret = { rank = 6, color = { 190, 255, 220 } },
+}
+
+local function pet(id, name, rarity, weight, mult, speed, magnet, kind, color)
+	return {
+		id = id,
+		name = name,
+		rarity = rarity,
+		weight = weight,
+		mult = mult,
+		speed = speed,
+		magnet = magnet,
+		kind = kind,
+		color = color,
+	}
+end
+
+Config.Eggs = {
+	{
+		id = "bubble",
+		name = "Bubble Egg",
+		cost = 45,
+		zone = "sunlagoon",
+		color = { 236, 248, 255 },
+		band = { 255, 176, 120 },
+		pets = {
+			pet("pebblefin", "Pebblefin", "Common", 50, 0.12, 1, 1, "fish", { 110, 196, 184 }),
+			pet("bubbleskip", "Bubble Skip", "Common", 28, 0.22, 2, 2, "fish", { 255, 214, 120 }),
+			pet("driftjelly", "Drift Jelly", "Rare", 14, 0.48, 2, 4, "jelly", { 130, 214, 232 }),
+			pet("shellbit", "Shellbit", "Rare", 6, 0.75, 3, 3, "turtle", { 150, 204, 128 }),
+			pet("sunray", "Sunray", "Epic", 2, 1.35, 5, 6, "horse", { 255, 170, 80 }),
+		},
+	},
+	{
+		id = "coral",
+		name = "Coral Egg",
+		cost = 420,
+		zone = "coral",
+		color = { 255, 214, 206 },
+		band = { 255, 112, 96 },
+		pets = {
+			pet("reefglint", "Reefglint", "Common", 46, 0.38, 2, 2, "fish", { 255, 122, 110 }),
+			pet("anemone", "Anemone", "Common", 28, 0.55, 2, 3, "jelly", { 255, 156, 176 }),
+			pet("coralback", "Coralback", "Rare", 16, 0.95, 3, 4, "turtle", { 255, 146, 96 }),
+			pet("tidecat", "Tidecat", "Epic", 8, 1.9, 6, 6, "shark", { 86, 176, 196 }),
+			pet("queenconch", "Queen Conch", "Legendary", 2, 3.4, 7, 8, "turtle", { 255, 206, 150 }),
+		},
+	},
+	{
+		id = "kelp",
+		name = "Kelp Egg",
+		cost = 2800,
+		zone = "kelp",
+		color = { 214, 236, 196 },
+		band = { 72, 150, 90 },
+		pets = {
+			pet("kelpling", "Kelpling", "Common", 45, 0.85, 3, 3, "fish", { 78, 168, 96 }),
+			pet("lanternjelly", "Lantern Jelly", "Rare", 28, 1.45, 4, 6, "jelly", { 176, 230, 120 }),
+			pet("mossback", "Mossback", "Rare", 16, 1.9, 4, 5, "turtle", { 70, 132, 80 }),
+			pet("kelpshark", "Kelp Shark", "Epic", 8, 3.1, 7, 7, "shark", { 48, 96, 70 }),
+			pet("serpentide", "Serpentide", "Legendary", 3, 5.6, 9, 10, "dragon", { 120, 204, 140 }),
+		},
+	},
+	{
+		id = "abyss",
+		name = "Abyss Egg",
+		cost = 16000,
+		zone = "abyss",
+		color = { 186, 198, 230 },
+		band = { 70, 80, 140 },
+		pets = {
+			pet("inkling", "Inkling", "Rare", 48, 2.3, 4, 5, "fish", { 46, 64, 104 }),
+			pet("voidbell", "Voidbell", "Epic", 30, 4.1, 6, 8, "jelly", { 86, 96, 176 }),
+			pet("abyssnap", "Abyssnap", "Epic", 14, 5.6, 8, 8, "shark", { 32, 42, 78 }),
+			pet("trenchking", "Trench King", "Legendary", 7, 9.2, 10, 12, "turtle", { 64, 84, 130 }),
+			pet("eclipsedrake", "Eclipse Drake", "Mythic", 1, 16, 14, 16, "dragon", { 186, 84, 146 }),
+		},
+	},
+	{
+		id = "vent",
+		name = "Vent Egg",
+		cost = 85000,
+		zone = "vent",
+		color = { 255, 220, 190 },
+		band = { 255, 90, 50 },
+		pets = {
+			pet("cinderfry", "Cinderfry", "Epic", 50, 6.2, 7, 8, "fish", { 255, 124, 64 }),
+			pet("magmajelly", "Magma Jelly", "Epic", 28, 8.4, 8, 10, "jelly", { 255, 86, 52 }),
+			pet("lavaback", "Lavaback", "Legendary", 14, 12.5, 10, 12, "turtle", { 204, 64, 42 }),
+			pet("ventwyrm", "Vent Wyrm", "Mythic", 7, 21, 14, 16, "dragon", { 255, 164, 64 }),
+			pet("pearlgod", "Pearl God", "Secret", 1, 42, 18, 22, "horse", { 232, 255, 244 }),
+		},
+	},
+}
+
+Config.Zones = {
+	{
+		id = "sunlagoon",
+		name = "Sunlagoon",
+		floorY = 28,
+		unlock = 0,
+		pearl = 2,
+		pearls = 20,
+		egg = "bubble",
+		floorMat = "Sand",
+		accent = { 255, 196, 120 },
+		decor = "reef",
+	},
+	{
+		id = "coral",
+		name = "Coral Grove",
+		floorY = 18,
+		unlock = 550,
+		pearl = 8,
+		pearls = 18,
+		egg = "coral",
+		floorMat = "Sand",
+		accent = { 255, 112, 96 },
+		decor = "coral",
+	},
+	{
+		id = "kelp",
+		name = "Kelp Trench",
+		floorY = 8,
+		unlock = 4000,
+		pearl = 28,
+		pearls = 16,
+		egg = "kelp",
+		floorMat = "Ground",
+		accent = { 96, 176, 110 },
+		decor = "kelp",
+	},
+	{
+		id = "abyss",
+		name = "Abyss Gate",
+		floorY = -6,
+		unlock = 22000,
+		pearl = 95,
+		pearls = 16,
+		egg = "abyss",
+		floorMat = "Basalt",
+		accent = { 110, 140, 210 },
+		decor = "abyss",
+	},
+	{
+		id = "vent",
+		name = "Mythic Vent",
+		floorY = -20,
+		unlock = 110000,
+		pearl = 320,
+		pearls = 14,
+		egg = "vent",
+		floorMat = "CrackedLava",
+		accent = { 255, 120, 60 },
+		decor = "vent",
+	},
+}
+
+Config.Codes = {
+	TIDAL = 300,
+	REEF = 1500,
+	PEARL = 8000,
+}
+
+Config.PetById = {}
+Config.EggById = {}
+Config.ZoneById = {}
+
+for _, egg in Config.Eggs do
+	Config.EggById[egg.id] = egg
+	for _, def in egg.pets do
+		def.egg = egg.id
+		Config.PetById[def.id] = def
+	end
+end
+
+for _, zone in Config.Zones do
+	Config.ZoneById[zone.id] = zone
+end
+
+function Config.zoneBounds(index: number): (number, number, number)
+	local length = Config.ZoneLength
+	local stride = length + Config.ZoneGap
+	local z0 = Config.StartZ + (index - 1) * stride
+	local z1 = z0 + length
+	return (z0 + z1) / 2, z0, z1
+end
+
+function Config.mapEndZ(): number
+	local _, _, z1 = Config.zoneBounds(#Config.Zones)
+	return z1
+end
+
+function Config.floorAt(z: number): number
+	for i, zone in Config.Zones do
+		local _, z0, z1 = Config.zoneBounds(i)
+		if z >= z0 - 16 and z <= z1 + 16 then
+			return zone.floorY
+		end
+	end
+	return Config.Zones[1].floorY
+end
+
+function Config.progressFor(lifetime: number): number
+	local progress = 0
+	for i, zone in Config.Zones do
+		if i > 1 and lifetime >= zone.unlock then
+			progress = i - 1
+		end
+	end
+	return progress
+end
+
+function Config.maxCruiseZ(progress: number): number
+	local index = math.clamp(progress + 1, 1, #Config.Zones)
+	local _, _, z1 = Config.zoneBounds(index)
+	return z1 - 10
+end
+
+function Config.slots(rebirths: number): number
+	return math.clamp(3 + rebirths, 3, 8)
+end
+
+function Config.rebirthCost(rebirths: number): number
+	return math.floor(9000 * (2.2 ^ rebirths))
+end
+
+function Config.rebirthMult(rebirths: number): number
+	return 1 + rebirths * 0.6
+end
+
+function Config.powerOf(petId: string, level: number): number
+	local def = Config.PetById[petId]
+	if not def then
+		return 0
+	end
+	return def.mult * (1 + 0.18 * (level - 1))
+end
+
+function Config.roll(eggId: string, rebirths: number): string?
+	local egg = Config.EggById[eggId]
+	if not egg then
+		return nil
+	end
+	local total = 0
+	local weights = {}
+	for _, def in egg.pets do
+		local rank = Config.Rarities[def.rarity].rank
+		local w = def.weight * (1 + rebirths * 0.07 * (rank - 1))
+		total += w
+		table.insert(weights, { id = def.id, w = w })
+	end
+	local pick = Random.new():NextNumber(0, total)
+	local acc = 0
+	for _, entry in weights do
+		acc += entry.w
+		if pick <= acc then
+			return entry.id
+		end
+	end
+	return weights[#weights].id
+end
+
+function Config.eggOdds(eggId: string, rebirths: number): { { id: string, chance: number } }
+	local egg = Config.EggById[eggId]
+	local rows = {}
+	if not egg then
+		return rows
+	end
+	local total = 0
+	local weights = {}
+	for _, def in egg.pets do
+		local rank = Config.Rarities[def.rarity].rank
+		local w = def.weight * (1 + rebirths * 0.07 * (rank - 1))
+		total += w
+		table.insert(weights, { id = def.id, w = w })
+	end
+	for _, entry in weights do
+		table.insert(rows, { id = entry.id, chance = if total > 0 then entry.w / total else 0 })
+	end
+	return rows
+end
+
+function Config.rgb(c: { number }): Color3
+	return Color3.fromRGB(c[1], c[2], c[3])
+end
+
+function Config.compact(n: number): string
+	n = math.floor(n + 0.5)
+	local sign = if n < 0 then "-" else ""
+	n = math.abs(n)
+	if n < 1000 then
+		return sign .. tostring(n)
+	elseif n < 1000000 then
+		return sign .. string.format("%.1fK", n / 1000):gsub("%.0K", "K")
+	elseif n < 1000000000 then
+		return sign .. string.format("%.1fM", n / 1000000):gsub("%.0M", "M")
+	end
+	return sign .. string.format("%.1fB", n / 1000000000):gsub("%.0B", "B")
+end
+
+return Config
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+<Item class="ModuleScript" referent="RBX8">
+<Properties>
+<string name="Name">ClientFlags</string>
+<ProtectedString name="Source"><![CDATA[-- Per-machine flags shared by the swim and UI local scripts.
+local Flags = {
+	cruise = false,
+	dive = false,
+}
+
+return Flags
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+</Item>
+<Item class="ServerScriptService" referent="RBX16">
+<Properties>
+<string name="Name">ServerScriptService</string>
+</Properties>
+<Item class="Script" referent="RBX6">
+<Properties>
+<string name="Name">TideServer</string>
+<ProtectedString name="Source"><![CDATA[-- Tide Hatch
+-- Swim a chain of ocean zones, collect pearls, hatch eggs, equip pets.
+-- Open this place in Roblox Studio and press Play.
+-- To play it on the Roblox app: File > Publish to Roblox.
+-- Studio saves need Game Settings > Security > Enable Studio Access to API Services.
+-- Published games save automatically.
+
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local remotes = Instance.new("Folder")
+remotes.Name = "Remotes"
+remotes.Parent = ReplicatedStorage
+for _, name in { "HatchRequest", "EquipRequest", "BestEquip", "DeletePet", "RebirthRequest", "RedeemCode", "Notify" } do
+	local remote = Instance.new("RemoteEvent")
+	remote.Name = name
+	remote.Parent = remotes
+end
+
+local World = require(script:WaitForChild("World"))
+local Data = require(script:WaitForChild("Data"))
+local Pets = require(script:WaitForChild("Pets"))
+local Pearls = require(script:WaitForChild("Pearls"))
+local Hatch = require(script:WaitForChild("Hatch"))
+
+World.build()
+Pets.start()
+Data.onChanged(function(player)
+	World.applyProgress(player)
+end)
+Pearls.start()
+Hatch.start()
+Data.start()
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+<Item class="ModuleScript" referent="RBX1">
+<Properties>
+<string name="Name">World</string>
+<ProtectedString name="Source"><![CDATA[local PhysicsService = game:GetService("PhysicsService")
+local Lighting = game:GetService("Lighting")
+
+local Config = require(game:GetService("ReplicatedStorage"):WaitForChild("Config"))
+
+local World = {}
+local gates = {}
+
+local function color3(c)
+	return Config.rgb(c)
+end
+
+local function part(parent, name, size, cf, col, material, collide)
+	local p = Instance.new("Part")
+	p.Name = name
+	p.Size = size
+	p.CFrame = cf
+	p.Color = col
+	p.Material = material or Enum.Material.SmoothPlastic
+	p.Anchored = true
+	p.CanCollide = if collide == nil then true else collide
+	p.CanTouch = false
+	p.CanQuery = false
+	p.TopSurface = Enum.SurfaceType.Smooth
+	p.BottomSurface = Enum.SurfaceType.Smooth
+	p.CastShadow = false
+	p.Parent = parent
+	return p
+end
+
+local function billboard(parent, text, col, offsetY, width)
+	local gui = Instance.new("BillboardGui")
+	gui.Name = "Label"
+	gui.Size = UDim2.fromOffset(width or 240, 70)
+	gui.StudsOffset = Vector3.new(0, offsetY or 6, 0)
+	gui.AlwaysOnTop = false
+	gui.MaxDistance = 140
+	gui.Parent = parent
+	local label = Instance.new("TextLabel")
+	label.BackgroundTransparency = 1
+	label.Size = UDim2.fromScale(1, 1)
+	label.Font = Enum.Font.GothamBold
+	label.TextScaled = true
+	label.TextColor3 = col or Color3.fromRGB(231, 246, 251)
+	label.TextStrokeTransparency = 0.4
+	label.Text = text
+	label.Parent = gui
+	return gui
+end
+
+local function styleLighting()
+	Lighting.ClockTime = 14.2
+	Lighting.Brightness = 2.4
+	Lighting.Ambient = Color3.fromRGB(78, 126, 146)
+	Lighting.OutdoorAmbient = Color3.fromRGB(168, 206, 214)
+	Lighting.FogColor = Color3.fromRGB(186, 226, 232)
+	Lighting.FogStart = 140
+	Lighting.FogEnd = 880
+	Lighting.GlobalShadows = true
+	pcall(function()
+		Lighting.Technology = Enum.Technology.Future
+	end)
+	local bloom = Instance.new("BloomEffect")
+	bloom.Intensity = 0.35
+	bloom.Threshold = 0.95
+	bloom.Size = 18
+	bloom.Parent = Lighting
+	local grade = Instance.new("ColorCorrectionEffect")
+	grade.Saturation = 0.12
+	grade.Contrast = 0.05
+	grade.TintColor = Color3.fromRGB(226, 244, 255)
+	grade.Parent = Lighting
+	local atmo = Instance.new("Atmosphere")
+	atmo.Density = 0.32
+	atmo.Offset = 0.2
+	atmo.Color = Color3.fromRGB(176, 220, 230)
+	atmo.Decay = Color3.fromRGB(92, 156, 176)
+	atmo.Glare = 0.15
+	atmo.Haze = 1.1
+	atmo.Parent = Lighting
+end
+
+local function setupGroups()
+	local function register(name)
+		pcall(function()
+			PhysicsService:RegisterCollisionGroup(name)
+		end)
+	end
+	for progress = 0, 4 do
+		register("Prog" .. progress)
+	end
+	for gate = 1, 4 do
+		register("Gate" .. gate)
+	end
+	for progress = 0, 4 do
+		for gate = 1, 4 do
+			local blocked = progress < gate
+			PhysicsService:CollisionGroupSetCollidable("Prog" .. progress, "Gate" .. gate, blocked)
+		end
+	end
+end
+
+function World.applyProgress(player: Player)
+	local progress = player:GetAttribute("Progress") or 0
+	local group = "Prog" .. tostring(progress)
+	local function apply(root)
+		for _, d in root:GetDescendants() do
+			if d:IsA("BasePart") then
+				d.CollisionGroup = group
+			end
+		end
+	end
+	if player.Character then
+		apply(player.Character)
+	end
+end
+
+function World.hookCharacter(player: Player, character: Model)
+	local progress = player:GetAttribute("Progress") or 0
+	local group = "Prog" .. tostring(progress)
+	character.DescendantAdded:Connect(function(d)
+		if d:IsA("BasePart") then
+			d.CollisionGroup = group
+		end
+	end)
+	for _, d in character:GetDescendants() do
+		if d:IsA("BasePart") then
+			d.CollisionGroup = group
+		end
+	end
+end
+
+local function fillZone(terrain, zone, index)
+	local center, z0, z1 = Config.zoneBounds(index)
+	local length = z1 - z0
+	local floorY = zone.floorY
+	local surface = Config.SurfaceY
+	local waterHeight = surface - floorY
+	local mat = Enum.Material[zone.floorMat] or Enum.Material.Sand
+	terrain:FillBlock(
+		CFrame.new(0, floorY - 6, center),
+		Vector3.new(Config.Width + 24, 12, length + 10),
+		mat
+	)
+	terrain:FillBlock(
+		CFrame.new(0, floorY + waterHeight / 2, center),
+		Vector3.new(Config.Width, waterHeight, length),
+		Enum.Material.Water
+	)
+	return center, z0, z1
+end
+
+local function decorate(folder, zone, z0, z1)
+	local rng = Random.new(string.byte(zone.id, 1) * 100 + #zone.id * 17)
+	local accent = color3(zone.accent)
+	local floorY = zone.floorY
+	local count = if zone.decor == "kelp" then 18 else 10
+	for _ = 1, count do
+		local x = rng:NextNumber(-58, 58)
+		local z = rng:NextNumber(z0 + 8, z1 - 8)
+		if zone.decor == "kelp" then
+			local h = rng:NextNumber(10, 22)
+			local kelp = part(
+				folder,
+				"Kelp",
+				Vector3.new(0.6, h, 0.6),
+				CFrame.new(x, floorY + h / 2, z),
+				Color3.fromRGB(54, 130, 78),
+				Enum.Material.Grass,
+				false
+			)
+			kelp.Transparency = 0.15
+		elseif zone.decor == "vent" then
+			local vent = part(
+				folder,
+				"Vent",
+				Vector3.new(3, 1.2, 3),
+				CFrame.new(x, floorY + 1, z),
+				Color3.fromRGB(50, 40, 40),
+				Enum.Material.Slate,
+				false
+			)
+			local pe = Instance.new("ParticleEmitter")
+			pe.Texture = "rbxasset://textures/particles/smoke_main.dds"
+			pe.Rate = 8
+			pe.Lifetime = NumberRange.new(1.2, 2)
+			pe.Speed = NumberRange.new(4, 8)
+			pe.Color = ColorSequence.new(Color3.fromRGB(255, 140, 60), Color3.fromRGB(80, 80, 80))
+			pe.Size = NumberSequence.new(1.2, 3)
+			pe.Transparency = NumberSequence.new(0.2, 1)
+			pe.Parent = vent
+		else
+			local h = rng:NextNumber(2, 6)
+			part(
+				folder,
+				"Coral",
+				Vector3.new(rng:NextNumber(2, 5), h, rng:NextNumber(2, 5)),
+				CFrame.new(x, floorY + h / 2, z) * CFrame.Angles(0, rng:NextNumber(0, 6), 0),
+				accent:Lerp(Color3.fromRGB(255, 244, 230), rng:NextNumber()),
+				Enum.Material.SmoothPlastic,
+				false
+			)
+		end
+	end
+end
+
+local function buildEggPedestal(folder, zone, index)
+	local egg = Config.EggById[zone.egg]
+	local center = select(1, Config.zoneBounds(index))
+	local x = 54
+	local y = Config.SurfaceY + 1
+	local pad = part(
+		folder,
+		egg.id .. "Pad",
+		Vector3.new(16, 2, 16),
+		CFrame.new(x, y, center),
+		Color3.fromRGB(232, 214, 176),
+		Enum.Material.Sand,
+		true
+	)
+	part(
+		folder,
+		"Post",
+		Vector3.new(2, 7, 2),
+		CFrame.new(x, y + 4.5, center),
+		Color3.fromRGB(86, 70, 58),
+		Enum.Material.Wood,
+		true
+	)
+	local shell = Instance.new("Part")
+	shell.Name = "Egg"
+	shell.Shape = Enum.PartType.Ball
+	shell.Size = Vector3.new(4.2, 5.2, 4.2)
+	shell.CFrame = CFrame.new(x, y + 9.2, center)
+	shell.Color = color3(egg.color)
+	shell.Material = Enum.Material.SmoothPlastic
+	shell.Anchored = true
+	shell.CanCollide = false
+	shell.Parent = folder
+	local band = part(
+		folder,
+		"Band",
+		Vector3.new(4.4, 0.7, 4.4),
+		CFrame.new(x, y + 9.1, center),
+		color3(egg.band),
+		Enum.Material.Neon,
+		false
+	)
+	local light = Instance.new("PointLight")
+	light.Color = color3(egg.band)
+	light.Range = 18
+	light.Brightness = 1.4
+	light.Parent = shell
+	billboard(shell, egg.name .. "\n" .. Config.compact(egg.cost) .. " pearls", Color3.fromRGB(255, 248, 230), 5, 220)
+
+	local prompt = Instance.new("ProximityPrompt")
+	prompt.Name = "HatchPrompt"
+	prompt.ActionText = "Hatch"
+	prompt.ObjectText = egg.name
+	prompt.HoldDuration = 0.35
+	prompt.MaxActivationDistance = 16
+	prompt.RequiresLineOfSight = false
+	prompt.KeyboardKeyCode = Enum.KeyCode.E
+	prompt:SetAttribute("EggId", egg.id)
+	prompt.Parent = shell
+	return pad
+end
+
+local function buildGate(folder, index)
+	local _, _, z1 = Config.zoneBounds(index)
+	local nextZone = Config.Zones[index + 1]
+	local z = z1 + Config.ZoneGap / 2
+	local height = (Config.SurfaceY + 18) - (nextZone.floorY - 8)
+	local centerY = (nextZone.floorY - 8 + Config.SurfaceY + 18) / 2
+	local gate = part(
+		folder,
+		"Gate" .. index,
+		Vector3.new(Config.Width + 8, height, 5),
+		CFrame.new(0, centerY, z),
+		color3(nextZone.accent),
+		Enum.Material.ForceField,
+		true
+	)
+	gate.Transparency = 0.45
+	gate.CanCollide = true
+	gate.CanQuery = true
+	gate.CollisionGroup = "Gate" .. index
+	gate:SetAttribute("Unlock", nextZone.unlock)
+	gate:SetAttribute("ZoneName", nextZone.name)
+	gate:SetAttribute("GateIndex", index)
+	local tag = game:GetService("CollectionService")
+	tag:AddTag(gate, "ZoneGate")
+	table.insert(gates, gate)
+	return gate
+end
+
+local function buildWalls(folder)
+	local _, zStart = Config.zoneBounds(1)
+	local zEnd = Config.mapEndZ()
+	local bottom = -40
+	local top = 68
+	local height = top - bottom
+	local midY = (top + bottom) / 2
+	local length = (zEnd - zStart) + 80
+	local midZ = (zStart + zEnd) / 2
+	local half = Config.Width / 2 + 4
+	local wallColor = Color3.fromRGB(28, 84, 102)
+	local mat = Enum.Material.Slate
+	part(folder, "WallL", Vector3.new(4, height, length), CFrame.new(-half, midY, midZ), wallColor, mat, true)
+	part(folder, "WallR", Vector3.new(4, height, length), CFrame.new(half, midY, midZ), wallColor, mat, true)
+	part(folder, "WallBack", Vector3.new(Config.Width + 12, height, 4), CFrame.new(0, midY, zStart - 18), wallColor, mat, true)
+	part(folder, "WallFront", Vector3.new(Config.Width + 12, height, 4), CFrame.new(0, midY, zEnd + 18), wallColor, mat, true)
+	part(folder, "Safety", Vector3.new(Config.Width + 30, 4, length), CFrame.new(0, -48, midZ), Color3.fromRGB(10, 20, 28), Enum.Material.Slate, true)
+end
+
+local function buildSpawn(folder)
+	local _, z0 = Config.zoneBounds(1)
+	local dockZ = z0 + 18
+	local top = Config.SurfaceY + 2
+	local dock = part(
+		folder,
+		"Dock",
+		Vector3.new(28, 2, 22),
+		CFrame.new(0, top, dockZ),
+		Color3.fromRGB(214, 176, 122),
+		Enum.Material.WoodPlanks,
+		true
+	)
+	for i = 1, 5 do
+		part(
+			folder,
+			"Step",
+			Vector3.new(12, 1.2, 4),
+			CFrame.new(0, top - i * 1.6, dockZ + 14 + i * 4.2),
+			Color3.fromRGB(196, 160, 112),
+			Enum.Material.WoodPlanks,
+			true
+		)
+	end
+	local spawn = Instance.new("SpawnLocation")
+	spawn.Name = "Spawn"
+	spawn.Size = Vector3.new(8, 1, 8)
+	spawn.CFrame = CFrame.new(0, top + 1.5, dockZ)
+	spawn.Anchored = true
+	spawn.Neutral = true
+	spawn.Duration = 0
+	spawn.AllowTeamChangeOnTouch = false
+	spawn.Material = Enum.Material.SmoothPlastic
+	spawn.Color = Color3.fromRGB(255, 214, 130)
+	spawn.TopSurface = Enum.SurfaceType.Smooth
+	spawn.Parent = folder
+	local sign = part(
+		folder,
+		"Sign",
+		Vector3.new(10, 6, 0.6),
+		CFrame.new(-16, top + 5, dockZ),
+		Color3.fromRGB(18, 64, 82),
+		Enum.Material.SmoothPlastic,
+		false
+	)
+	billboard(
+		sign,
+		"Tide Hatch\nSwim into pearls. Hatch eggs.\nSpace rises, Ctrl dives.",
+		Color3.fromRGB(231, 246, 251),
+		0,
+		280
+	)
+	return dock
+end
+
+function World.build()
+	styleLighting()
+	setupGroups()
+	local terrain = workspace.Terrain
+	terrain:Clear()
+	terrain.WaterColor = Color3.fromRGB(32, 156, 176)
+	terrain.WaterTransparency = 0.28
+	terrain.WaterReflectance = 0.25
+	terrain.WaterWaveSize = 0.35
+	terrain.WaterWaveSpeed = 10
+
+	local folder = Instance.new("Folder")
+	folder.Name = "TideWorld"
+	folder.Parent = workspace
+
+	local pets = Instance.new("Folder")
+	pets.Name = "TidePets"
+	pets.Parent = workspace
+
+	buildWalls(folder)
+	buildSpawn(folder)
+	for index, zone in Config.Zones do
+		local _, z0, z1 = fillZone(terrain, zone, index)
+		decorate(folder, zone, z0, z1)
+		buildEggPedestal(folder, zone, index)
+		if index < #Config.Zones then
+			buildGate(folder, index)
+		end
+		local marker = part(
+			folder,
+			zone.id .. "Marker",
+			Vector3.new(2, 8, 2),
+			CFrame.new(-62, Config.SurfaceY + 6, select(1, Config.zoneBounds(index))),
+			color3(zone.accent),
+			Enum.Material.Neon,
+			false
+		)
+		billboard(marker, zone.name, Color3.fromRGB(255, 248, 236), 6, 200)
+	end
+
+	workspace.Gravity = 180
+	workspace.FallenPartsDestroyHeight = -200
+	pcall(function()
+		game:GetService("StarterPlayer").CameraMaxZoomDistance = 48
+		game:GetService("StarterPlayer").CameraMinZoomDistance = 6
+	end)
+end
+
+function World.getGates()
+	return gates
+end
+
+return World
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+<Item class="ModuleScript" referent="RBX2">
+<Properties>
+<string name="Name">Data</string>
+<ProtectedString name="Source"><![CDATA[local DataStoreService = game:GetService("DataStoreService")
+local Players = game:GetService("Players")
+
+local Config = require(game:GetService("ReplicatedStorage"):WaitForChild("Config"))
+
+local Data = {}
+
+local store = nil
+local cache = {}
+local listeners = {}
+local savable = {}
+
+local function blank()
+	return {
+		pearls = 0,
+		lifetime = 0,
+		rebirths = 0,
+		pets = {},
+		equipped = {},
+		codes = {},
+	}
+end
+
+local function copyIn(saved)
+	local data = blank()
+	if type(saved) ~= "table" then
+		return data
+	end
+	if type(saved.pearls) == "number" then
+		data.pearls = math.max(0, saved.pearls)
+	end
+	if type(saved.lifetime) == "number" then
+		data.lifetime = math.max(0, saved.lifetime)
+	end
+	if type(saved.rebirths) == "number" then
+		data.rebirths = math.max(0, math.floor(saved.rebirths))
+	end
+	if type(saved.pets) == "table" then
+		for _, pet in saved.pets do
+			if type(pet) == "table" and type(pet.uid) == "string" and type(pet.id) == "string" and Config.PetById[pet.id] then
+				table.insert(data.pets, {
+					uid = pet.uid,
+					id = pet.id,
+					level = math.clamp(math.floor(tonumber(pet.level) or 1), 1, Config.MaxLevel),
+				})
+			end
+		end
+	end
+	if type(saved.equipped) == "table" then
+		local have = {}
+		for _, pet in data.pets do
+			have[pet.uid] = true
+		end
+		for _, uid in saved.equipped do
+			if type(uid) == "string" and have[uid] then
+				table.insert(data.equipped, uid)
+			end
+		end
+	end
+	local slots = Config.slots(data.rebirths)
+	while #data.equipped > slots do
+		table.remove(data.equipped)
+	end
+	if type(saved.codes) == "table" then
+		for code, used in saved.codes do
+			if used == true then
+				data.codes[code] = true
+			end
+		end
+	end
+	return data
+end
+
+function Data.onChanged(fn)
+	table.insert(listeners, fn)
+end
+
+function Data.get(player: Player)
+	return cache[player]
+end
+
+function Data.canSave(player: Player): boolean
+	return savable[player] == true
+end
+
+local function syncValues(player: Player)
+	local data = cache[player]
+	if not data then
+		return
+	end
+	local stats = player:FindFirstChild("leaderstats")
+	if stats then
+		local pearls = stats:FindFirstChild("Pearls")
+		local rebirths = stats:FindFirstChild("Rebirths")
+		if pearls then
+			pearls.Value = math.clamp(math.floor(data.pearls), 0, 2000000000)
+		end
+		if rebirths then
+			rebirths.Value = data.rebirths
+		end
+	end
+	local lifetime = player:FindFirstChild("Lifetime")
+	if lifetime and lifetime:IsA("NumberValue") then
+		lifetime.Value = data.lifetime
+	end
+end
+
+function Data.emit(player: Player)
+	syncValues(player)
+	for _, fn in listeners do
+		fn(player)
+	end
+end
+
+local function snapshot(data)
+	local pets = {}
+	for _, pet in data.pets do
+		table.insert(pets, { uid = pet.uid, id = pet.id, level = pet.level })
+	end
+	local equipped = table.clone(data.equipped)
+	local codes = {}
+	for code, used in data.codes do
+		codes[code] = used
+	end
+	return {
+		pearls = data.pearls,
+		lifetime = data.lifetime,
+		rebirths = data.rebirths,
+		pets = pets,
+		equipped = equipped,
+		codes = codes,
+	}
+end
+
+local function save(player: Player)
+	if not store or not savable[player] or not cache[player] then
+		return
+	end
+	local payload = snapshot(cache[player])
+	local key = "u" .. player.UserId
+	local ok, err = pcall(function()
+		store:UpdateAsync(key, function()
+			return payload
+		end)
+	end)
+	if not ok then
+		warn("[Tide Hatch] save failed for", player.UserId, err)
+	end
+end
+
+function Data.save(player: Player)
+	save(player)
+end
+
+local function setupValues(player: Player)
+	local stats = Instance.new("Folder")
+	stats.Name = "leaderstats"
+	local pearls = Instance.new("IntValue")
+	pearls.Name = "Pearls"
+	pearls.Parent = stats
+	local rebirths = Instance.new("IntValue")
+	rebirths.Name = "Rebirths"
+	rebirths.Parent = stats
+	stats.Parent = player
+
+	local lifetime = Instance.new("NumberValue")
+	lifetime.Name = "Lifetime"
+	lifetime.Parent = player
+
+	local petsJson = Instance.new("StringValue")
+	petsJson.Name = "PetsJson"
+	petsJson.Value = '{"pets":[],"equipped":[]}'
+	petsJson.Parent = player
+end
+
+local function loadPlayer(player: Player)
+	player:SetAttribute("Loaded", false)
+	player:SetAttribute("SaveMode", if store then "cloud" else "session")
+	setupValues(player)
+	local data = blank()
+	local canSave = store ~= nil
+	if store then
+		local ok, result = pcall(function()
+			return store:GetAsync("u" .. player.UserId)
+		end)
+		if ok then
+			data = copyIn(result)
+		else
+			canSave = false
+			player:SetAttribute("SaveMode", "locked")
+			warn("[Tide Hatch] load failed", player.UserId, result)
+		end
+	end
+	cache[player] = data
+	savable[player] = canSave
+	player:SetAttribute("Loaded", true)
+	Data.emit(player)
+	player:LoadCharacter()
+	player.CharacterAutoLoads = true
+end
+
+function Data.addPearls(player: Player, amount: number)
+	local data = cache[player]
+	if not data then
+		return
+	end
+	if amount > 0 then
+		data.pearls += amount
+		data.lifetime += amount
+	else
+		data.pearls = math.max(0, data.pearls + amount)
+	end
+end
+
+function Data.addPet(player: Player, petId: string)
+	local data = cache[player]
+	local def = Config.PetById[petId]
+	if not data or not def then
+		return nil, false, "bad"
+	end
+	local best = nil
+	for _, pet in data.pets do
+		if pet.id == petId and (not best or pet.level > best.level) then
+			best = pet
+		end
+	end
+	if best and best.level < Config.MaxLevel then
+		best.level += 1
+		return best, true, nil
+	end
+	if #data.pets >= Config.InventoryCap then
+		return nil, false, "full"
+	end
+	local HttpService = game:GetService("HttpService")
+	local pet = {
+		uid = HttpService:GenerateGUID(false),
+		id = petId,
+		level = 1,
+	}
+	table.insert(data.pets, pet)
+	return pet, false, nil
+end
+
+local function owns(data, uid: string)
+	for _, pet in data.pets do
+		if pet.uid == uid then
+			return pet
+		end
+	end
+	return nil
+end
+
+local function isEquipped(data, uid: string): boolean
+	return table.find(data.equipped, uid) ~= nil
+end
+
+function Data.toggleEquip(player: Player, uid: string): (boolean, string?)
+	local data = cache[player]
+	if not data or not owns(data, uid) then
+		return false, "Missing pet"
+	end
+	local index = table.find(data.equipped, uid)
+	if index then
+		table.remove(data.equipped, index)
+		Data.emit(player)
+		return true, nil
+	end
+	if #data.equipped >= Config.slots(data.rebirths) then
+		return false, "No free slots"
+	end
+	table.insert(data.equipped, uid)
+	Data.emit(player)
+	return true, nil
+end
+
+function Data.bestEquip(player: Player)
+	local data = cache[player]
+	if not data then
+		return
+	end
+	local list = table.clone(data.pets)
+	table.sort(list, function(a, b)
+		return Config.powerOf(a.id, a.level) > Config.powerOf(b.id, b.level)
+	end)
+	data.equipped = {}
+	local slots = Config.slots(data.rebirths)
+	for i = 1, math.min(slots, #list) do
+		data.equipped[i] = list[i].uid
+	end
+	Data.emit(player)
+end
+
+function Data.deletePet(player: Player, uid: string)
+	local data = cache[player]
+	if not data then
+		return
+	end
+	for i, pet in data.pets do
+		if pet.uid == uid then
+			table.remove(data.pets, i)
+			break
+		end
+	end
+	local index = table.find(data.equipped, uid)
+	if index then
+		table.remove(data.equipped, index)
+	end
+	Data.emit(player)
+end
+
+function Data.tryAutoEquip(player: Player, uid: string)
+	local data = cache[player]
+	if not data or not owns(data, uid) or isEquipped(data, uid) then
+		return
+	end
+	if #data.equipped < Config.slots(data.rebirths) then
+		table.insert(data.equipped, uid)
+	end
+end
+
+function Data.rebirth(player: Player): (boolean, string?)
+	local data = cache[player]
+	if not data then
+		return false, "Not loaded"
+	end
+	local cost = Config.rebirthCost(data.rebirths)
+	if data.pearls < cost then
+		return false, "Need " .. Config.compact(cost) .. " pearls"
+	end
+	data.pearls = 0
+	data.rebirths += 1
+	local slots = Config.slots(data.rebirths)
+	while #data.equipped > slots do
+		table.remove(data.equipped)
+	end
+	Data.emit(player)
+	return true, nil
+end
+
+function Data.redeem(player: Player, code: string): (boolean, string?)
+	local data = cache[player]
+	if not data then
+		return false, "Not loaded"
+	end
+	code = string.upper(string.gsub(code or "", "%s", ""))
+	local reward = Config.Codes[code]
+	if not reward then
+		return false, "Unknown code"
+	end
+	if data.codes[code] then
+		return false, "Already redeemed"
+	end
+	data.codes[code] = true
+	Data.addPearls(player, reward)
+	Data.emit(player)
+	return true, "Code " .. code .. " gave " .. Config.compact(reward) .. " pearls"
+end
+
+local function onPlayer(player: Player)
+	player.CharacterAutoLoads = false
+	loadPlayer(player)
+end
+
+function Data.start()
+	local ok, result = pcall(function()
+		return DataStoreService:GetDataStore(Config.DataStoreName)
+	end)
+	if ok then
+		store = result
+	else
+		store = nil
+		warn("[Tide Hatch] DataStore unavailable. Playing this session only. In Studio turn on Game Settings, Security, Enable Studio Access to API Services. Published games save on their own.")
+	end
+
+	Players.PlayerAdded:Connect(onPlayer)
+	Players.PlayerRemoving:Connect(function(player)
+		save(player)
+		cache[player] = nil
+		savable[player] = nil
+	end)
+	game:BindToClose(function()
+		for _, player in Players:GetPlayers() do
+			save(player)
+		end
+	end)
+	task.spawn(function()
+		while true do
+			task.wait(75)
+			for _, player in Players:GetPlayers() do
+				save(player)
+			end
+		end
+	end)
+	for _, player in Players:GetPlayers() do
+		task.spawn(onPlayer, player)
+	end
+end
+
+return Data
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+<Item class="ModuleScript" referent="RBX3">
+<Properties>
+<string name="Name">Pets</string>
+<ProtectedString name="Source"><![CDATA[local HttpService = game:GetService("HttpService")
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+
+local Config = require(game:GetService("ReplicatedStorage"):WaitForChild("Config"))
+local Data = require(script.Parent:WaitForChild("Data"))
+local World = require(script.Parent:WaitForChild("World"))
+
+local Pets = {}
+
+local signatures = {}
+local folders = {}
+
+local function ball(model: Model, size: Vector3, offset: Vector3, col: Color3)
+	local p = Instance.new("Part")
+	p.Shape = Enum.PartType.Ball
+	p.Size = size
+	p.Color = col
+	p.Material = Enum.Material.SmoothPlastic
+	p.Anchored = true
+	p.CanCollide = false
+	p.CanTouch = false
+	p.CanQuery = false
+	p.CastShadow = false
+	p.CFrame = CFrame.new(offset)
+	p.Parent = model
+	return p
+end
+
+local function block(model: Model, size: Vector3, offset: Vector3, col: Color3)
+	local p = Instance.new("Part")
+	p.Size = size
+	p.Color = col
+	p.Material = Enum.Material.SmoothPlastic
+	p.Anchored = true
+	p.CanCollide = false
+	p.CanTouch = false
+	p.CanQuery = false
+	p.CastShadow = false
+	p.CFrame = CFrame.new(offset)
+	p.Parent = model
+	return p
+end
+
+local function buildModel(def, level: number): Model
+	local model = Instance.new("Model")
+	model.Name = def.name
+	local root = Instance.new("Part")
+	root.Name = "Root"
+	root.Size = Vector3.new(0.6, 0.6, 0.6)
+	root.Transparency = 1
+	root.Anchored = true
+	root.CanCollide = false
+	root.CanTouch = false
+	root.CanQuery = false
+	root.Parent = model
+	model.PrimaryPart = root
+
+	local col = Config.rgb(def.color)
+	local belly = col:Lerp(Color3.new(1, 1, 1), 0.55)
+	if def.kind == "jelly" then
+		ball(model, Vector3.new(2.3, 1.7, 2.3), Vector3.new(0, 0.5, 0), col)
+		for i = -1, 1 do
+			block(model, Vector3.new(0.22, 1.6, 0.22), Vector3.new(i * 0.45, -0.7, 0), belly)
+		end
+	elseif def.kind == "turtle" then
+		ball(model, Vector3.new(2.1, 1.1, 2.4), Vector3.new(0, 0, 0), belly)
+		ball(model, Vector3.new(2.4, 1.3, 2.6), Vector3.new(0, 0.45, 0.1), col)
+		block(model, Vector3.new(0.9, 0.25, 1.1), Vector3.new(0, 0, -1.2), belly)
+		block(model, Vector3.new(0.8, 0.2, 0.7), Vector3.new(-1.1, -0.1, 0.2), col)
+		block(model, Vector3.new(0.8, 0.2, 0.7), Vector3.new(1.1, -0.1, 0.2), col)
+	elseif def.kind == "shark" then
+		ball(model, Vector3.new(1.5, 1.25, 3.3), Vector3.new(0, 0, 0), col)
+		ball(model, Vector3.new(1.2, 0.7, 1.4), Vector3.new(0, -0.15, 0.2), belly)
+		block(model, Vector3.new(0.3, 0.7, 0.8), Vector3.new(0, 0.7, 0.2), col)
+		block(model, Vector3.new(0.25, 0.8, 0.9), Vector3.new(0, 0.1, 1.7), col)
+	elseif def.kind == "horse" then
+		ball(model, Vector3.new(0.8, 1.1, 0.8), Vector3.new(0, 0.2, 0.2), col)
+		ball(model, Vector3.new(1, 1.2, 1), Vector3.new(0, 0.9, -0.15), col)
+		ball(model, Vector3.new(0.7, 0.8, 0.7), Vector3.new(0, 0.2, 0.7), belly)
+		block(model, Vector3.new(0.15, 0.9, 0.5), Vector3.new(0, 1.1, -0.1), belly)
+	elseif def.kind == "dragon" then
+		ball(model, Vector3.new(1.15, 1.05, 1.3), Vector3.new(0, 0, -1.1), col)
+		ball(model, Vector3.new(1, 0.9, 1.15), Vector3.new(0, 0.1, 0), col:Lerp(belly, 0.25))
+		ball(model, Vector3.new(0.8, 0.75, 1), Vector3.new(0, 0.15, 0.95), col)
+		ball(model, Vector3.new(0.55, 0.5, 0.7), Vector3.new(0, 0.1, 1.7), col)
+		block(model, Vector3.new(0.2, 0.7, 0.5), Vector3.new(0, 0.55, -0.2), belly)
+	else
+		ball(model, Vector3.new(1.7, 1.25, 2.3), Vector3.new(0, 0, 0), col)
+		block(model, Vector3.new(0.25, 0.8, 0.85), Vector3.new(0, 0.15, 1.25), col)
+		ball(model, Vector3.new(0.45, 0.45, 0.45), Vector3.new(0.35, 0.25, -0.75), Color3.new(1, 1, 1))
+		ball(model, Vector3.new(0.22, 0.22, 0.22), Vector3.new(0.42, 0.25, -0.92), Color3.fromRGB(20, 30, 40))
+	end
+
+	local rarity = Config.Rarities[def.rarity]
+	local tag = Instance.new("BillboardGui")
+	tag.Size = UDim2.fromOffset(120, 36)
+	tag.StudsOffset = Vector3.new(0, 2.4, 0)
+	tag.AlwaysOnTop = false
+	tag.MaxDistance = 80
+	tag.Parent = root
+	local label = Instance.new("TextLabel")
+	label.BackgroundTransparency = 1
+	label.Size = UDim2.fromScale(1, 1)
+	label.Font = Enum.Font.GothamBold
+	label.TextScaled = true
+	label.TextColor3 = Config.rgb(rarity.color)
+	label.TextStrokeTransparency = 0.5
+	label.Text = def.name .. "  Lv " .. tostring(level)
+	label.Parent = tag
+
+	if rarity.rank >= 5 then
+		local highlight = Instance.new("Highlight")
+		highlight.FillColor = Config.rgb(rarity.color)
+		highlight.OutlineColor = Config.rgb(rarity.color)
+		highlight.FillTransparency = 0.75
+		highlight.OutlineTransparency = 0.2
+		highlight.Parent = model
+	end
+	return model
+end
+
+local function signature(data): string
+	local bits = { tostring(data.rebirths) }
+	for _, uid in data.equipped do
+		table.insert(bits, uid)
+	end
+	for _, pet in data.pets do
+		table.insert(bits, pet.uid .. "=" .. tostring(pet.level))
+	end
+	return table.concat(bits, "|")
+end
+
+local function folderFor(player: Player): Folder
+	local existing = folders[player]
+	if existing and existing.Parent then
+		return existing
+	end
+	local parent = workspace:FindFirstChild("TidePets")
+	local folder = Instance.new("Folder")
+	folder.Name = "Pets_" .. player.UserId
+	folder.Parent = parent or workspace
+	folders[player] = folder
+	return folder
+end
+
+local function rebuild(player: Player, data)
+	local folder = folderFor(player)
+	folder:ClearAllChildren()
+	local have = {}
+	for _, pet in data.pets do
+		have[pet.uid] = pet
+	end
+	for _, uid in data.equipped do
+		local pet = have[uid]
+		local def = pet and Config.PetById[pet.id]
+		if pet and def then
+			local model = buildModel(def, pet.level)
+			model:SetAttribute("Slot", #folder:GetChildren() + 1)
+			model.Parent = folder
+		end
+	end
+end
+
+function Pets.apply(player: Player)
+	local data = Data.get(player)
+	if not data then
+		return
+	end
+	player:SetAttribute("Progress", Config.progressFor(data.lifetime))
+	local sig = signature(data)
+	if signatures[player] == sig then
+		return
+	end
+	signatures[player] = sig
+	local bonus = 0
+	local speed = Config.BaseSwim
+	local magnet = Config.BaseMagnet
+	local have = {}
+	for _, pet in data.pets do
+		have[pet.uid] = pet
+	end
+	for _, uid in data.equipped do
+		local pet = have[uid]
+		local def = pet and Config.PetById[pet.id]
+		if pet and def then
+			bonus += Config.powerOf(pet.id, pet.level)
+			local growth = 1 + 0.04 * (pet.level - 1)
+			speed += def.speed * growth
+			magnet += def.magnet * growth
+		end
+	end
+	player:SetAttribute("Mult", Config.rebirthMult(data.rebirths) * (1 + bonus))
+	player:SetAttribute("SwimSpeed", speed)
+	player:SetAttribute("Magnet", magnet)
+	player:SetAttribute("Slots", Config.slots(data.rebirths))
+	local json = player:FindFirstChild("PetsJson")
+	if json and json:IsA("StringValue") then
+		json.Value = HttpService:JSONEncode({
+			pets = data.pets,
+			equipped = data.equipped,
+		})
+	end
+	rebuild(player, data)
+end
+
+local function follow(dt: number)
+	local t = os.clock()
+	for _, player in Players:GetPlayers() do
+		local folder = folders[player]
+		local character = player.Character
+		local hrp = character and character:FindFirstChild("HumanoidRootPart")
+		if folder and hrp and hrp:IsA("BasePart") then
+			local cf = hrp.CFrame
+			local i = 0
+			for _, model in folder:GetChildren() do
+				if model:IsA("Model") then
+					i += 1
+					local row = math.ceil(i / 2)
+					local side = if i % 2 == 1 then -1 else 1
+					local bob = math.sin(t * 2.2 + i) * 0.35
+					local pos = cf.Position
+						- cf.LookVector * (4.5 + row * 2.4)
+						+ cf.RightVector * side * (2.1 + row * 0.15)
+						+ Vector3.new(0, bob - 0.6, 0)
+					model:PivotTo(CFrame.lookAt(pos, pos + cf.LookVector))
+				end
+			end
+		end
+	end
+end
+
+function Pets.start()
+	Data.onChanged(function(player)
+		Pets.apply(player)
+	end)
+
+	local function watch(player: Player)
+		player.CharacterAdded:Connect(function(character)
+			World.hookCharacter(player, character)
+			local data = Data.get(player)
+			if data then
+				signatures[player] = nil
+				Pets.apply(player)
+			end
+		end)
+	end
+
+	Players.PlayerAdded:Connect(watch)
+	for _, player in Players:GetPlayers() do
+		watch(player)
+	end
+	Players.PlayerRemoving:Connect(function(player)
+		local folder = folders[player]
+		if folder then
+			folder:Destroy()
+		end
+		folders[player] = nil
+		signatures[player] = nil
+	end)
+	RunService.Heartbeat:Connect(function()
+		follow()
+	end)
+end
+
+return Pets
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+<Item class="ModuleScript" referent="RBX4">
+<Properties>
+<string name="Name">Pearls</string>
+<ProtectedString name="Source"><![CDATA[local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+
+local Config = require(game:GetService("ReplicatedStorage"):WaitForChild("Config"))
+local Data = require(script.Parent:WaitForChild("Data"))
+
+local Pearls = {}
+local orbs = {}
+
+local function notify(player: Player, payload)
+	local remotes = game:GetService("ReplicatedStorage"):FindFirstChild("Remotes")
+	local event = remotes and remotes:FindFirstChild("Notify")
+	if event and event:IsA("RemoteEvent") then
+		event:FireClient(player, payload)
+	end
+end
+
+local function collect(player: Player, pearl: BasePart)
+	if pearl:GetAttribute("Dead") == true then
+		return
+	end
+	if player:GetAttribute("Loaded") ~= true then
+		return
+	end
+	local data = Data.get(player)
+	if not data then
+		return
+	end
+	pearl:SetAttribute("Dead", true)
+	pearl.Transparency = 1
+	pearl.CanTouch = false
+	local mult = player:GetAttribute("Mult") or 1
+	local base = pearl:GetAttribute("Base") or 1
+	local gain = math.max(1, math.floor(base * mult + 0.5))
+	Data.addPearls(player, gain)
+	Data.emit(player)
+	notify(player, { kind = "pearl", amount = gain })
+	task.delay(3.1, function()
+		if pearl.Parent then
+			pearl:SetAttribute("Dead", false)
+			pearl.Transparency = 0
+			pearl.CanTouch = true
+		end
+	end)
+end
+
+local function makePearl(parent: Instance, position: Vector3, base: number)
+	local pearl = Instance.new("Part")
+	pearl.Name = "Pearl"
+	pearl.Shape = Enum.PartType.Ball
+	pearl.Size = Vector3.new(1.7, 1.7, 1.7)
+	pearl.CFrame = CFrame.new(position)
+	pearl.Color = Color3.fromRGB(255, 224, 138)
+	pearl.Material = Enum.Material.Neon
+	pearl.Anchored = true
+	pearl.CanCollide = false
+	pearl.CanTouch = true
+	pearl.CanQuery = false
+	pearl.CastShadow = false
+	pearl:SetAttribute("Base", base)
+	pearl:SetAttribute("HomeY", position.Y)
+	pearl.Parent = parent
+	pearl.Touched:Connect(function(hit)
+		if not hit or not hit.Parent then
+			return
+		end
+		local character = hit.Parent
+		local player = Players:GetPlayerFromCharacter(character)
+		if not player and character.Parent then
+			player = Players:GetPlayerFromCharacter(character.Parent)
+		end
+		if player then
+			collect(player, pearl)
+		end
+	end)
+	table.insert(orbs, pearl)
+	return pearl
+end
+
+function Pearls.start()
+	local folder = workspace:FindFirstChild("TideWorld")
+	local bag = Instance.new("Folder")
+	bag.Name = "Pearls"
+	bag.Parent = folder or workspace
+
+	for index, zone in Config.Zones do
+		local _, z0, z1 = Config.zoneBounds(index)
+		for n = 1, zone.pearls do
+			local x = math.random(-58, 58)
+			local z = z0 + 12 + math.random() * ((z1 - z0) - 24)
+			local span = Config.SurfaceY - zone.floorY - 12
+			local y = zone.floorY + 6 + math.random() * math.max(6, span)
+			makePearl(bag, Vector3.new(x, y, z), zone.pearl)
+		end
+	end
+
+	local _, z0 = Config.zoneBounds(1)
+	for n = 1, 8 do
+		makePearl(bag, Vector3.new(0, Config.SurfaceY - 4 - n * 0.3, z0 + 36 + n * 7), 3)
+	end
+
+	local acc = 0
+	RunService.Heartbeat:Connect(function(dt)
+		acc += dt
+		local now = os.clock()
+		for i, pearl in orbs do
+			if pearl.Parent and pearl:GetAttribute("Dead") ~= true then
+				local home = pearl:GetAttribute("HomeY") or pearl.Position.Y
+				local pos = pearl.Position
+				pearl.CFrame = CFrame.new(pos.X, home + math.sin(now * 1.6 + i) * 0.7, pos.Z)
+			end
+		end
+		if acc < 0.2 then
+			return
+		end
+		acc = 0
+		for _, player in Players:GetPlayers() do
+			local character = player.Character
+			local hrp = character and character:FindFirstChild("HumanoidRootPart")
+			if player:GetAttribute("Loaded") == true and hrp and hrp:IsA("BasePart") then
+				local range = player:GetAttribute("Magnet") or Config.BaseMagnet
+				local origin = hrp.Position
+				for _, pearl in orbs do
+					if pearl.Parent and pearl:GetAttribute("Dead") ~= true then
+						local delta = pearl.Position - origin
+						if math.abs(delta.X) <= range and math.abs(delta.Y) <= range and math.abs(delta.Z) <= range then
+							if delta.Magnitude <= range then
+								collect(player, pearl)
+							end
+						end
+					end
+				end
+			end
+		end
+	end)
+
+	local recovering = {}
+	RunService.Heartbeat:Connect(function()
+		for _, player in Players:GetPlayers() do
+			local character = player.Character
+			local hrp = character and character:FindFirstChild("HumanoidRootPart")
+			if hrp and hrp:IsA("BasePart") and hrp.Position.Y < -42 and not recovering[player] then
+				recovering[player] = true
+				player:LoadCharacter()
+				task.delay(2, function()
+					recovering[player] = nil
+				end)
+			end
+		end
+	end)
+end
+
+return Pearls
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+<Item class="ModuleScript" referent="RBX5">
+<Properties>
+<string name="Name">Hatch</string>
+<ProtectedString name="Source"><![CDATA[local Players = game:GetService("Players")
+
+local Config = require(game:GetService("ReplicatedStorage"):WaitForChild("Config"))
+local Data = require(script.Parent:WaitForChild("Data"))
+
+local Hatch = {}
+
+local busy = {}
+local recent = {}
+
+local function remotes()
+	return game:GetService("ReplicatedStorage"):WaitForChild("Remotes")
+end
+
+local function notify(player: Player, payload)
+	local event = remotes():FindFirstChild("Notify")
+	if event and event:IsA("RemoteEvent") then
+		event:FireClient(player, payload)
+	end
+end
+
+local function allow(player: Player, gap: number): boolean
+	local now = os.clock()
+	local prev = recent[player]
+	if prev and now - prev < gap then
+		return false
+	end
+	recent[player] = now
+	return true
+end
+
+local function animate(player: Player, egg, def)
+	local character = player.Character
+	local hrp = character and character:FindFirstChild("HumanoidRootPart")
+	if not hrp or not hrp:IsA("BasePart") then
+		return
+	end
+	local shell = Instance.new("Part")
+	shell.Shape = Enum.PartType.Ball
+	shell.Size = Vector3.new(3.2, 4, 3.2)
+	shell.Color = Config.rgb(egg.color)
+	shell.Material = Enum.Material.SmoothPlastic
+	shell.Anchored = true
+	shell.CanCollide = false
+	shell.CFrame = hrp.CFrame * CFrame.new(0, 4, -2)
+	shell.Parent = workspace
+	local base = shell.CFrame
+	for i = 1, 14 do
+		if not shell.Parent then
+			return
+		end
+		shell.CFrame = base * CFrame.Angles(0, 0, math.rad(math.sin(i * 1.4) * 18)) * CFrame.new(0, math.sin(i) * 0.15, 0)
+		task.wait(0.07)
+	end
+	local burstPos = shell.Position
+	shell:Destroy()
+	for n = 1, 10 do
+		local bit = Instance.new("Part")
+		bit.Size = Vector3.new(0.35, 0.35, 0.35)
+		bit.Shape = Enum.PartType.Ball
+		bit.Color = Config.rgb(def.color)
+		bit.Material = Enum.Material.Neon
+		bit.Anchored = true
+		bit.CanCollide = false
+		bit.CFrame = CFrame.new(burstPos)
+		bit.Parent = workspace
+		local dir = Vector3.new(math.random(-6, 6), math.random(2, 8), math.random(-6, 6))
+		task.spawn(function()
+			for _ = 1, 8 do
+				if not bit.Parent then
+					return
+				end
+				bit.CFrame = bit.CFrame + dir * 0.12
+				bit.Transparency += 0.12
+				task.wait(0.04)
+			end
+			bit:Destroy()
+		end)
+	end
+end
+
+function Hatch.request(player: Player, eggId: any)
+	if typeof(eggId) ~= "string" then
+		return
+	end
+	if busy[player] or not allow(player, 0.55) then
+		return
+	end
+	if player:GetAttribute("Loaded") ~= true then
+		return
+	end
+	local data = Data.get(player)
+	local egg = Config.EggById[eggId]
+	if not data or not egg then
+		return
+	end
+	if data.pearls < egg.cost then
+		notify(player, { kind = "toast", text = "Need " .. Config.compact(egg.cost) .. " pearls" })
+		return
+	end
+	busy[player] = true
+	data.pearls -= egg.cost
+	local petId = Config.roll(egg.id, data.rebirths)
+	local def = petId and Config.PetById[petId]
+	if not def then
+		data.pearls += egg.cost
+		busy[player] = false
+		return
+	end
+	local pet, leveled, err = Data.addPet(player, def.id)
+	if not pet then
+		data.pearls += egg.cost
+		busy[player] = false
+		Data.emit(player)
+		notify(player, { kind = "toast", text = if err == "full" then "Inventory is full" else "Could not hatch" })
+		return
+	end
+	Data.tryAutoEquip(player, pet.uid)
+	Data.emit(player)
+	notify(player, {
+		kind = "hatch",
+		name = def.name,
+		rarity = def.rarity,
+		level = pet.level,
+		leveled = leveled == true,
+		color = def.color,
+	})
+	task.spawn(function()
+		local ok = pcall(animate, player, egg, def)
+		if not ok then
+			-- animation is cosmetic
+		end
+		busy[player] = false
+	end)
+end
+
+function Hatch.start()
+	local folder = remotes()
+	local function hookPrompt(prompt: ProximityPrompt)
+		prompt.Triggered:Connect(function(player)
+			Hatch.request(player, prompt:GetAttribute("EggId"))
+		end)
+	end
+	for _, d in workspace:GetDescendants() do
+		if d:IsA("ProximityPrompt") and typeof(d:GetAttribute("EggId")) == "string" then
+			hookPrompt(d)
+		end
+	end
+
+	folder:WaitForChild("HatchRequest").OnServerEvent:Connect(function(player, eggId)
+		Hatch.request(player, eggId)
+	end)
+	folder:WaitForChild("EquipRequest").OnServerEvent:Connect(function(player, uid)
+		if typeof(uid) ~= "string" or not allow(player, 0.12) then
+			return
+		end
+		local ok, err = Data.toggleEquip(player, uid)
+		if not ok and err then
+			notify(player, { kind = "toast", text = err })
+		end
+	end)
+	folder:WaitForChild("BestEquip").OnServerEvent:Connect(function(player)
+		if not allow(player, 0.25) then
+			return
+		end
+		Data.bestEquip(player)
+	end)
+	folder:WaitForChild("DeletePet").OnServerEvent:Connect(function(player, uid)
+		if typeof(uid) ~= "string" or not allow(player, 0.15) then
+			return
+		end
+		Data.deletePet(player, uid)
+	end)
+	folder:WaitForChild("RebirthRequest").OnServerEvent:Connect(function(player)
+		if not allow(player, 0.4) then
+			return
+		end
+		local ok, err = Data.rebirth(player)
+		if ok then
+			notify(player, { kind = "toast", text = "Rebirth " .. tostring(Data.get(player).rebirths) .. ". Pets stayed, pearls reset." })
+		else
+			notify(player, { kind = "toast", text = err or "Cannot rebirth" })
+		end
+	end)
+	folder:WaitForChild("RedeemCode").OnServerEvent:Connect(function(player, code)
+		if typeof(code) ~= "string" or not allow(player, 0.4) then
+			return
+		end
+		if #code > 24 then
+			return
+		end
+		local ok, msg = Data.redeem(player, code)
+		notify(player, { kind = "toast", text = msg or "Code failed" })
+	end)
+
+	Players.PlayerRemoving:Connect(function(player)
+		busy[player] = nil
+		recent[player] = nil
+	end)
+end
+
+return Hatch
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="ServerStorage" referent="RBX17">
+<Properties>
+<string name="Name">ServerStorage</string>
+</Properties>
+</Item>
+<Item class="StarterGui" referent="RBX18">
+<Properties>
+<string name="Name">StarterGui</string>
+</Properties>
+</Item>
+<Item class="StarterPack" referent="RBX19">
+<Properties>
+<string name="Name">StarterPack</string>
+</Properties>
+</Item>
+<Item class="StarterPlayer" referent="RBX13">
+<Properties>
+<string name="Name">StarterPlayer</string>
+</Properties>
+<Item class="StarterPlayerScripts" referent="RBX12">
+<Properties>
+<string name="Name">StarterPlayerScripts</string>
+</Properties>
+<Item class="LocalScript" referent="RBX10">
+<Properties>
+<string name="Name">SwimClient</string>
+<ProtectedString name="Source"><![CDATA[local CollectionService = game:GetService("CollectionService")
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local UserInputService = game:GetService("UserInputService")
+local Lighting = game:GetService("Lighting")
+
+local Config = require(ReplicatedStorage:WaitForChild("Config"))
+local Flags = require(ReplicatedStorage:WaitForChild("ClientFlags"))
+
+local player = Players.LocalPlayer
+local camera = workspace.CurrentCamera
+local cruiseDir = 1
+
+local fogEnd = Lighting.FogEnd
+local fogStart = Lighting.FogStart
+local fogColor = Lighting.FogColor
+
+local labels = {}
+
+local function gateLabel(gate: BasePart): TextLabel
+	local existing = labels[gate]
+	if existing and existing.Parent then
+		return existing
+	end
+	local gui = Instance.new("BillboardGui")
+	gui.Name = "GateHint"
+	gui.Size = UDim2.fromOffset(280, 84)
+	gui.StudsOffset = Vector3.new(0, 10, 0)
+	gui.AlwaysOnTop = true
+	gui.MaxDistance = 90
+	gui.Parent = gate
+	local label = Instance.new("TextLabel")
+	label.BackgroundColor3 = Color3.fromRGB(6, 32, 48)
+	label.BackgroundTransparency = 0.25
+	label.Size = UDim2.fromScale(1, 1)
+	label.Font = Enum.Font.GothamBold
+	label.TextScaled = true
+	label.TextColor3 = Color3.fromRGB(255, 236, 210)
+	label.Text = ""
+	label.Parent = gui
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = UDim.new(0, 12)
+	corner.Parent = label
+	labels[gate] = label
+	return label
+end
+
+local function refreshGates()
+	local progress = player:GetAttribute("Progress") or 0
+	for _, gate in CollectionService:GetTagged("ZoneGate") do
+		if gate:IsA("BasePart") then
+			local index = gate:GetAttribute("GateIndex") or 1
+			local open = progress >= index
+			gate.LocalTransparencyModifier = if open then 1 else 0
+			local label = gateLabel(gate)
+			local gui = label.Parent
+			if gui and gui:IsA("BillboardGui") then
+				gui.Enabled = not open
+			end
+			if not open then
+				local name = gate:GetAttribute("ZoneName") or "Next zone"
+				local cost = gate:GetAttribute("Unlock") or 0
+				label.Text = name .. "\n" .. Config.compact(cost) .. " lifetime pearls"
+			end
+		end
+	end
+end
+
+player:GetAttributeChangedSignal("Progress"):Connect(refreshGates)
+CollectionService:GetInstanceAddedSignal("ZoneGate"):Connect(refreshGates)
+task.defer(refreshGates)
+
+local function bindCharacter(character: Model)
+	local humanoid = character:WaitForChild("Humanoid") :: Humanoid
+	local hrp = character:WaitForChild("HumanoidRootPart") :: BasePart
+	humanoid.WalkSpeed = 20
+	local attachment = hrp:FindFirstChild("RootAttachment")
+	if not attachment then
+		attachment = Instance.new("Attachment")
+		attachment.Name = "RootAttachment"
+		attachment.Parent = hrp
+	end
+	local velocity = Instance.new("LinearVelocity")
+	velocity.Name = "TideSwim"
+	velocity.Attachment0 = attachment
+	velocity.RelativeTo = Enum.ActuatorRelativeTo.World
+	velocity.MaxForce = 120000
+	velocity.VectorVelocity = Vector3.zero
+	velocity.Enabled = false
+	velocity.Parent = hrp
+
+	local bubbles = Instance.new("ParticleEmitter")
+	bubbles.Name = "Bubbles"
+	bubbles.Texture = "rbxasset://textures/particles/sparkles_main.dds"
+	bubbles.Rate = 10
+	bubbles.Lifetime = NumberRange.new(0.6, 1.2)
+	bubbles.Speed = NumberRange.new(1, 3)
+	bubbles.Size = NumberSequence.new({
+		NumberSequenceKeypoint.new(0, 0.35),
+		NumberSequenceKeypoint.new(1, 0),
+	})
+	bubbles.Transparency = NumberSequence.new({
+		NumberSequenceKeypoint.new(0, 0.25),
+		NumberSequenceKeypoint.new(1, 1),
+	})
+	bubbles.Color = ColorSequence.new(Color3.fromRGB(210, 245, 255))
+	bubbles.Enabled = false
+	bubbles.Parent = hrp
+
+	local light = Instance.new("PointLight")
+	light.Color = Color3.fromRGB(170, 230, 255)
+	light.Brightness = 0.6
+	light.Range = 16
+	light.Parent = hrp
+
+	character.Destroying:Connect(function()
+		velocity.Enabled = false
+	end)
+end
+
+player.CharacterAdded:Connect(bindCharacter)
+if player.Character then
+	task.spawn(bindCharacter, player.Character)
+end
+
+local function diving(): boolean
+	return Flags.dive
+		or UserInputService:IsKeyDown(Enum.KeyCode.LeftControl)
+		or UserInputService:IsKeyDown(Enum.KeyCode.C)
+		or UserInputService:IsKeyDown(Enum.KeyCode.LeftShift)
+end
+
+RunService.RenderStepped:Connect(function()
+	local character = player.Character
+	local hrp = character and character:FindFirstChild("HumanoidRootPart")
+	local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+	if not hrp or not humanoid or not hrp:IsA("BasePart") or humanoid.Health <= 0 then
+		Lighting.FogEnd = fogEnd
+		Lighting.FogStart = fogStart
+		Lighting.FogColor = fogColor
+		return
+	end
+
+	local underwater = hrp.Position.Y < Config.SurfaceY - 2
+	if underwater then
+		Lighting.FogColor = Color3.fromRGB(28, 120, 145)
+		Lighting.FogStart = 8
+		Lighting.FogEnd = 160
+	else
+		Lighting.FogEnd = fogEnd
+		Lighting.FogStart = fogStart
+		Lighting.FogColor = fogColor
+	end
+
+	local velocity = hrp:FindFirstChild("TideSwim")
+	local bubbles = hrp:FindFirstChild("Bubbles")
+	if not velocity or not velocity:IsA("LinearVelocity") then
+		return
+	end
+
+	local state = humanoid:GetState()
+	local inWater = state == Enum.HumanoidStateType.Swimming or underwater
+	if bubbles and bubbles:IsA("ParticleEmitter") then
+		bubbles.Enabled = inWater
+	end
+	if not inWater then
+		velocity.Enabled = false
+		humanoid.WalkSpeed = 20
+		if Flags.cruise then
+			humanoid.Jump = true
+		end
+		return
+	end
+
+	local speed = player:GetAttribute("SwimSpeed") or Config.BaseSwim
+	local wish = Vector3.zero
+	if Flags.cruise then
+		local progress = player:GetAttribute("Progress") or 0
+		local maxZ = Config.maxCruiseZ(progress)
+		local minZ = Config.StartZ + 30
+		if hrp.Position.Z > maxZ then
+			cruiseDir = -1
+		elseif hrp.Position.Z < minZ then
+			cruiseDir = 1
+		end
+		wish = Vector3.new(0, 0, cruiseDir)
+		humanoid:Move(Vector3.new(0, 0, cruiseDir), false)
+	else
+		local move = humanoid.MoveDirection
+		if move.Magnitude > 0.08 then
+			local look = camera.CFrame.LookVector
+			local flat = Vector3.new(look.X, 0, look.Z)
+			local pitch = 0
+			if flat.Magnitude > 0.05 then
+				local forward = math.clamp(move.Unit:Dot(flat.Unit), 0, 1)
+				pitch = look.Y * forward
+			end
+			wish = Vector3.new(move.X, pitch * move.Magnitude, move.Z)
+		end
+	end
+
+	if UserInputService:IsKeyDown(Enum.KeyCode.Space) or humanoid.Jump then
+		wish += Vector3.yAxis * 0.95
+	end
+	if diving() then
+		wish -= Vector3.yAxis * 0.95
+	end
+
+	local floorY = Config.floorAt(hrp.Position.Z)
+	if hrp.Position.Y < floorY + 7 then
+		wish += Vector3.yAxis * 0.8
+	end
+
+	if wish.Magnitude < 0.08 then
+		velocity.Enabled = false
+		return
+	end
+	velocity.VectorVelocity = wish.Unit * speed
+	velocity.Enabled = true
+end)
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+<Item class="LocalScript" referent="RBX11">
+<Properties>
+<string name="Name">UIClient</string>
+<ProtectedString name="Source"><![CDATA[local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local TweenService = game:GetService("TweenService")
+
+local Config = require(ReplicatedStorage:WaitForChild("Config"))
+local Flags = require(ReplicatedStorage:WaitForChild("ClientFlags"))
+local Remotes = ReplicatedStorage:WaitForChild("Remotes")
+local HatchRequest = Remotes:WaitForChild("HatchRequest") :: RemoteEvent
+local EquipRequest = Remotes:WaitForChild("EquipRequest") :: RemoteEvent
+local BestEquip = Remotes:WaitForChild("BestEquip") :: RemoteEvent
+local DeletePet = Remotes:WaitForChild("DeletePet") :: RemoteEvent
+local RebirthRequest = Remotes:WaitForChild("RebirthRequest") :: RemoteEvent
+local RedeemCode = Remotes:WaitForChild("RedeemCode") :: RemoteEvent
+local Notify = Remotes:WaitForChild("Notify") :: RemoteEvent
+
+local player = Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
+
+local INK = Color3.fromRGB(6, 32, 44)
+local DEEP = Color3.fromRGB(10, 58, 78)
+local FOAM = Color3.fromRGB(231, 246, 251)
+local MUTED = Color3.fromRGB(158, 196, 208)
+local CORAL = Color3.fromRGB(255, 111, 97)
+local SAND = Color3.fromRGB(240, 195, 106)
+local PEARL = Color3.fromRGB(255, 224, 138)
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "TideHatch"
+gui.ResetOnSpawn = false
+gui.IgnoreGuiInset = false
+gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+gui.Parent = playerGui
+
+local function corner(parent: Instance, r: number)
+	local c = Instance.new("UICorner")
+	c.CornerRadius = UDim.new(0, r)
+	c.Parent = parent
+	return c
+end
+
+local function stroke(parent: Instance, col: Color3, t: number)
+	local s = Instance.new("UIStroke")
+	s.Color = col
+	s.Thickness = t
+	s.Transparency = 0.35
+	s.Parent = parent
+	return s
+end
+
+local function label(parent: Instance, text: string, size: UDim2, pos: UDim2, fontSize: number, col: Color3): TextLabel
+	local t = Instance.new("TextLabel")
+	t.BackgroundTransparency = 1
+	t.Text = text
+	t.Size = size
+	t.Position = pos
+	t.Font = Enum.Font.GothamBold
+	t.TextSize = fontSize
+	t.TextColor3 = col
+	t.TextXAlignment = Enum.TextXAlignment.Left
+	t.TextWrapped = true
+	t.Parent = parent
+	return t
+end
+
+local pearlText = label(gui, "0 pearls", UDim2.new(0.62, 0, 0, 34), UDim2.fromOffset(12, 8), 26, PEARL)
+local multText = label(gui, "x1.00", UDim2.new(0.34, 0, 0, 34), UDim2.new(0.64, 0, 0, 8), 22, FOAM)
+multText.TextXAlignment = Enum.TextXAlignment.Right
+local zoneText = label(gui, "Sunlagoon", UDim2.new(0.7, 0, 0, 20), UDim2.fromOffset(12, 40), 15, MUTED)
+local saveText = label(gui, "", UDim2.new(0.94, 0, 0, 32), UDim2.fromOffset(12, 62), 13, SAND)
+saveText.TextWrapped = true
+
+local toast = label(gui, "", UDim2.new(0.8, 0, 0, 28), UDim2.new(0.5, 0, 0, 100), 20, FOAM)
+toast.AnchorPoint = Vector2.new(0.5, 0)
+toast.TextXAlignment = Enum.TextXAlignment.Center
+toast.TextTransparency = 1
+
+local card = Instance.new("Frame")
+card.Name = "HatchCard"
+card.Visible = false
+card.AnchorPoint = Vector2.new(0.5, 0.5)
+card.Position = UDim2.fromScale(0.5, 0.42)
+card.Size = UDim2.fromOffset(280, 150)
+card.BackgroundColor3 = INK
+card.Parent = gui
+corner(card, 18)
+stroke(card, SAND, 2)
+local cardSwatch = Instance.new("Frame")
+cardSwatch.Size = UDim2.fromOffset(36, 36)
+cardSwatch.Position = UDim2.fromOffset(16, 16)
+cardSwatch.BackgroundColor3 = PEARL
+cardSwatch.Parent = card
+corner(cardSwatch, 18)
+local cardTitle = label(card, "Hatched", UDim2.new(1, -70, 0, 28), UDim2.fromOffset(62, 14), 20, FOAM)
+local cardBody = label(card, "", UDim2.new(1, -32, 0, 70), UDim2.fromOffset(16, 64), 16, MUTED)
+
+local bar = Instance.new("Frame")
+bar.Name = "Bar"
+bar.AnchorPoint = Vector2.new(0.5, 1)
+bar.Position = UDim2.new(0.5, 0, 1, -16)
+bar.Size = UDim2.new(0.96, 0, 0, 52)
+bar.BackgroundTransparency = 1
+bar.Parent = gui
+local barLayout = Instance.new("UIListLayout")
+barLayout.FillDirection = Enum.FillDirection.Horizontal
+barLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+barLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+barLayout.Padding = UDim.new(0.02, 0)
+barLayout.Parent = bar
+
+local function button(text: string, col: Color3): TextButton
+	local b = Instance.new("TextButton")
+	b.Size = UDim2.new(0.23, 0, 1, 0)
+	b.BackgroundColor3 = col
+	b.Text = text
+	b.Font = Enum.Font.GothamBold
+	b.TextSize = 16
+	b.TextColor3 = INK
+	b.AutoButtonColor = true
+	b.Parent = bar
+	corner(b, 14)
+	return b
+end
+
+local hatchButton = button("Hatch", CORAL)
+local petsButton = button("Pets", Color3.fromRGB(130, 214, 196))
+local rebirthButton = button("Rebirth", SAND)
+local cruiseButton = button("Cruise", Color3.fromRGB(150, 196, 220))
+
+local dive = Instance.new("TextButton")
+dive.Name = "Dive"
+dive.AnchorPoint = Vector2.new(1, 0.5)
+dive.Position = UDim2.new(1, -14, 0.58, 0)
+dive.Size = UDim2.fromOffset(76, 76)
+dive.BackgroundColor3 = DEEP
+dive.Text = "Dive"
+dive.Font = Enum.Font.GothamBold
+dive.TextSize = 18
+dive.TextColor3 = FOAM
+dive.Parent = gui
+corner(dive, 38)
+stroke(dive, CORAL, 2)
+dive.MouseButton1Down:Connect(function()
+	Flags.dive = true
+end)
+dive.MouseButton1Up:Connect(function()
+	Flags.dive = false
+end)
+dive.MouseLeave:Connect(function()
+	Flags.dive = false
+end)
+
+local panel = Instance.new("Frame")
+panel.Name = "Panel"
+panel.Visible = false
+panel.AnchorPoint = Vector2.new(0.5, 1)
+panel.Position = UDim2.new(0.5, 0, 1, -78)
+panel.Size = UDim2.new(0.94, 0, 0.52, 0)
+panel.BackgroundColor3 = INK
+panel.Parent = gui
+corner(panel, 18)
+stroke(panel, Color3.fromRGB(40, 110, 130), 1.5)
+
+local panelTitle = label(panel, "Hatch", UDim2.new(0.7, 0, 0, 28), UDim2.fromOffset(14, 10), 20, FOAM)
+local close = Instance.new("TextButton")
+close.Size = UDim2.fromOffset(44, 32)
+close.Position = UDim2.new(1, -54, 0, 8)
+close.BackgroundColor3 = DEEP
+close.Text = "X"
+close.Font = Enum.Font.GothamBold
+close.TextSize = 16
+close.TextColor3 = FOAM
+close.Parent = panel
+corner(close, 10)
+
+local scroll = Instance.new("ScrollingFrame")
+scroll.Name = "List"
+scroll.Position = UDim2.fromOffset(10, 46)
+scroll.Size = UDim2.new(1, -20, 1, -56)
+scroll.BackgroundTransparency = 1
+scroll.BorderSizePixel = 0
+scroll.ScrollBarThickness = 6
+scroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+scroll.CanvasSize = UDim2.new()
+scroll.ScrollingDirection = Enum.ScrollingDirection.Y
+scroll.Parent = panel
+local list = Instance.new("UIListLayout")
+list.Padding = UDim.new(0, 8)
+list.SortOrder = Enum.SortOrder.LayoutOrder
+list.Parent = scroll
+
+local page = "hatch"
+local confirmRebirth = false
+local pendingDelete = ""
+
+local function clearList()
+	for _, child in scroll:GetChildren() do
+		if child:IsA("GuiObject") then
+			child:Destroy()
+		end
+	end
+end
+
+local function row(): Frame
+	local f = Instance.new("Frame")
+	f.Size = UDim2.new(1, -8, 0, 86)
+	f.BackgroundColor3 = DEEP
+	f.Parent = scroll
+	corner(f, 12)
+	return f
+end
+
+local function tinyButton(parent: Instance, text: string, x: number, col: Color3): TextButton
+	local b = Instance.new("TextButton")
+	b.Size = UDim2.fromOffset(74, 32)
+	b.Position = UDim2.new(1, x, 0.5, -16)
+	b.BackgroundColor3 = col
+	b.Text = text
+	b.Font = Enum.Font.GothamBold
+	b.TextSize = 14
+	b.TextColor3 = INK
+	b.Parent = parent
+	corner(b, 10)
+	return b
+end
+
+local function equippedSet()
+	local raw = player:FindFirstChild("PetsJson")
+	local set = {}
+	local pets = {}
+	if raw and raw:IsA("StringValue") and raw.Value ~= "" then
+		local ok, decoded = pcall(function()
+			return game:GetService("HttpService"):JSONDecode(raw.Value)
+		end)
+		if ok and type(decoded) == "table" then
+			pets = decoded.pets or {}
+			for _, uid in decoded.equipped or {} do
+				set[uid] = true
+			end
+		end
+	end
+	return pets, set
+end
+
+local function render()
+	clearList()
+	local rebirths = 0
+	local stats = player:FindFirstChild("leaderstats")
+	local rebirthValue = stats and stats:FindFirstChild("Rebirths")
+	if rebirthValue and rebirthValue:IsA("IntValue") then
+		rebirths = rebirthValue.Value
+	end
+	if page == "hatch" then
+		panelTitle.Text = "Hatch"
+		for _, egg in Config.Eggs do
+			local f = row()
+			local sw = Instance.new("Frame")
+			sw.Size = UDim2.fromOffset(28, 36)
+			sw.Position = UDim2.fromOffset(10, 12)
+			sw.BackgroundColor3 = Config.rgb(egg.color)
+			sw.Parent = f
+			corner(sw, 12)
+			local band = Instance.new("Frame")
+			band.Size = UDim2.new(1, 0, 0, 6)
+			band.Position = UDim2.fromScale(0, 0.45)
+			band.BackgroundColor3 = Config.rgb(egg.band)
+			band.BorderSizePixel = 0
+			band.Parent = sw
+			label(f, egg.name, UDim2.new(0.55, 0, 0, 22), UDim2.fromOffset(48, 8), 16, FOAM)
+			label(f, Config.compact(egg.cost) .. " pearls", UDim2.new(0.5, 0, 0, 18), UDim2.fromOffset(48, 30), 14, PEARL)
+			local odds = {}
+			for _, rowOdds in Config.eggOdds(egg.id, rebirths) do
+				local def = Config.PetById[rowOdds.id]
+				if def then
+					table.insert(odds, def.rarity:sub(1, 1) .. " " .. tostring(math.floor(rowOdds.chance * 100 + 0.5)) .. "%")
+				end
+			end
+			label(f, table.concat(odds, "  "), UDim2.new(0.62, 0, 0, 28), UDim2.fromOffset(48, 50), 12, MUTED)
+			local b = tinyButton(f, "Hatch", -84, CORAL)
+			b.MouseButton1Click:Connect(function()
+				HatchRequest:FireServer(egg.id)
+			end)
+		end
+	elseif page == "pets" then
+		local pets, eq = equippedSet()
+		local slots = player:GetAttribute("Slots") or 3
+		local count = 0
+		for _ in eq do
+			count += 1
+		end
+		panelTitle.Text = "Pets  " .. tostring(count) .. "/" .. tostring(slots)
+		local bestRow = row()
+		bestRow.Size = UDim2.new(1, -8, 0, 48)
+		label(bestRow, "Equip your strongest pets.", UDim2.new(0.6, 0, 1, 0), UDim2.fromOffset(10, 0), 14, MUTED)
+		local best = tinyButton(bestRow, "Best", -84, SAND)
+		best.MouseButton1Click:Connect(function()
+			BestEquip:FireServer()
+		end)
+		table.sort(pets, function(a, b)
+			local da = Config.PetById[a.id]
+			local db = Config.PetById[b.id]
+			local ra = da and Config.Rarities[da.rarity].rank or 0
+			local rb = db and Config.Rarities[db.rarity].rank or 0
+			if ra == rb then
+				return (a.level or 1) > (b.level or 1)
+			end
+			return ra > rb
+		end)
+		if #pets == 0 then
+			local f = row()
+			label(f, "No pets yet. Hatch a Bubble Egg.", UDim2.new(1, -20, 1, -16), UDim2.fromOffset(10, 8), 15, MUTED)
+		end
+		for _, pet in pets do
+			local def = Config.PetById[pet.id]
+			if def then
+				local f = row()
+				local sw = Instance.new("Frame")
+				sw.Size = UDim2.fromOffset(28, 28)
+				sw.Position = UDim2.fromOffset(10, 12)
+				sw.BackgroundColor3 = Config.rgb(def.color)
+				sw.Parent = f
+				corner(sw, 14)
+				local rarity = Config.Rarities[def.rarity]
+				label(f, def.name .. "  Lv " .. tostring(pet.level), UDim2.new(0.48, 0, 0, 22), UDim2.fromOffset(48, 8), 15, FOAM)
+				label(f, def.rarity .. "   x" .. string.format("%.2f", Config.powerOf(pet.id, pet.level)), UDim2.new(0.5, 0, 0, 18), UDim2.fromOffset(48, 32), 13, Config.rgb(rarity.color))
+				local on = eq[pet.uid] == true
+				local b = tinyButton(f, if on then "On" else "Equip", -164, if on then SAND else Color3.fromRGB(130, 214, 196))
+				b.MouseButton1Click:Connect(function()
+					EquipRequest:FireServer(pet.uid)
+				end)
+				local del = tinyButton(f, if pendingDelete == pet.uid then "Sure?" else "Drop", -84, CORAL)
+				del.MouseButton1Click:Connect(function()
+					if pendingDelete == pet.uid then
+						pendingDelete = ""
+						DeletePet:FireServer(pet.uid)
+					else
+						pendingDelete = pet.uid
+						render()
+					end
+				end)
+			end
+		end
+	else
+		panelTitle.Text = "Rebirth"
+		local pearls = 0
+		local pearlValue = stats and stats:FindFirstChild("Pearls")
+		if pearlValue and pearlValue:IsA("IntValue") then
+			pearls = pearlValue.Value
+		end
+		local cost = Config.rebirthCost(rebirths)
+		local f = row()
+		f.Size = UDim2.new(1, -8, 0, 150)
+		label(f, "Rebirths " .. tostring(rebirths) .. "   next x" .. string.format("%.1f", Config.rebirthMult(rebirths + 1)), UDim2.new(1, -16, 0, 24), UDim2.fromOffset(10, 8), 15, FOAM)
+		label(f, "Cost " .. Config.compact(cost) .. " pearls. You have " .. Config.compact(pearls) .. ".", UDim2.new(1, -16, 0, 36), UDim2.fromOffset(10, 34), 14, MUTED)
+		label(f, "You keep pets. Pearls reset. +1 equip slot up to 8.", UDim2.new(1, -16, 0, 32), UDim2.fromOffset(10, 70), 14, MUTED)
+		local b = tinyButton(f, if confirmRebirth then "Confirm" else "Rebirth", -96, SAND)
+		b.Size = UDim2.fromOffset(88, 32)
+		b.MouseButton1Click:Connect(function()
+			if not confirmRebirth then
+				confirmRebirth = true
+				render()
+				task.delay(4, function()
+					if confirmRebirth then
+						confirmRebirth = false
+						if page == "rebirth" then
+							render()
+						end
+					end
+				end)
+			else
+				confirmRebirth = false
+				RebirthRequest:FireServer()
+			end
+		end)
+		local codes = row()
+		label(codes, "Codes: TIDAL, REEF, PEARL", UDim2.new(1, -16, 0, 20), UDim2.fromOffset(10, 8), 13, MUTED)
+		local box = Instance.new("TextBox")
+		box.Size = UDim2.new(0.55, 0, 0, 32)
+		box.Position = UDim2.fromOffset(10, 40)
+		box.BackgroundColor3 = INK
+		box.TextColor3 = FOAM
+		box.PlaceholderText = "Enter code"
+		box.PlaceholderColor3 = MUTED
+		box.Font = Enum.Font.GothamBold
+		box.TextSize = 16
+		box.ClearTextOnFocus = false
+		box.Text = ""
+		box.Parent = codes
+		corner(box, 8)
+		local go = tinyButton(codes, "Redeem", -84, CORAL)
+		go.MouseButton1Click:Connect(function()
+			RedeemCode:FireServer(box.Text)
+		end)
+	end
+end
+
+local function open(which: string)
+	if panel.Visible and page == which then
+		panel.Visible = false
+		return
+	end
+	page = which
+	panel.Visible = true
+	confirmRebirth = false
+	render()
+end
+
+hatchButton.MouseButton1Click:Connect(function()
+	open("hatch")
+end)
+petsButton.MouseButton1Click:Connect(function()
+	open("pets")
+end)
+rebirthButton.MouseButton1Click:Connect(function()
+	open("rebirth")
+end)
+cruiseButton.MouseButton1Click:Connect(function()
+	Flags.cruise = not Flags.cruise
+	cruiseButton.Text = if Flags.cruise then "Cruising" else "Cruise"
+	cruiseButton.BackgroundColor3 = if Flags.cruise then SAND else Color3.fromRGB(150, 196, 220)
+end)
+close.MouseButton1Click:Connect(function()
+	panel.Visible = false
+end)
+
+local function refreshHud()
+	local stats = player:FindFirstChild("leaderstats")
+	local pearls = stats and stats:FindFirstChild("Pearls")
+	local rebirths = stats and stats:FindFirstChild("Rebirths")
+	local amount = if pearls and pearls:IsA("IntValue") then pearls.Value else 0
+	pearlText.Text = Config.compact(amount) .. " pearls"
+	local mult = player:GetAttribute("Mult") or 1
+	local reb = if rebirths and rebirths:IsA("IntValue") then rebirths.Value else 0
+	multText.Text = string.format("x%.2f", mult) .. "  R" .. tostring(reb)
+	local mode = player:GetAttribute("SaveMode")
+	if mode == "session" then
+		saveText.Text = "Studio saves are off until you enable API access. Publish and they save on their own."
+	elseif mode == "locked" then
+		saveText.Text = "Cloud save did not load. This session will not overwrite it."
+	else
+		saveText.Text = "Swim the zones. Pets multiply pearls."
+	end
+end
+
+local pendingPearls = 0
+local pearlQueued = false
+local function flash(text: string, col: Color3)
+	toast.Text = text
+	toast.TextColor3 = col
+	toast.TextTransparency = 0
+	local tween = TweenService:Create(toast, TweenInfo.new(0.8, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+		TextTransparency = 1,
+		Position = UDim2.new(0.5, 0, 0, 78),
+	})
+	toast.Position = UDim2.new(0.5, 0, 0, 100)
+	tween:Play()
+end
+
+local function showHatch(payload)
+	card.Visible = true
+	cardSwatch.BackgroundColor3 = Config.rgb(payload.color or { 255, 255, 255 })
+	local rarity = payload.rarity or ""
+	local info = Config.Rarities[rarity]
+	cardTitle.Text = payload.name or "Pet"
+	cardTitle.TextColor3 = if info then Config.rgb(info.color) else FOAM
+	if payload.leveled then
+		cardBody.Text = rarity .. " leveled up to " .. tostring(payload.level) .. "."
+	else
+		cardBody.Text = rarity .. " joined your reef. Level " .. tostring(payload.level) .. "."
+	end
+	card.Size = UDim2.fromOffset(240, 130)
+	TweenService:Create(card, TweenInfo.new(0.18, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+		Size = UDim2.fromOffset(280, 150),
+	}):Play()
+	task.delay(2.8, function()
+		card.Visible = false
+	end)
+end
+
+Notify.OnClientEvent:Connect(function(payload)
+	if type(payload) ~= "table" then
+		return
+	end
+	if payload.kind == "pearl" then
+		pendingPearls += payload.amount or 0
+		if pearlQueued then
+			return
+		end
+		pearlQueued = true
+		task.delay(0.12, function()
+			flash("+" .. Config.compact(pendingPearls), PEARL)
+			pendingPearls = 0
+			pearlQueued = false
+		end)
+	elseif payload.kind == "hatch" then
+		showHatch(payload)
+		if panel.Visible then
+			render()
+		end
+	elseif payload.kind == "toast" then
+		flash(payload.text or "", FOAM)
+		if panel.Visible then
+			render()
+		end
+	end
+end)
+
+local function hookStats(stats: Instance)
+	local pearls = stats:WaitForChild("Pearls")
+	local rebirths = stats:WaitForChild("Rebirths")
+	pearls.Changed:Connect(refreshHud)
+	rebirths.Changed:Connect(refreshHud)
+	refreshHud()
+end
+
+player.ChildAdded:Connect(function(child)
+	if child.Name == "leaderstats" then
+		hookStats(child)
+	elseif child.Name == "PetsJson" and child:IsA("StringValue") then
+		child.Changed:Connect(function()
+			if panel.Visible and page == "pets" then
+				render()
+			end
+		end)
+	end
+end)
+if player:FindFirstChild("leaderstats") then
+	hookStats(player.leaderstats)
+end
+
+player:GetAttributeChangedSignal("Mult"):Connect(refreshHud)
+player:GetAttributeChangedSignal("SaveMode"):Connect(refreshHud)
+player:GetAttributeChangedSignal("Loaded"):Connect(refreshHud)
+
+task.spawn(function()
+	while true do
+		local character = player.Character
+		local hrp = character and character:FindFirstChild("HumanoidRootPart")
+		if hrp and hrp:IsA("BasePart") then
+			local here = "Open water"
+			for index, zone in Config.Zones do
+				local _, z0, z1 = Config.zoneBounds(index)
+				if hrp.Position.Z >= z0 - 8 and hrp.Position.Z <= z1 + 8 then
+					here = zone.name
+					break
+				end
+			end
+			zoneText.Text = here
+		end
+		task.wait(0.35)
+	end
+end)
+
+refreshHud()
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="SoundService" referent="RBX20">
+<Properties>
+<string name="Name">SoundService</string>
+</Properties>
+</Item>
+</roblox>
