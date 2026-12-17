@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
-<Item class="Workspace" referent="RBX105">
+<Item class="Workspace" referent="RBX107">
 <Properties>
 <string name="Name">Workspace</string>
-<Ref name="CurrentCamera">RBX14</Ref>
+<Ref name="CurrentCamera">RBX16</Ref>
 <float name="Gravity">180</float>
 </Properties>
-<Item class="Folder" referent="RBX103">
+<Item class="Folder" referent="RBX105">
 <Properties>
 <string name="Name">TideWorld</string>
 </Properties>
-<Item class="Part" referent="RBX15">
+<Item class="Part" referent="RBX17">
 <Properties>
 <string name="Name">Beach</string>
 <bool name="Anchored">true</bool>
@@ -35,7 +35,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX16">
+<Item class="Part" referent="RBX18">
 <Properties>
 <string name="Name">Dock</string>
 <bool name="Anchored">true</bool>
@@ -60,7 +60,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX17">
+<Item class="Part" referent="RBX19">
 <Properties>
 <string name="Name">Step</string>
 <bool name="Anchored">true</bool>
@@ -85,7 +85,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX18">
+<Item class="Part" referent="RBX20">
 <Properties>
 <string name="Name">Step</string>
 <bool name="Anchored">true</bool>
@@ -110,7 +110,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX19">
+<Item class="Part" referent="RBX21">
 <Properties>
 <string name="Name">Step</string>
 <bool name="Anchored">true</bool>
@@ -135,7 +135,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX20">
+<Item class="Part" referent="RBX22">
 <Properties>
 <string name="Name">Step</string>
 <bool name="Anchored">true</bool>
@@ -160,7 +160,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX21">
+<Item class="Part" referent="RBX23">
 <Properties>
 <string name="Name">Step</string>
 <bool name="Anchored">true</bool>
@@ -185,7 +185,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="SpawnLocation" referent="RBX22">
+<Item class="SpawnLocation" referent="RBX24">
 <Properties>
 <string name="Name">Spawn</string>
 <bool name="Anchored">true</bool>
@@ -208,7 +208,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX23">
+<Item class="Part" referent="RBX25">
 <Properties>
 <string name="Name">Sign</string>
 <bool name="Anchored">true</bool>
@@ -233,7 +233,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX24">
+<Item class="Part" referent="RBX26">
 <Properties>
 <string name="Name">SignGlow</string>
 <bool name="Anchored">true</bool>
@@ -258,7 +258,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX25">
+<Item class="Part" referent="RBX27">
 <Properties>
 <string name="Name">Floor</string>
 <bool name="Anchored">true</bool>
@@ -283,7 +283,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX26">
+<Item class="Part" referent="RBX28">
 <Properties>
 <string name="Name">WaterPreview</string>
 <bool name="Anchored">true</bool>
@@ -308,7 +308,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX27">
+<Item class="Part" referent="RBX29">
 <Properties>
 <string name="Name">SunlagoonMarker</string>
 <bool name="Anchored">true</bool>
@@ -333,7 +333,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX28">
+<Item class="Part" referent="RBX30">
 <Properties>
 <string name="Name">bubblePad</string>
 <bool name="Anchored">true</bool>
@@ -358,7 +358,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX29">
+<Item class="Part" referent="RBX31">
 <Properties>
 <string name="Name">Post</string>
 <bool name="Anchored">true</bool>
@@ -383,7 +383,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX31">
+<Item class="Part" referent="RBX33">
 <Properties>
 <string name="Name">Egg</string>
 <bool name="Anchored">true</bool>
@@ -401,7 +401,7 @@
 <R20>0</R20><R21>0</R21><R22>1</R22>
 </CoordinateFrame>
 </Properties>
-<Item class="ProximityPrompt" referent="RBX30">
+<Item class="ProximityPrompt" referent="RBX32">
 <Properties>
 <string name="Name">bubble</string>
 <string name="ActionText">Hatch</string>
@@ -413,7 +413,7 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Part" referent="RBX32">
+<Item class="Part" referent="RBX34">
 <Properties>
 <string name="Name">Band</string>
 <bool name="Anchored">true</bool>
@@ -438,7 +438,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX33">
+<Item class="Part" referent="RBX35">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -463,7 +463,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX34">
+<Item class="Part" referent="RBX36">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -488,7 +488,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX35">
+<Item class="Part" referent="RBX37">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -513,7 +513,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX36">
+<Item class="Part" referent="RBX38">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -538,7 +538,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX37">
+<Item class="Part" referent="RBX39">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -563,7 +563,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX38">
+<Item class="Part" referent="RBX40">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -588,7 +588,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX39">
+<Item class="Part" referent="RBX41">
 <Properties>
 <string name="Name">Gate1</string>
 <bool name="Anchored">true</bool>
@@ -613,7 +613,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX40">
+<Item class="Part" referent="RBX42">
 <Properties>
 <string name="Name">Floor</string>
 <bool name="Anchored">true</bool>
@@ -638,7 +638,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX41">
+<Item class="Part" referent="RBX43">
 <Properties>
 <string name="Name">WaterPreview</string>
 <bool name="Anchored">true</bool>
@@ -663,7 +663,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX42">
+<Item class="Part" referent="RBX44">
 <Properties>
 <string name="Name">CoralGroveMarker</string>
 <bool name="Anchored">true</bool>
@@ -688,7 +688,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX43">
+<Item class="Part" referent="RBX45">
 <Properties>
 <string name="Name">coralPad</string>
 <bool name="Anchored">true</bool>
@@ -713,7 +713,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX44">
+<Item class="Part" referent="RBX46">
 <Properties>
 <string name="Name">Post</string>
 <bool name="Anchored">true</bool>
@@ -738,7 +738,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX46">
+<Item class="Part" referent="RBX48">
 <Properties>
 <string name="Name">Egg</string>
 <bool name="Anchored">true</bool>
@@ -756,7 +756,7 @@
 <R20>0</R20><R21>0</R21><R22>1</R22>
 </CoordinateFrame>
 </Properties>
-<Item class="ProximityPrompt" referent="RBX45">
+<Item class="ProximityPrompt" referent="RBX47">
 <Properties>
 <string name="Name">coral</string>
 <string name="ActionText">Hatch</string>
@@ -768,7 +768,7 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Part" referent="RBX47">
+<Item class="Part" referent="RBX49">
 <Properties>
 <string name="Name">Band</string>
 <bool name="Anchored">true</bool>
@@ -793,7 +793,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX48">
+<Item class="Part" referent="RBX50">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -818,7 +818,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX49">
+<Item class="Part" referent="RBX51">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -843,7 +843,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX50">
+<Item class="Part" referent="RBX52">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -868,7 +868,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX51">
+<Item class="Part" referent="RBX53">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -893,7 +893,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX52">
+<Item class="Part" referent="RBX54">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -918,7 +918,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX53">
+<Item class="Part" referent="RBX55">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -943,7 +943,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX54">
+<Item class="Part" referent="RBX56">
 <Properties>
 <string name="Name">Gate2</string>
 <bool name="Anchored">true</bool>
@@ -968,7 +968,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX55">
+<Item class="Part" referent="RBX57">
 <Properties>
 <string name="Name">Floor</string>
 <bool name="Anchored">true</bool>
@@ -993,7 +993,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX56">
+<Item class="Part" referent="RBX58">
 <Properties>
 <string name="Name">WaterPreview</string>
 <bool name="Anchored">true</bool>
@@ -1018,7 +1018,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX57">
+<Item class="Part" referent="RBX59">
 <Properties>
 <string name="Name">KelpTrenchMarker</string>
 <bool name="Anchored">true</bool>
@@ -1043,7 +1043,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX58">
+<Item class="Part" referent="RBX60">
 <Properties>
 <string name="Name">kelpPad</string>
 <bool name="Anchored">true</bool>
@@ -1068,7 +1068,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX59">
+<Item class="Part" referent="RBX61">
 <Properties>
 <string name="Name">Post</string>
 <bool name="Anchored">true</bool>
@@ -1093,7 +1093,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX61">
+<Item class="Part" referent="RBX63">
 <Properties>
 <string name="Name">Egg</string>
 <bool name="Anchored">true</bool>
@@ -1111,7 +1111,7 @@
 <R20>0</R20><R21>0</R21><R22>1</R22>
 </CoordinateFrame>
 </Properties>
-<Item class="ProximityPrompt" referent="RBX60">
+<Item class="ProximityPrompt" referent="RBX62">
 <Properties>
 <string name="Name">kelp</string>
 <string name="ActionText">Hatch</string>
@@ -1123,7 +1123,7 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Part" referent="RBX62">
+<Item class="Part" referent="RBX64">
 <Properties>
 <string name="Name">Band</string>
 <bool name="Anchored">true</bool>
@@ -1148,7 +1148,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX63">
+<Item class="Part" referent="RBX65">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1173,7 +1173,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX64">
+<Item class="Part" referent="RBX66">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1198,7 +1198,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX65">
+<Item class="Part" referent="RBX67">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1223,7 +1223,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX66">
+<Item class="Part" referent="RBX68">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1248,7 +1248,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX67">
+<Item class="Part" referent="RBX69">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1273,7 +1273,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX68">
+<Item class="Part" referent="RBX70">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1298,7 +1298,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX69">
+<Item class="Part" referent="RBX71">
 <Properties>
 <string name="Name">Gate3</string>
 <bool name="Anchored">true</bool>
@@ -1323,7 +1323,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX70">
+<Item class="Part" referent="RBX72">
 <Properties>
 <string name="Name">Floor</string>
 <bool name="Anchored">true</bool>
@@ -1348,7 +1348,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX71">
+<Item class="Part" referent="RBX73">
 <Properties>
 <string name="Name">WaterPreview</string>
 <bool name="Anchored">true</bool>
@@ -1373,7 +1373,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX72">
+<Item class="Part" referent="RBX74">
 <Properties>
 <string name="Name">AbyssGateMarker</string>
 <bool name="Anchored">true</bool>
@@ -1398,7 +1398,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX73">
+<Item class="Part" referent="RBX75">
 <Properties>
 <string name="Name">abyssPad</string>
 <bool name="Anchored">true</bool>
@@ -1423,7 +1423,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX74">
+<Item class="Part" referent="RBX76">
 <Properties>
 <string name="Name">Post</string>
 <bool name="Anchored">true</bool>
@@ -1448,7 +1448,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX76">
+<Item class="Part" referent="RBX78">
 <Properties>
 <string name="Name">Egg</string>
 <bool name="Anchored">true</bool>
@@ -1466,7 +1466,7 @@
 <R20>0</R20><R21>0</R21><R22>1</R22>
 </CoordinateFrame>
 </Properties>
-<Item class="ProximityPrompt" referent="RBX75">
+<Item class="ProximityPrompt" referent="RBX77">
 <Properties>
 <string name="Name">abyss</string>
 <string name="ActionText">Hatch</string>
@@ -1478,7 +1478,7 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Part" referent="RBX77">
+<Item class="Part" referent="RBX79">
 <Properties>
 <string name="Name">Band</string>
 <bool name="Anchored">true</bool>
@@ -1503,7 +1503,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX78">
+<Item class="Part" referent="RBX80">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1528,7 +1528,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX79">
+<Item class="Part" referent="RBX81">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1553,7 +1553,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX80">
+<Item class="Part" referent="RBX82">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1578,7 +1578,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX81">
+<Item class="Part" referent="RBX83">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1603,7 +1603,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX82">
+<Item class="Part" referent="RBX84">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1628,7 +1628,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX83">
+<Item class="Part" referent="RBX85">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1653,7 +1653,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX84">
+<Item class="Part" referent="RBX86">
 <Properties>
 <string name="Name">Gate4</string>
 <bool name="Anchored">true</bool>
@@ -1678,7 +1678,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX85">
+<Item class="Part" referent="RBX87">
 <Properties>
 <string name="Name">Floor</string>
 <bool name="Anchored">true</bool>
@@ -1703,7 +1703,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX86">
+<Item class="Part" referent="RBX88">
 <Properties>
 <string name="Name">WaterPreview</string>
 <bool name="Anchored">true</bool>
@@ -1728,7 +1728,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX87">
+<Item class="Part" referent="RBX89">
 <Properties>
 <string name="Name">MythicVentMarker</string>
 <bool name="Anchored">true</bool>
@@ -1753,7 +1753,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX88">
+<Item class="Part" referent="RBX90">
 <Properties>
 <string name="Name">ventPad</string>
 <bool name="Anchored">true</bool>
@@ -1778,7 +1778,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX89">
+<Item class="Part" referent="RBX91">
 <Properties>
 <string name="Name">Post</string>
 <bool name="Anchored">true</bool>
@@ -1803,7 +1803,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX91">
+<Item class="Part" referent="RBX93">
 <Properties>
 <string name="Name">Egg</string>
 <bool name="Anchored">true</bool>
@@ -1821,7 +1821,7 @@
 <R20>0</R20><R21>0</R21><R22>1</R22>
 </CoordinateFrame>
 </Properties>
-<Item class="ProximityPrompt" referent="RBX90">
+<Item class="ProximityPrompt" referent="RBX92">
 <Properties>
 <string name="Name">vent</string>
 <string name="ActionText">Hatch</string>
@@ -1833,7 +1833,7 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Part" referent="RBX92">
+<Item class="Part" referent="RBX94">
 <Properties>
 <string name="Name">Band</string>
 <bool name="Anchored">true</bool>
@@ -1858,7 +1858,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX93">
+<Item class="Part" referent="RBX95">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1883,7 +1883,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX94">
+<Item class="Part" referent="RBX96">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1908,7 +1908,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX95">
+<Item class="Part" referent="RBX97">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1933,7 +1933,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX96">
+<Item class="Part" referent="RBX98">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1958,7 +1958,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX97">
+<Item class="Part" referent="RBX99">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1983,7 +1983,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX98">
+<Item class="Part" referent="RBX100">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -2008,7 +2008,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX99">
+<Item class="Part" referent="RBX101">
 <Properties>
 <string name="Name">WallL</string>
 <bool name="Anchored">true</bool>
@@ -2033,7 +2033,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX100">
+<Item class="Part" referent="RBX102">
 <Properties>
 <string name="Name">WallR</string>
 <bool name="Anchored">true</bool>
@@ -2058,7 +2058,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX101">
+<Item class="Part" referent="RBX103">
 <Properties>
 <string name="Name">WallBack</string>
 <bool name="Anchored">true</bool>
@@ -2083,7 +2083,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX102">
+<Item class="Part" referent="RBX104">
 <Properties>
 <string name="Name">WallFront</string>
 <bool name="Anchored">true</bool>
@@ -2109,12 +2109,12 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Folder" referent="RBX104">
+<Item class="Folder" referent="RBX106">
 <Properties>
 <string name="Name">TidePets</string>
 </Properties>
 </Item>
-<Item class="Camera" referent="RBX14">
+<Item class="Camera" referent="RBX16">
 <Properties>
 <string name="Name">Camera</string>
 <CoordinateFrame name="CFrame">
@@ -2127,7 +2127,7 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Lighting" referent="RBX106">
+<Item class="Lighting" referent="RBX108">
 <Properties>
 <string name="Name">Lighting</string>
 <float name="Brightness">2.6</float>
@@ -2140,11 +2140,11 @@
 <Color3uint8 name="FogColor">4290437864</Color3uint8>
 </Properties>
 </Item>
-<Item class="ReplicatedStorage" referent="RBX9">
+<Item class="ReplicatedStorage" referent="RBX11">
 <Properties>
 <string name="Name">ReplicatedStorage</string>
 </Properties>
-<Item class="ModuleScript" referent="RBX7">
+<Item class="ModuleScript" referent="RBX8">
 <Properties>
 <string name="Name">Config</string>
 <ProtectedString name="Source"><![CDATA[-- Tide Hatch shared config. Server and client both require this module.
@@ -2474,7 +2474,7 @@ return Config
 <bool name="Disabled">false</bool>
 </Properties>
 </Item>
-<Item class="ModuleScript" referent="RBX8">
+<Item class="ModuleScript" referent="RBX9">
 <Properties>
 <string name="Name">ClientFlags</string>
 <ProtectedString name="Source"><![CDATA[-- Per-machine flags shared by the swim and UI local scripts.
@@ -2488,12 +2488,68 @@ return Flags
 <bool name="Disabled">false</bool>
 </Properties>
 </Item>
+<Item class="ModuleScript" referent="RBX10">
+<Properties>
+<string name="Name">Waves</string>
+<ProtectedString name="Source"><![CDATA[-- Dynamic water as a sum of traveling sine waves.
+-- A point (x, z) at time t sits on:
+--   height = Σ amplitude * sin(direction · (x, z) * frequency + time * speed)
+-- The slope of that field is the current. Steeper water pushes harder.
+-- Deeper zones multiply the amplitude, so Sunlagoon stays gentle and the vent chops.
+
+local Config = require(script.Parent:WaitForChild("Config"))
+
+local Waves = {}
+
+local BANDS = {
+	{ frequency = 0.075, speed = 1.15, amplitude = 1.2, direction = Vector2.new(1, 0.2) },
+	{ frequency = 0.042, speed = -0.72, amplitude = 0.9, direction = Vector2.new(-0.15, 1) },
+	{ frequency = 0.12, speed = 1.7, amplitude = 0.38, direction = Vector2.new(0.65, 0.75) },
+}
+
+function Waves.chop(z: number): number
+	local span = math.max(1, Config.mapEndZ() - Config.StartZ)
+	local along = math.clamp((z - Config.StartZ) / span, 0, 1)
+	return 0.35 + along * 1.85
+end
+
+function Waves.sample(x: number, z: number, t: number): (number, Vector3)
+	local chop = Waves.chop(z)
+	local height = 0
+	local slopeX = 0
+	local slopeZ = 0
+	for _, band in BANDS do
+		local direction = band.direction.Unit
+		local phase = (x * direction.X + z * direction.Y) * band.frequency + t * band.speed
+		local sine = math.sin(phase)
+		local cosine = math.cos(phase)
+		local amplitude = band.amplitude * chop
+		height += amplitude * sine
+		local slope = amplitude * cosine * band.frequency
+		slopeX += slope * direction.X
+		slopeZ += slope * direction.Y
+	end
+	-- Flow downhill off each wave, plus a longshore drift that strengthens offshore.
+	local current = Vector3.new(-slopeX * 7 + chop * 0.4, (chop - 0.9) * 0.35, -slopeZ * 7 + 0.25 + chop * 0.15)
+	return height, current
+end
+
+function Waves.surfaceY(x: number, z: number, t: number): number
+	local height = Waves.sample(x, z, t)
+	return Config.SurfaceY + height
+end
+
+return Waves
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
 </Item>
-<Item class="ServerScriptService" referent="RBX107">
+</Item>
+<Item class="ServerScriptService" referent="RBX109">
 <Properties>
 <string name="Name">ServerScriptService</string>
 </Properties>
-<Item class="Script" referent="RBX6">
+<Item class="Script" referent="RBX7">
 <Properties>
 <string name="Name">TideServer</string>
 <ProtectedString name="Source"><![CDATA[-- Tide Hatch
@@ -2515,12 +2571,14 @@ for _, name in { "HatchRequest", "EquipRequest", "BestEquip", "DeletePet", "Rebi
 end
 
 local World = require(script:WaitForChild("World"))
+local Water = require(script:WaitForChild("Water"))
 local Data = require(script:WaitForChild("Data"))
 local Pets = require(script:WaitForChild("Pets"))
 local Pearls = require(script:WaitForChild("Pearls"))
 local Hatch = require(script:WaitForChild("Hatch"))
 
 World.build()
+Water.start()
 Pets.start()
 Data.onChanged(function(player)
 	World.applyProgress(player)
@@ -3014,6 +3072,92 @@ return World
 </Item>
 <Item class="ModuleScript" referent="RBX2">
 <Properties>
+<string name="Name">Water</string>
+<ProtectedString name="Source"><![CDATA[-- Moves Roblox terrain waves and a field of foam with the shared wave function.
+-- Terrain water is one global surface, so Lua cannot reshape each voxel.
+-- WaveSize and WaveSpeed still change over time, and the foam rides the sine field
+-- so the surface reads as moving water instead of a flat fill.
+
+local RunService = game:GetService("RunService")
+
+local Config = require(game:GetService("ReplicatedStorage"):WaitForChild("Config"))
+local Waves = require(game:GetService("ReplicatedStorage"):WaitForChild("Waves"))
+
+local Water = {}
+
+local function foam(parent: Instance, x: number, z: number)
+	local part = Instance.new("Part")
+	part.Name = "Foam"
+	part.Shape = Enum.PartType.Ball
+	part.Size = Vector3.new(1.6, 0.45, 1.6)
+	part.Anchored = true
+	part.CanCollide = false
+	part.CanTouch = false
+	part.CanQuery = false
+	part.CastShadow = false
+	part.Material = Enum.Material.Neon
+	part.Color = Color3.fromRGB(232, 248, 255)
+	part.Transparency = 0.2
+	part:SetAttribute("HomeX", x)
+	part:SetAttribute("HomeZ", z)
+	part.Parent = parent
+	return part
+end
+
+function Water.start()
+	local folder = workspace:FindFirstChild("TideFoam")
+	if not folder then
+		folder = Instance.new("Folder")
+		folder.Name = "TideFoam"
+		folder.Parent = workspace
+	end
+	if #folder:GetChildren() == 0 then
+		local rng = Random.new(11)
+		local _, z0 = Config.zoneBounds(1)
+		local z1 = Config.mapEndZ()
+		for _ = 1, 42 do
+			foam(folder, rng:NextNumber(-58, 58), rng:NextNumber(z0 + 12, z1 - 12))
+		end
+	end
+
+	local terrain = workspace.Terrain
+	RunService.Heartbeat:Connect(function()
+		local now = os.clock()
+		local swell = 0.5 + 0.5 * math.sin(now * 0.28)
+		terrain.WaterWaveSize = 0.18 + swell * 0.55
+		terrain.WaterWaveSpeed = 7 + swell * 14
+		terrain.WaterColor = Color3.fromRGB(28, 150 + math.floor(swell * 24), 176)
+		for _, part in folder:GetChildren() do
+			if part:IsA("BasePart") then
+				local x = part:GetAttribute("HomeX") or part.Position.X
+				local z = part:GetAttribute("HomeZ") or part.Position.Z
+				local height, current = Waves.sample(x, z, now)
+				local drift = math.sin(now * 0.45 + x * 0.1) * 1.4
+				local up = Vector3.new(-current.X, 4, -current.Z)
+				if up.Magnitude < 0.01 then
+					up = Vector3.yAxis
+				else
+					up = up.Unit
+				end
+				local right = up:Cross(Vector3.yAxis)
+				if right.Magnitude < 0.05 then
+					right = Vector3.xAxis
+				else
+					right = right.Unit
+				end
+				part.CFrame = CFrame.fromMatrix(Vector3.new(x + drift, Config.SurfaceY + height, z), right, up)
+			end
+		end
+	end)
+end
+
+return Water
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+<Item class="ModuleScript" referent="RBX3">
+<Properties>
 <string name="Name">Data</string>
 <ProtectedString name="Source"><![CDATA[local DataStoreService = game:GetService("DataStoreService")
 local Players = game:GetService("Players")
@@ -3418,7 +3562,7 @@ return Data
 <bool name="Disabled">false</bool>
 </Properties>
 </Item>
-<Item class="ModuleScript" referent="RBX3">
+<Item class="ModuleScript" referent="RBX4">
 <Properties>
 <string name="Name">Pets</string>
 <ProtectedString name="Source"><![CDATA[local HttpService = game:GetService("HttpService")
@@ -3691,7 +3835,7 @@ return Pets
 <bool name="Disabled">false</bool>
 </Properties>
 </Item>
-<Item class="ModuleScript" referent="RBX4">
+<Item class="ModuleScript" referent="RBX5">
 <Properties>
 <string name="Name">Pearls</string>
 <ProtectedString name="Source"><![CDATA[local Players = game:GetService("Players")
@@ -3851,7 +3995,7 @@ return Pearls
 <bool name="Disabled">false</bool>
 </Properties>
 </Item>
-<Item class="ModuleScript" referent="RBX5">
+<Item class="ModuleScript" referent="RBX6">
 <Properties>
 <string name="Name">Hatch</string>
 <ProtectedString name="Source"><![CDATA[local Players = game:GetService("Players")
@@ -4062,30 +4206,30 @@ return Hatch
 </Item>
 </Item>
 </Item>
-<Item class="ServerStorage" referent="RBX108">
+<Item class="ServerStorage" referent="RBX110">
 <Properties>
 <string name="Name">ServerStorage</string>
 </Properties>
 </Item>
-<Item class="StarterGui" referent="RBX109">
+<Item class="StarterGui" referent="RBX111">
 <Properties>
 <string name="Name">StarterGui</string>
 </Properties>
 </Item>
-<Item class="StarterPack" referent="RBX110">
+<Item class="StarterPack" referent="RBX112">
 <Properties>
 <string name="Name">StarterPack</string>
 </Properties>
 </Item>
-<Item class="StarterPlayer" referent="RBX13">
+<Item class="StarterPlayer" referent="RBX15">
 <Properties>
 <string name="Name">StarterPlayer</string>
 </Properties>
-<Item class="StarterPlayerScripts" referent="RBX12">
+<Item class="StarterPlayerScripts" referent="RBX14">
 <Properties>
 <string name="Name">StarterPlayerScripts</string>
 </Properties>
-<Item class="LocalScript" referent="RBX10">
+<Item class="LocalScript" referent="RBX12">
 <Properties>
 <string name="Name">SwimClient</string>
 <ProtectedString name="Source"><![CDATA[local CollectionService = game:GetService("CollectionService")
@@ -4097,6 +4241,7 @@ local Lighting = game:GetService("Lighting")
 
 local Config = require(ReplicatedStorage:WaitForChild("Config"))
 local Flags = require(ReplicatedStorage:WaitForChild("ClientFlags"))
+local Waves = require(ReplicatedStorage:WaitForChild("Waves"))
 
 local player = Players.LocalPlayer
 local camera = workspace.CurrentCamera
@@ -4302,18 +4447,35 @@ RunService.RenderStepped:Connect(function()
 		wish += Vector3.yAxis * 0.8
 	end
 
+	local swell, current = Waves.sample(hrp.Position.X, hrp.Position.Z, os.clock())
+	local surface = Config.SurfaceY + swell
+	local ride = 0
+	local rising = UserInputService:IsKeyDown(Enum.KeyCode.Space) or humanoid.Jump
+	if not rising and not diving() then
+		local gap = (surface - 2) - hrp.Position.Y
+		if math.abs(gap) < 10 then
+			ride = math.clamp(gap * 1.15, -8, 8)
+		end
+	end
+	local flow = Vector3.new(current.X, ride, current.Z)
+
 	if wish.Magnitude < 0.08 then
-		velocity.Enabled = false
+		if flow.Magnitude < 0.4 then
+			velocity.Enabled = false
+			return
+		end
+		velocity.VectorVelocity = flow
+		velocity.Enabled = true
 		return
 	end
-	velocity.VectorVelocity = wish.Unit * speed
+	velocity.VectorVelocity = wish.Unit * speed + Vector3.new(flow.X * 0.7, flow.Y, flow.Z * 0.7)
 	velocity.Enabled = true
 end)
 ]]></ProtectedString>
 <bool name="Disabled">false</bool>
 </Properties>
 </Item>
-<Item class="LocalScript" referent="RBX11">
+<Item class="LocalScript" referent="RBX13">
 <Properties>
 <string name="Name">UIClient</string>
 <ProtectedString name="Source"><![CDATA[local Players = game:GetService("Players")
@@ -4875,7 +5037,7 @@ refreshHud()
 </Item>
 </Item>
 </Item>
-<Item class="SoundService" referent="RBX111">
+<Item class="SoundService" referent="RBX113">
 <Properties>
 <string name="Name">SoundService</string>
 </Properties>
