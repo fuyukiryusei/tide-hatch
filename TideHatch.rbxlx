@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
-<Item class="Workspace" referent="RBX107">
+<Item class="Workspace" referent="RBX111">
 <Properties>
 <string name="Name">Workspace</string>
-<Ref name="CurrentCamera">RBX16</Ref>
+<Ref name="CurrentCamera">RBX20</Ref>
 <float name="Gravity">180</float>
 </Properties>
-<Item class="Folder" referent="RBX105">
+<Item class="Folder" referent="RBX109">
 <Properties>
 <string name="Name">TideWorld</string>
 </Properties>
-<Item class="Part" referent="RBX17">
+<Item class="Part" referent="RBX21">
 <Properties>
 <string name="Name">Beach</string>
 <bool name="Anchored">true</bool>
@@ -35,7 +35,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX18">
+<Item class="Part" referent="RBX22">
 <Properties>
 <string name="Name">Dock</string>
 <bool name="Anchored">true</bool>
@@ -60,7 +60,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX19">
+<Item class="Part" referent="RBX23">
 <Properties>
 <string name="Name">Step</string>
 <bool name="Anchored">true</bool>
@@ -85,7 +85,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX20">
+<Item class="Part" referent="RBX24">
 <Properties>
 <string name="Name">Step</string>
 <bool name="Anchored">true</bool>
@@ -110,7 +110,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX21">
+<Item class="Part" referent="RBX25">
 <Properties>
 <string name="Name">Step</string>
 <bool name="Anchored">true</bool>
@@ -135,7 +135,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX22">
+<Item class="Part" referent="RBX26">
 <Properties>
 <string name="Name">Step</string>
 <bool name="Anchored">true</bool>
@@ -160,7 +160,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX23">
+<Item class="Part" referent="RBX27">
 <Properties>
 <string name="Name">Step</string>
 <bool name="Anchored">true</bool>
@@ -185,7 +185,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="SpawnLocation" referent="RBX24">
+<Item class="SpawnLocation" referent="RBX28">
 <Properties>
 <string name="Name">Spawn</string>
 <bool name="Anchored">true</bool>
@@ -208,7 +208,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX25">
+<Item class="Part" referent="RBX29">
 <Properties>
 <string name="Name">Sign</string>
 <bool name="Anchored">true</bool>
@@ -233,7 +233,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX26">
+<Item class="Part" referent="RBX30">
 <Properties>
 <string name="Name">SignGlow</string>
 <bool name="Anchored">true</bool>
@@ -258,7 +258,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX27">
+<Item class="Part" referent="RBX31">
 <Properties>
 <string name="Name">Floor</string>
 <bool name="Anchored">true</bool>
@@ -283,7 +283,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX28">
+<Item class="Part" referent="RBX32">
 <Properties>
 <string name="Name">WaterPreview</string>
 <bool name="Anchored">true</bool>
@@ -308,7 +308,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX29">
+<Item class="Part" referent="RBX33">
 <Properties>
 <string name="Name">SunlagoonMarker</string>
 <bool name="Anchored">true</bool>
@@ -333,7 +333,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX30">
+<Item class="Part" referent="RBX34">
 <Properties>
 <string name="Name">bubblePad</string>
 <bool name="Anchored">true</bool>
@@ -358,7 +358,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX31">
+<Item class="Part" referent="RBX35">
 <Properties>
 <string name="Name">Post</string>
 <bool name="Anchored">true</bool>
@@ -383,7 +383,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX33">
+<Item class="Part" referent="RBX37">
 <Properties>
 <string name="Name">Egg</string>
 <bool name="Anchored">true</bool>
@@ -401,7 +401,7 @@
 <R20>0</R20><R21>0</R21><R22>1</R22>
 </CoordinateFrame>
 </Properties>
-<Item class="ProximityPrompt" referent="RBX32">
+<Item class="ProximityPrompt" referent="RBX36">
 <Properties>
 <string name="Name">bubble</string>
 <string name="ActionText">Hatch</string>
@@ -413,7 +413,7 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Part" referent="RBX34">
+<Item class="Part" referent="RBX38">
 <Properties>
 <string name="Name">Band</string>
 <bool name="Anchored">true</bool>
@@ -438,7 +438,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX35">
+<Item class="Part" referent="RBX39">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -463,7 +463,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX36">
+<Item class="Part" referent="RBX40">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -488,7 +488,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX37">
+<Item class="Part" referent="RBX41">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -513,7 +513,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX38">
+<Item class="Part" referent="RBX42">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -538,7 +538,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX39">
+<Item class="Part" referent="RBX43">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -563,7 +563,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX40">
+<Item class="Part" referent="RBX44">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -588,7 +588,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX41">
+<Item class="Part" referent="RBX45">
 <Properties>
 <string name="Name">Gate1</string>
 <bool name="Anchored">true</bool>
@@ -613,7 +613,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX42">
+<Item class="Part" referent="RBX46">
 <Properties>
 <string name="Name">Floor</string>
 <bool name="Anchored">true</bool>
@@ -638,7 +638,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX43">
+<Item class="Part" referent="RBX47">
 <Properties>
 <string name="Name">WaterPreview</string>
 <bool name="Anchored">true</bool>
@@ -663,7 +663,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX44">
+<Item class="Part" referent="RBX48">
 <Properties>
 <string name="Name">CoralGroveMarker</string>
 <bool name="Anchored">true</bool>
@@ -688,7 +688,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX45">
+<Item class="Part" referent="RBX49">
 <Properties>
 <string name="Name">coralPad</string>
 <bool name="Anchored">true</bool>
@@ -713,7 +713,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX46">
+<Item class="Part" referent="RBX50">
 <Properties>
 <string name="Name">Post</string>
 <bool name="Anchored">true</bool>
@@ -738,7 +738,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX48">
+<Item class="Part" referent="RBX52">
 <Properties>
 <string name="Name">Egg</string>
 <bool name="Anchored">true</bool>
@@ -756,7 +756,7 @@
 <R20>0</R20><R21>0</R21><R22>1</R22>
 </CoordinateFrame>
 </Properties>
-<Item class="ProximityPrompt" referent="RBX47">
+<Item class="ProximityPrompt" referent="RBX51">
 <Properties>
 <string name="Name">coral</string>
 <string name="ActionText">Hatch</string>
@@ -768,7 +768,7 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Part" referent="RBX49">
+<Item class="Part" referent="RBX53">
 <Properties>
 <string name="Name">Band</string>
 <bool name="Anchored">true</bool>
@@ -793,7 +793,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX50">
+<Item class="Part" referent="RBX54">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -818,7 +818,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX51">
+<Item class="Part" referent="RBX55">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -843,7 +843,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX52">
+<Item class="Part" referent="RBX56">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -868,7 +868,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX53">
+<Item class="Part" referent="RBX57">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -893,7 +893,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX54">
+<Item class="Part" referent="RBX58">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -918,7 +918,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX55">
+<Item class="Part" referent="RBX59">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -943,7 +943,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX56">
+<Item class="Part" referent="RBX60">
 <Properties>
 <string name="Name">Gate2</string>
 <bool name="Anchored">true</bool>
@@ -968,7 +968,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX57">
+<Item class="Part" referent="RBX61">
 <Properties>
 <string name="Name">Floor</string>
 <bool name="Anchored">true</bool>
@@ -993,7 +993,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX58">
+<Item class="Part" referent="RBX62">
 <Properties>
 <string name="Name">WaterPreview</string>
 <bool name="Anchored">true</bool>
@@ -1018,7 +1018,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX59">
+<Item class="Part" referent="RBX63">
 <Properties>
 <string name="Name">KelpTrenchMarker</string>
 <bool name="Anchored">true</bool>
@@ -1043,7 +1043,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX60">
+<Item class="Part" referent="RBX64">
 <Properties>
 <string name="Name">kelpPad</string>
 <bool name="Anchored">true</bool>
@@ -1068,7 +1068,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX61">
+<Item class="Part" referent="RBX65">
 <Properties>
 <string name="Name">Post</string>
 <bool name="Anchored">true</bool>
@@ -1093,7 +1093,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX63">
+<Item class="Part" referent="RBX67">
 <Properties>
 <string name="Name">Egg</string>
 <bool name="Anchored">true</bool>
@@ -1111,7 +1111,7 @@
 <R20>0</R20><R21>0</R21><R22>1</R22>
 </CoordinateFrame>
 </Properties>
-<Item class="ProximityPrompt" referent="RBX62">
+<Item class="ProximityPrompt" referent="RBX66">
 <Properties>
 <string name="Name">kelp</string>
 <string name="ActionText">Hatch</string>
@@ -1123,7 +1123,7 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Part" referent="RBX64">
+<Item class="Part" referent="RBX68">
 <Properties>
 <string name="Name">Band</string>
 <bool name="Anchored">true</bool>
@@ -1148,7 +1148,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX65">
+<Item class="Part" referent="RBX69">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1173,7 +1173,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX66">
+<Item class="Part" referent="RBX70">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1198,7 +1198,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX67">
+<Item class="Part" referent="RBX71">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1223,7 +1223,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX68">
+<Item class="Part" referent="RBX72">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1248,7 +1248,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX69">
+<Item class="Part" referent="RBX73">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1273,7 +1273,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX70">
+<Item class="Part" referent="RBX74">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1298,7 +1298,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX71">
+<Item class="Part" referent="RBX75">
 <Properties>
 <string name="Name">Gate3</string>
 <bool name="Anchored">true</bool>
@@ -1323,7 +1323,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX72">
+<Item class="Part" referent="RBX76">
 <Properties>
 <string name="Name">Floor</string>
 <bool name="Anchored">true</bool>
@@ -1348,7 +1348,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX73">
+<Item class="Part" referent="RBX77">
 <Properties>
 <string name="Name">WaterPreview</string>
 <bool name="Anchored">true</bool>
@@ -1373,7 +1373,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX74">
+<Item class="Part" referent="RBX78">
 <Properties>
 <string name="Name">AbyssGateMarker</string>
 <bool name="Anchored">true</bool>
@@ -1398,7 +1398,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX75">
+<Item class="Part" referent="RBX79">
 <Properties>
 <string name="Name">abyssPad</string>
 <bool name="Anchored">true</bool>
@@ -1423,7 +1423,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX76">
+<Item class="Part" referent="RBX80">
 <Properties>
 <string name="Name">Post</string>
 <bool name="Anchored">true</bool>
@@ -1448,7 +1448,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX78">
+<Item class="Part" referent="RBX82">
 <Properties>
 <string name="Name">Egg</string>
 <bool name="Anchored">true</bool>
@@ -1466,7 +1466,7 @@
 <R20>0</R20><R21>0</R21><R22>1</R22>
 </CoordinateFrame>
 </Properties>
-<Item class="ProximityPrompt" referent="RBX77">
+<Item class="ProximityPrompt" referent="RBX81">
 <Properties>
 <string name="Name">abyss</string>
 <string name="ActionText">Hatch</string>
@@ -1478,7 +1478,7 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Part" referent="RBX79">
+<Item class="Part" referent="RBX83">
 <Properties>
 <string name="Name">Band</string>
 <bool name="Anchored">true</bool>
@@ -1503,7 +1503,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX80">
+<Item class="Part" referent="RBX84">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1528,7 +1528,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX81">
+<Item class="Part" referent="RBX85">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1553,7 +1553,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX82">
+<Item class="Part" referent="RBX86">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1578,7 +1578,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX83">
+<Item class="Part" referent="RBX87">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1603,7 +1603,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX84">
+<Item class="Part" referent="RBX88">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1628,7 +1628,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX85">
+<Item class="Part" referent="RBX89">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1653,7 +1653,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX86">
+<Item class="Part" referent="RBX90">
 <Properties>
 <string name="Name">Gate4</string>
 <bool name="Anchored">true</bool>
@@ -1678,7 +1678,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX87">
+<Item class="Part" referent="RBX91">
 <Properties>
 <string name="Name">Floor</string>
 <bool name="Anchored">true</bool>
@@ -1703,7 +1703,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX88">
+<Item class="Part" referent="RBX92">
 <Properties>
 <string name="Name">WaterPreview</string>
 <bool name="Anchored">true</bool>
@@ -1728,7 +1728,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX89">
+<Item class="Part" referent="RBX93">
 <Properties>
 <string name="Name">MythicVentMarker</string>
 <bool name="Anchored">true</bool>
@@ -1753,7 +1753,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX90">
+<Item class="Part" referent="RBX94">
 <Properties>
 <string name="Name">ventPad</string>
 <bool name="Anchored">true</bool>
@@ -1778,7 +1778,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX91">
+<Item class="Part" referent="RBX95">
 <Properties>
 <string name="Name">Post</string>
 <bool name="Anchored">true</bool>
@@ -1803,7 +1803,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX93">
+<Item class="Part" referent="RBX97">
 <Properties>
 <string name="Name">Egg</string>
 <bool name="Anchored">true</bool>
@@ -1821,7 +1821,7 @@
 <R20>0</R20><R21>0</R21><R22>1</R22>
 </CoordinateFrame>
 </Properties>
-<Item class="ProximityPrompt" referent="RBX92">
+<Item class="ProximityPrompt" referent="RBX96">
 <Properties>
 <string name="Name">vent</string>
 <string name="ActionText">Hatch</string>
@@ -1833,7 +1833,7 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Part" referent="RBX94">
+<Item class="Part" referent="RBX98">
 <Properties>
 <string name="Name">Band</string>
 <bool name="Anchored">true</bool>
@@ -1858,7 +1858,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX95">
+<Item class="Part" referent="RBX99">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1883,7 +1883,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX96">
+<Item class="Part" referent="RBX100">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1908,7 +1908,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX97">
+<Item class="Part" referent="RBX101">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1933,7 +1933,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX98">
+<Item class="Part" referent="RBX102">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1958,7 +1958,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX99">
+<Item class="Part" referent="RBX103">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -1983,7 +1983,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX100">
+<Item class="Part" referent="RBX104">
 <Properties>
 <string name="Name">Coral</string>
 <bool name="Anchored">true</bool>
@@ -2008,7 +2008,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX101">
+<Item class="Part" referent="RBX105">
 <Properties>
 <string name="Name">WallL</string>
 <bool name="Anchored">true</bool>
@@ -2033,7 +2033,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX102">
+<Item class="Part" referent="RBX106">
 <Properties>
 <string name="Name">WallR</string>
 <bool name="Anchored">true</bool>
@@ -2058,7 +2058,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX103">
+<Item class="Part" referent="RBX107">
 <Properties>
 <string name="Name">WallBack</string>
 <bool name="Anchored">true</bool>
@@ -2083,7 +2083,7 @@
 </CoordinateFrame>
 </Properties>
 </Item>
-<Item class="Part" referent="RBX104">
+<Item class="Part" referent="RBX108">
 <Properties>
 <string name="Name">WallFront</string>
 <bool name="Anchored">true</bool>
@@ -2109,12 +2109,12 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Folder" referent="RBX106">
+<Item class="Folder" referent="RBX110">
 <Properties>
 <string name="Name">TidePets</string>
 </Properties>
 </Item>
-<Item class="Camera" referent="RBX16">
+<Item class="Camera" referent="RBX20">
 <Properties>
 <string name="Name">Camera</string>
 <CoordinateFrame name="CFrame">
@@ -2127,7 +2127,7 @@
 </Properties>
 </Item>
 </Item>
-<Item class="Lighting" referent="RBX108">
+<Item class="Lighting" referent="RBX112">
 <Properties>
 <string name="Name">Lighting</string>
 <float name="Brightness">2.6</float>
@@ -2140,11 +2140,11 @@
 <Color3uint8 name="FogColor">4290437864</Color3uint8>
 </Properties>
 </Item>
-<Item class="ReplicatedStorage" referent="RBX11">
+<Item class="ReplicatedStorage" referent="RBX15">
 <Properties>
 <string name="Name">ReplicatedStorage</string>
 </Properties>
-<Item class="ModuleScript" referent="RBX8">
+<Item class="ModuleScript" referent="RBX12">
 <Properties>
 <string name="Name">Config</string>
 <ProtectedString name="Source"><![CDATA[-- Tide Hatch shared config. Server and client both require this module.
@@ -2474,7 +2474,7 @@ return Config
 <bool name="Disabled">false</bool>
 </Properties>
 </Item>
-<Item class="ModuleScript" referent="RBX9">
+<Item class="ModuleScript" referent="RBX13">
 <Properties>
 <string name="Name">ClientFlags</string>
 <ProtectedString name="Source"><![CDATA[-- Per-machine flags shared by the swim and UI local scripts.
@@ -2488,7 +2488,7 @@ return Flags
 <bool name="Disabled">false</bool>
 </Properties>
 </Item>
-<Item class="ModuleScript" referent="RBX10">
+<Item class="ModuleScript" referent="RBX14">
 <Properties>
 <string name="Name">Waves</string>
 <ProtectedString name="Source"><![CDATA[-- Dynamic water as a sum of traveling sine waves.
@@ -2545,11 +2545,11 @@ return Waves
 </Properties>
 </Item>
 </Item>
-<Item class="ServerScriptService" referent="RBX109">
+<Item class="ServerScriptService" referent="RBX113">
 <Properties>
 <string name="Name">ServerScriptService</string>
 </Properties>
-<Item class="Script" referent="RBX7">
+<Item class="Script" referent="RBX11">
 <Properties>
 <string name="Name">TideServer</string>
 <ProtectedString name="Source"><![CDATA[-- Tide Hatch
@@ -2572,6 +2572,8 @@ end
 
 local World = require(script:WaitForChild("World"))
 local Water = require(script:WaitForChild("Water"))
+local Structures = require(script:WaitForChild("Structures"))
+local Swarm = require(script:WaitForChild("Swarm"))
 local Data = require(script:WaitForChild("Data"))
 local Pets = require(script:WaitForChild("Pets"))
 local Pearls = require(script:WaitForChild("Pearls"))
@@ -2579,6 +2581,8 @@ local Hatch = require(script:WaitForChild("Hatch"))
 
 World.build()
 Water.start()
+Structures.start()
+Swarm.start()
 Pets.start()
 Data.onChanged(function(player)
 	World.applyProgress(player)
@@ -3158,6 +3162,780 @@ return Water
 </Item>
 <Item class="ModuleScript" referent="RBX3">
 <Properties>
+<string name="Name">MeshData</string>
+<ProtectedString name="Source"><![CDATA[-- Baked triangles from Quaternius creatures and Kenney structures.
+-- Quaternius fish were published CC0. Kenney kits are CC0 (kenney.nl).
+-- Geometry only, built into wedges when the place runs. Not a redistributed asset pack.
+local MeshData = {}
+
+MeshData.Fish1 = {
+	{163,73,49,0.25,0.62,0.66,0.25,0.78,-0.27,0.33,-0.07,-0.31},
+	{163,73,49,-0.25,0.62,0.66,-0.33,-0.07,-0.31,-0.25,0.78,-0.27},
+	{140,163,148,0.33,-0.0,0.63,0.33,-0.07,-0.31,0.25,-0.84,-0.34},
+	{140,163,148,-0.33,-0.0,0.63,-0.25,-0.84,-0.34,-0.33,-0.07,-0.31},
+	{140,163,148,0.33,-0.0,0.63,0.25,-0.67,0.61,0.19,-0.34,1.62},
+	{140,163,148,-0.33,-0.0,0.63,-0.19,-0.34,1.62,-0.25,-0.67,0.61},
+	{163,73,49,0.25,0.62,0.66,0.33,-0.0,0.63,0.23,0.05,1.63},
+	{163,73,49,-0.25,0.62,0.66,-0.23,0.05,1.63,-0.33,-0.0,0.63},
+	{140,163,148,0.19,-0.86,-2.18,0.38,-0.12,-2.32,0.18,-0.54,-3.06},
+	{140,163,148,-0.19,-0.86,-2.18,-0.18,-0.54,-3.06,-0.38,-0.12,-2.32},
+	{140,163,148,0.33,-0.0,0.63,0.25,-0.84,-0.34,0.25,-0.67,0.61},
+	{140,163,148,-0.33,-0.0,0.63,-0.25,-0.67,0.61,-0.25,-0.84,-0.34},
+	{163,73,49,0.25,0.62,0.66,0.33,-0.07,-0.31,0.33,-0.0,0.63},
+	{163,73,49,-0.25,0.62,0.66,-0.33,-0.0,0.63,-0.33,-0.07,-0.31},
+	{163,73,49,0.25,0.78,-0.27,0.25,0.78,-0.83,0.33,-0.11,-0.86},
+	{163,73,49,-0.25,0.78,-0.27,-0.33,-0.11,-0.86,-0.25,0.78,-0.83},
+	{163,73,49,0.25,0.78,-0.27,0.33,-0.11,-0.86,0.33,-0.07,-0.31},
+	{163,73,49,-0.25,0.78,-0.27,-0.33,-0.07,-0.31,-0.33,-0.11,-0.86},
+	{140,163,148,0.25,-0.85,-1.27,0.33,-0.13,-1.25,0.25,-0.63,-1.91},
+	{140,163,148,-0.25,-0.85,-1.27,-0.25,-0.63,-1.91,-0.33,-0.13,-1.25},
+	{140,163,148,0.33,-0.07,-0.31,0.25,-0.85,-0.89,0.25,-0.84,-0.34},
+	{140,163,148,-0.33,-0.07,-0.31,-0.25,-0.84,-0.34,-0.25,-0.85,-0.89},
+	{140,163,148,0.33,-0.07,-0.31,0.33,-0.11,-0.86,0.25,-0.85,-0.89},
+	{140,163,148,-0.33,-0.07,-0.31,-0.25,-0.85,-0.89,-0.33,-0.11,-0.86},
+	{163,73,49,0.33,-0.13,-1.25,0.25,0.78,-1.21,0.27,0.36,-1.66},
+	{163,73,49,-0.33,-0.13,-1.25,-0.27,0.36,-1.66,-0.25,0.78,-1.21},
+	{140,163,148,0.33,-0.0,0.63,0.19,-0.34,1.62,0.23,0.05,1.63},
+	{140,163,148,-0.33,-0.0,0.63,-0.23,0.05,1.63,-0.19,-0.34,1.62},
+}
+
+MeshData.Fish2 = {
+	{15,23,163,0.31,1.92,0.9,0.37,2.2,-0.59,0.41,0.3,-0.72},
+	{15,23,163,-0.07,1.93,0.86,-0.16,0.3,-0.7,-0.02,2.2,-0.59},
+	{15,23,163,0.37,0.39,0.86,0.41,0.3,-0.72,0.39,-1.31,-0.75},
+	{15,23,163,0.31,1.92,0.9,0.41,0.3,-0.72,0.37,0.39,0.86},
+	{15,23,163,-0.2,0.4,0.78,0.01,-1.31,-0.78,-0.16,0.3,-0.7},
+	{15,23,163,0.37,0.39,0.86,0.39,-1.31,-0.75,0.26,-1.14,0.78},
+	{15,23,163,-0.2,0.4,0.78,-0.12,-1.13,0.74,0.01,-1.31,-0.78},
+	{15,23,163,-0.07,1.93,0.86,-0.2,0.4,0.78,-0.16,0.3,-0.7},
+	{15,23,163,0.37,2.2,-0.59,0.31,2.04,-1.62,0.38,0.18,-1.64},
+	{15,23,163,-0.02,2.2,-0.59,-0.19,0.18,-1.62,-0.08,2.04,-1.61},
+	{15,23,163,-0.07,1.93,0.86,-0.24,0.35,1.95,-0.2,0.4,0.78},
+	{15,23,163,0.31,1.92,0.9,0.37,0.39,0.86,0.12,0.35,1.99},
+	{15,23,163,-0.02,2.2,-0.59,-0.16,0.3,-0.7,-0.19,0.18,-1.62},
+	{15,23,163,0.37,2.2,-0.59,0.38,0.18,-1.64,0.41,0.3,-0.72},
+	{15,23,163,0.37,0.39,0.86,0.26,-1.14,0.78,0.08,-0.67,1.9},
+	{15,23,163,-0.2,0.4,0.78,-0.2,-0.67,1.87,-0.12,-1.13,0.74},
+	{15,23,163,-0.2,0.4,0.78,-0.24,0.35,1.95,-0.2,-0.67,1.87},
+	{15,23,163,0.37,0.39,0.86,0.08,-0.67,1.9,0.12,0.35,1.99},
+	{15,23,163,0.41,0.3,-0.72,0.33,-1.21,-1.41,0.39,-1.31,-0.75},
+	{15,23,163,-0.16,0.3,-0.7,0.01,-1.31,-0.78,-0.05,-1.2,-1.41},
+	{15,23,163,-0.1,-1.16,-1.66,-0.14,-0.73,-2.7,-0.17,-0.18,-1.86},
+	{15,23,163,0.29,-1.16,-1.67,0.34,-0.18,-1.88,0.25,-0.73,-2.71},
+	{15,23,163,0.38,0.18,-1.64,0.31,2.04,-1.62,0.32,1.02,-2.07},
+	{15,23,163,-0.19,0.18,-1.62,-0.16,1.02,-2.05,-0.08,2.04,-1.61},
+	{47,100,204,-0.3,0.15,-2.7,-0.24,1.07,-2.13,-0.27,0.18,-1.86},
+	{47,100,204,0.41,0.15,-2.73,0.44,0.18,-1.89,0.39,1.07,-2.15},
+	{47,100,204,-0.3,0.15,-2.7,-0.24,-0.19,-1.93,-0.21,-0.78,-2.81},
+	{47,100,204,0.41,0.15,-2.73,0.31,-0.78,-2.83,0.41,-0.19,-1.96},
+}
+
+MeshData.Dolphin = {
+	{61,61,61,-0.94,0.27,-1.6,-0.76,0.99,-1.55,-0.65,0.58,0.4},
+	{61,61,61,0.94,0.27,-1.6,0.65,0.58,0.4,0.76,0.99,-1.55},
+	{89,89,89,0.0,-0.61,-1.65,-0.0,-0.57,0.29,0.65,-0.26,0.32},
+	{89,89,89,0.0,-0.61,-1.65,-0.65,-0.26,0.32,-0.0,-0.57,0.29},
+	{61,61,61,-0.76,0.99,-1.55,-0.14,1.19,-1.54,-0.14,0.84,0.41},
+	{61,61,61,0.76,0.99,-1.55,0.14,0.84,0.41,0.14,1.19,-1.54},
+	{89,89,89,0.0,-0.61,-1.65,0.65,-0.26,0.32,0.72,-0.31,-1.22},
+	{89,89,89,0.0,-0.61,-1.65,-0.72,-0.31,-1.22,-0.65,-0.26,0.32},
+	{61,61,61,-0.76,0.99,-1.55,0.0,1.14,-3.02,0.0,1.23,-1.53},
+	{61,61,61,0.76,0.99,-1.55,0.0,1.23,-1.53,0.0,1.14,-3.02},
+	{61,61,61,0.76,0.99,-1.55,0.65,0.58,0.4,0.14,0.84,0.41},
+	{61,61,61,-0.76,0.99,-1.55,-0.14,0.84,0.41,-0.65,0.58,0.4},
+	{89,89,89,0.0,-0.61,-1.65,0.73,-0.17,-3.06,0.0,-0.47,-3.07},
+	{89,89,89,0.0,-0.61,-1.65,0.0,-0.47,-3.07,-0.73,-0.18,-3.06},
+	{61,61,61,-0.94,0.27,-1.6,-0.65,0.93,-3.03,-0.76,0.99,-1.55},
+	{61,61,61,0.94,0.27,-1.6,0.76,0.99,-1.55,0.65,0.93,-3.03},
+	{61,61,61,-0.76,0.99,-1.55,-0.65,0.93,-3.03,0.0,1.14,-3.02},
+	{61,61,61,0.76,0.99,-1.55,0.0,1.14,-3.02,0.65,0.93,-3.03},
+	{61,61,61,-0.94,0.27,-1.6,-0.65,0.58,0.4,-0.82,0.11,0.35},
+	{61,61,61,0.94,0.27,-1.6,0.82,0.11,0.35,0.65,0.58,0.4},
+	{61,61,61,-0.94,0.27,-1.6,-0.82,0.31,-3.05,-0.65,0.93,-3.03},
+	{61,61,61,0.94,0.27,-1.6,0.65,0.93,-3.03,0.82,0.31,-3.05},
+	{89,89,89,-0.78,-0.15,-1.2,-0.94,0.27,-1.6,-0.82,0.11,0.35},
+	{89,89,89,0.79,-0.15,-1.21,0.82,0.11,0.35,0.94,0.27,-1.6},
+	{61,61,61,0.0,0.91,0.42,0.65,0.58,0.4,0.49,0.31,1.27},
+	{61,61,61,0.0,0.91,0.42,-0.49,0.31,1.27,-0.65,0.58,0.4},
+}
+
+MeshData.Shark = {
+	{21,44,68,1.25,-0.04,-1.16,0.82,0.51,1.18,1.05,0.81,-1.17},
+	{21,44,68,-0.93,-0.04,-1.17,-0.72,0.81,-1.17,-0.7,0.51,1.09},
+	{140,140,140,0.16,-1.1,-1.17,-0.7,-0.63,1.09,0.06,-0.99,1.13},
+	{140,140,140,0.16,-1.1,-1.17,0.06,-0.99,1.13,0.82,-0.63,1.18},
+	{140,140,140,0.16,-1.1,-1.17,0.82,-0.63,1.18,1.03,-0.72,-0.68},
+	{21,44,68,1.05,0.81,-1.17,0.23,0.79,1.14,0.32,1.04,-1.17},
+	{21,44,68,-0.72,0.81,-1.17,0.0,1.04,-1.17,-0.1,0.79,1.12},
+	{140,140,140,0.16,-1.1,-1.17,0.16,-0.96,-2.87,-0.75,-0.6,-2.87},
+	{140,140,140,0.16,-1.1,-1.17,1.08,-0.6,-2.87,0.16,-0.96,-2.87},
+	{140,140,140,0.16,-1.1,-1.17,-0.7,-0.72,-0.7,-0.7,-0.63,1.09},
+	{21,44,68,1.05,0.81,-1.17,0.16,0.93,-2.87,1.08,0.69,-2.87},
+	{21,44,68,-0.72,0.81,-1.17,-0.75,0.69,-2.87,0.16,0.93,-2.87},
+	{21,44,68,1.05,0.81,-1.17,0.16,1.09,-1.17,0.16,0.93,-2.87},
+	{21,44,68,-0.72,0.81,-1.17,0.16,0.93,-2.87,0.16,1.09,-1.17},
+	{21,44,68,1.05,0.81,-1.17,0.82,0.51,1.18,0.23,0.79,1.14},
+	{21,44,68,-0.72,0.81,-1.17,-0.1,0.79,1.12,-0.7,0.51,1.09},
+	{21,44,68,1.25,-0.04,-1.16,1.05,0.81,-1.17,1.08,0.69,-2.87},
+	{21,44,68,-0.93,-0.04,-1.17,-0.75,0.69,-2.87,-0.72,0.81,-1.17},
+	{21,44,68,1.25,-0.04,-1.16,1.02,-0.04,1.19,0.82,0.51,1.18},
+	{21,44,68,-0.93,-0.04,-1.17,-0.7,0.51,1.09,-0.91,-0.04,1.07},
+	{21,44,68,1.25,-0.04,-1.16,1.08,0.69,-2.87,1.2,-0.04,-2.87},
+	{21,44,68,-0.93,-0.04,-1.17,-0.87,-0.04,-2.87,-0.75,0.69,-2.87},
+	{140,140,140,1.09,-0.53,-0.67,1.02,-0.04,1.19,1.25,-0.04,-1.16},
+	{140,140,140,1.03,-0.72,-0.68,0.82,-0.63,1.18,1.02,-0.04,1.19},
+	{140,140,140,-0.76,-0.53,-0.69,-0.93,-0.04,-1.17,-0.91,-0.04,1.07},
+	{140,140,140,-0.7,-0.72,-0.7,-0.91,-0.04,1.07,-0.7,-0.63,1.09},
+	{21,44,68,0.07,0.87,1.13,-0.59,0.3,2.14,-0.7,0.51,1.09},
+	{21,44,68,0.07,0.87,1.13,0.82,0.51,1.18,0.56,0.3,2.22},
+	{21,44,68,-0.68,0.57,-4.06,0.16,0.64,-5.07,0.16,0.84,-4.08},
+	{21,44,68,1.01,0.57,-4.06,0.16,0.84,-4.08,0.16,0.64,-5.07},
+}
+
+MeshData.Whale = {
+	{38,39,78,-1.59,1.02,3.62,-1.13,2.56,3.58,-1.03,1.75,0.3},
+	{38,39,78,1.59,1.02,3.62,1.03,1.75,0.3,1.13,2.56,3.58},
+	{38,39,78,-1.13,2.56,3.58,-0.0,2.76,3.61,-0.0,1.93,0.27},
+	{38,39,78,1.13,2.56,3.58,-0.0,1.93,0.27,-0.0,2.76,3.61},
+	{38,39,78,-1.59,1.02,3.62,-1.03,1.75,0.3,-1.47,0.54,1.45},
+	{38,39,78,-1.59,1.02,3.62,-1.13,2.39,5.64,-1.13,2.56,3.58},
+	{38,39,78,1.59,1.02,3.62,1.47,0.54,1.45,1.03,1.75,0.3},
+	{38,39,78,1.59,1.02,3.62,1.13,2.56,3.58,1.13,2.39,5.64},
+	{38,39,78,-1.13,2.56,3.58,-0.21,1.89,0.28,-1.03,1.75,0.3},
+	{38,39,78,1.13,2.56,3.58,1.03,1.75,0.3,0.21,1.89,0.28},
+	{38,39,78,-1.13,-0.13,3.65,-1.59,1.02,3.62,-1.47,0.54,1.45},
+	{38,39,78,1.13,-0.12,3.64,1.47,0.54,1.45,1.59,1.02,3.62},
+	{38,39,78,-1.13,-0.13,3.65,-1.54,1.24,5.71,-1.59,1.02,3.62},
+	{38,39,78,1.13,-0.12,3.64,1.59,1.02,3.62,1.53,1.24,5.71},
+	{38,39,78,-1.59,1.02,3.62,-1.54,1.24,5.71,-1.13,2.39,5.64},
+	{38,39,78,1.59,1.02,3.62,1.13,2.39,5.64,1.53,1.24,5.71},
+	{38,39,78,1.03,1.75,0.3,1.47,0.54,1.45,1.3,0.26,-0.3},
+	{38,39,78,-1.03,1.75,0.3,-1.3,0.26,-0.3,-1.47,0.54,1.45},
+	{38,39,78,-1.13,2.39,5.64,-0.0,2.46,7.71,-0.0,2.56,5.62},
+	{38,39,78,1.13,2.39,5.64,-0.0,2.56,5.62,-0.0,2.46,7.71},
+	{38,39,78,1.13,2.56,3.58,-0.0,2.56,5.62,1.13,2.39,5.64},
+	{38,39,78,-1.13,2.56,3.58,-1.13,2.39,5.64,-0.0,2.56,5.62},
+	{38,39,78,1.11,-0.1,4.19,1.23,0.32,5.83,2.42,-0.45,5.15},
+	{38,39,78,-1.13,2.56,3.58,-0.0,2.56,5.62,-0.0,2.76,3.61},
+	{38,39,78,1.13,2.56,3.58,-0.0,2.76,3.61,-0.0,2.56,5.62},
+	{38,39,78,-1.11,-0.11,4.2,-2.42,-0.47,5.15,-1.23,0.31,5.83},
+	{119,73,17,0.0,-0.4,3.93,-0.0,-0.01,5.96,-1.1,0.15,5.95},
+	{119,73,17,0.0,-0.4,3.93,1.1,0.15,5.95,-0.0,-0.01,5.96},
+}
+
+MeshData.Manta = {
+	{163,163,163,-2.41,-0.48,1.21,-1.42,-0.35,1.21,-0.98,-0.18,1.98},
+	{163,163,163,2.43,-0.43,1.19,1.01,-0.17,1.98,1.45,-0.31,1.21},
+	{17,31,68,1.64,0.07,0.5,1.5,0.15,1.13,2.47,-0.21,0.81},
+	{163,163,163,1.45,-0.31,1.21,0.5,-0.32,2.04,0.61,-0.37,1.33},
+	{163,163,163,-1.42,-0.35,1.21,-0.58,-0.35,1.33,-0.48,-0.31,2.04},
+	{17,31,68,2.47,-0.21,0.81,1.5,0.15,1.13,1.03,0.3,1.84},
+	{163,163,163,1.61,-0.35,0.52,2.32,-0.56,0.86,1.45,-0.31,1.21},
+	{163,163,163,1.61,-0.35,0.52,1.45,-0.31,1.21,0.61,-0.37,1.33},
+	{163,163,163,-1.63,-0.43,0.56,-0.63,-0.3,0.77,-0.58,-0.35,1.33},
+	{17,31,68,-2.44,-0.24,0.83,-1.02,0.29,1.84,-1.5,0.11,1.14},
+	{17,31,68,-0.7,0.4,1.25,-0.71,0.39,0.72,-1.67,0.02,0.55},
+	{163,163,163,-1.63,-0.43,0.56,-1.42,-0.35,1.21,-2.32,-0.6,0.88},
+	{17,31,68,-1.67,0.02,0.55,-2.44,-0.24,0.83,-1.5,0.11,1.14},
+	{163,163,163,-1.63,-0.43,0.56,-0.58,-0.35,1.33,-1.42,-0.35,1.21},
+	{17,31,68,0.69,0.38,1.25,1.64,0.07,0.5,0.69,0.36,0.71},
+	{163,163,163,0.01,-0.22,-0.95,-0.77,-0.21,-1.23,0.01,-0.17,-1.62},
+	{163,163,163,0.01,-0.22,-0.95,0.01,-0.17,-1.62,0.78,-0.21,-1.23},
+	{163,163,163,1.61,-0.35,0.52,0.61,-0.37,1.33,0.66,-0.33,0.77},
+	{17,31,68,0.01,0.52,1.5,-0.5,0.44,1.75,-0.3,0.54,2.62},
+	{17,31,68,0.69,0.38,1.25,1.5,0.15,1.13,1.64,0.07,0.5},
+	{17,31,68,0.01,0.52,1.5,0.32,0.54,2.62,0.51,0.43,1.75},
+	{163,163,163,-1.63,-0.43,0.56,-0.69,-0.29,0.26,-0.63,-0.3,0.77},
+	{17,31,68,-0.7,0.4,1.25,-1.67,0.02,0.55,-1.5,0.11,1.14},
+	{17,31,68,-1.67,0.02,0.55,-0.71,0.39,0.72,-0.61,0.34,0.27},
+	{17,31,68,-0.3,0.54,2.62,-0.5,0.44,1.75,-1.0,0.39,1.9},
+	{17,31,68,0.32,0.54,2.62,1.01,0.39,1.9,0.51,0.43,1.75},
+	{163,163,163,1.61,-0.35,0.52,0.66,-0.33,0.77,0.71,-0.31,0.27},
+	{17,31,68,-1.73,0.0,0.17,-0.61,0.29,-0.09,-1.76,-0.09,-0.2},
+	{163,163,163,1.01,-0.17,1.98,0.33,-0.03,2.83,0.5,-0.32,2.04},
+	{17,31,68,1.64,0.07,0.5,0.63,0.34,0.28,0.69,0.36,0.71},
+}
+
+MeshData.Dock = {
+	{203,119,83,3.56,2.54,-13.86,10.37,2.54,13.84,9.69,2.54,-14.01},
+	{135,85,66,9.69,0.0,-14.01,4.24,0.0,13.99,3.56,0.0,-13.86},
+	{203,119,83,3.56,2.54,-13.86,10.37,2.54,13.84,9.69,2.54,-14.01},
+	{135,85,66,9.69,0.0,-14.01,4.24,0.0,13.99,3.56,0.0,-13.86},
+	{135,85,66,4.24,0.0,13.99,9.69,0.0,-14.01,10.37,0.0,13.84},
+	{135,85,66,4.24,0.0,13.99,9.69,0.0,-14.01,10.37,0.0,13.84},
+	{203,119,83,10.37,2.54,13.84,3.56,2.54,-13.86,4.24,2.54,13.99},
+	{203,119,83,10.37,2.54,13.84,3.56,2.54,-13.86,4.24,2.54,13.99},
+	{203,119,83,-3.06,2.23,-13.94,3.07,2.23,13.92,3.07,2.23,-13.94},
+	{203,119,83,3.07,2.23,13.92,-3.06,2.23,-13.94,-3.06,2.23,13.92},
+	{135,85,66,-3.06,0.0,13.92,3.07,0.0,-13.94,3.07,0.0,13.92},
+	{135,85,66,3.07,0.0,-13.94,-3.06,0.0,13.92,-3.06,0.0,-13.94},
+	{203,119,83,-3.06,2.23,-13.94,3.07,2.23,13.92,3.07,2.23,-13.94},
+	{203,119,83,3.07,2.23,13.92,-3.06,2.23,-13.94,-3.06,2.23,13.92},
+	{135,85,66,-3.06,0.0,13.92,3.07,0.0,-13.94,3.07,0.0,13.92},
+	{135,85,66,3.07,0.0,-13.94,-3.06,0.0,13.92,-3.06,0.0,-13.94},
+	{203,119,83,-9.71,1.49,-14.0,-4.22,1.49,13.99,-3.58,1.49,-13.86},
+	{203,119,83,-4.22,1.49,13.99,-9.71,1.49,-14.0,-10.34,1.49,13.85},
+	{135,85,66,-4.22,0.0,13.99,-9.71,0.0,-14.0,-3.58,0.0,-13.86},
+	{135,85,66,-9.71,0.0,-14.0,-4.22,0.0,13.99,-10.34,0.0,13.85},
+	{203,119,83,-9.71,1.49,-14.0,-4.22,1.49,13.99,-3.58,1.49,-13.86},
+	{203,119,83,-4.22,1.49,13.99,-9.71,1.49,-14.0,-10.34,1.49,13.85},
+	{135,85,66,-4.22,0.0,13.99,-9.71,0.0,-14.0,-3.58,0.0,-13.86},
+	{135,85,66,-9.71,0.0,-14.0,-4.22,0.0,13.99,-10.34,0.0,13.85},
+	{203,119,83,-13.93,2.23,-13.94,-10.86,2.23,13.92,-10.86,2.23,-13.94},
+	{203,119,83,-10.86,2.23,13.92,-13.93,2.23,-13.94,-13.93,2.23,13.92},
+	{135,85,66,-13.93,0.0,13.92,-10.86,0.0,-13.94,-10.86,0.0,13.92},
+	{135,85,66,-10.86,0.0,-13.94,-13.93,0.0,13.92,-13.93,0.0,-13.94},
+	{203,119,83,-13.93,2.23,-13.94,-10.86,2.23,13.92,-10.86,2.23,-13.94},
+	{203,119,83,-10.86,2.23,13.92,-13.93,2.23,-13.94,-13.93,2.23,13.92},
+	{135,85,66,-13.93,0.0,13.92,-10.86,0.0,-13.94,-10.86,0.0,13.92},
+	{135,85,66,-10.86,0.0,-13.94,-13.93,0.0,13.92,-13.93,0.0,-13.94},
+	{203,119,83,10.87,2.23,-13.94,13.93,2.23,13.92,13.93,2.23,-13.94},
+	{203,119,83,13.93,2.23,13.92,10.87,2.23,-13.94,10.87,2.23,13.92},
+	{135,85,66,10.87,0.0,13.92,13.93,0.0,-13.94,13.93,0.0,13.92},
+	{135,85,66,13.93,0.0,-13.94,10.87,0.0,13.92,10.87,0.0,-13.94},
+	{203,119,83,10.87,2.23,-13.94,13.93,2.23,13.92,13.93,2.23,-13.94},
+	{203,119,83,13.93,2.23,13.92,10.87,2.23,-13.94,10.87,2.23,13.92},
+	{135,85,66,10.87,0.0,13.92,13.93,0.0,-13.94,13.93,0.0,13.92},
+	{135,85,66,13.93,0.0,-13.94,10.87,0.0,13.92,10.87,0.0,-13.94},
+}
+
+MeshData.Crate = {
+	{144,87,65,-1.73,0.0,2.1,1.73,0.0,-2.1,1.73,0.0,2.1},
+	{144,87,65,1.73,0.0,-2.1,-1.73,0.0,2.1,-1.73,0.0,-2.1},
+	{162,92,65,-1.73,0.49,-2.1,1.73,0.49,2.1,1.73,0.49,-2.1},
+	{162,92,65,1.73,0.49,2.1,-1.73,0.49,-2.1,-1.73,0.49,2.1},
+	{144,87,65,-1.73,0.0,2.1,1.73,0.0,-2.1,1.73,0.0,2.1},
+	{144,87,65,1.73,0.0,-2.1,-1.73,0.0,2.1,-1.73,0.0,-2.1},
+	{162,92,65,-1.73,0.49,-2.1,1.73,0.49,2.1,1.73,0.49,-2.1},
+	{162,92,65,1.73,0.49,2.1,-1.73,0.49,-2.1,-1.73,0.49,2.1},
+	{159,91,65,-1.24,1.94,1.61,-1.24,0.49,-1.61,-1.24,1.94,-1.61},
+	{147,88,65,-1.24,0.49,-1.61,-1.24,1.94,1.61,-1.24,0.49,1.61},
+	{147,88,65,-1.48,0.49,1.61,-1.48,1.94,-1.61,-1.48,0.49,-1.61},
+	{159,91,65,-1.48,1.94,-1.61,-1.48,0.49,1.61,-1.48,1.94,1.61},
+	{159,91,65,1.48,1.94,1.61,1.48,0.49,-1.61,1.48,1.94,-1.61},
+	{147,88,65,1.48,0.49,-1.61,1.48,1.94,1.61,1.48,0.49,1.61},
+	{147,88,65,1.24,0.49,1.61,1.24,1.94,-1.61,1.24,0.49,-1.61},
+	{159,91,65,1.24,1.94,-1.61,1.24,0.49,1.61,1.24,1.94,1.61},
+	{159,91,65,-1.24,1.94,1.61,-1.24,0.49,-1.61,-1.24,1.94,-1.61},
+	{147,88,65,-1.24,0.49,-1.61,-1.24,1.94,1.61,-1.24,0.49,1.61},
+	{147,88,65,-1.48,0.49,1.61,-1.48,1.94,-1.61,-1.48,0.49,-1.61},
+	{159,91,65,-1.48,1.94,-1.61,-1.48,0.49,1.61,-1.48,1.94,1.61},
+}
+
+MeshData.Barrel = {
+	{152,159,191,1.2,0.63,1.2,-0.0,0.63,-1.7,-0.0,0.63,1.7},
+	{174,182,218,1.2,1.89,1.2,-0.0,1.89,-1.7,-0.0,1.89,1.7},
+	{152,159,191,1.2,0.63,1.2,-0.0,0.63,-1.7,-0.0,0.63,1.7},
+	{174,182,218,1.2,1.89,1.2,-0.0,1.89,-1.7,-0.0,1.89,1.7},
+	{142,148,178,1.2,0.0,-1.2,-0.0,0.0,1.7,-0.0,0.0,-1.7},
+	{163,170,204,1.2,1.26,-1.2,-0.0,1.26,1.7,-0.0,1.26,-1.7},
+	{142,148,178,1.2,0.0,-1.2,-0.0,0.0,1.7,-0.0,0.0,-1.7},
+	{163,170,204,1.2,1.26,-1.2,-0.0,1.26,1.7,-0.0,1.26,-1.7},
+	{142,148,178,-0.0,0.0,-1.7,-0.0,0.0,1.7,-1.2,0.0,1.2},
+	{152,159,191,-0.0,0.63,1.7,-0.0,0.63,-1.7,-1.2,0.63,-1.2},
+	{174,182,218,-0.0,1.89,1.7,-0.0,1.89,-1.7,-1.2,1.89,-1.2},
+	{163,170,204,-0.0,1.26,-1.7,-0.0,1.26,1.7,-1.2,1.26,1.2},
+	{142,148,178,-0.0,0.0,-1.7,-0.0,0.0,1.7,-1.2,0.0,1.2},
+	{152,159,191,-0.0,0.63,1.7,-0.0,0.63,-1.7,-1.2,0.63,-1.2},
+	{174,182,218,-0.0,1.89,1.7,-0.0,1.89,-1.7,-1.2,1.89,-1.2},
+	{163,170,204,-0.0,1.26,-1.7,-0.0,1.26,1.7,-1.2,1.26,1.2},
+	{142,148,178,1.2,0.0,-1.2,1.2,0.0,1.2,-0.0,0.0,1.7},
+	{152,159,191,1.2,0.63,1.2,1.2,0.63,-1.2,-0.0,0.63,-1.7},
+	{174,182,218,1.2,1.89,1.2,1.2,1.89,-1.2,-0.0,1.89,-1.7},
+	{163,170,204,1.2,1.26,-1.2,1.2,1.26,1.2,-0.0,1.26,1.7},
+}
+
+MeshData.Rocks = {
+	{105,106,127,5.69,0.0,0.11,0.11,0.0,-1.54,2.22,0.0,-3.55},
+	{105,106,127,5.69,0.0,0.11,0.11,0.0,-1.54,2.22,0.0,-3.55},
+	{105,106,127,5.69,0.0,0.11,0.79,0.0,1.29,0.11,0.0,-1.54},
+	{105,106,127,5.69,0.0,0.11,0.79,0.0,1.29,0.11,0.0,-1.54},
+	{119,121,143,1.13,0.0,2.31,-2.19,0.0,-1.49,0.0,0.0,-3.4},
+	{119,121,143,1.13,0.0,2.31,-2.19,0.0,-1.49,0.0,0.0,-3.4},
+	{111,113,134,-1.04,0.0,-1.65,0.21,0.0,3.24,-2.61,0.0,3.95},
+	{111,113,134,-1.04,0.0,-1.65,0.21,0.0,3.24,-2.61,0.0,3.95},
+	{119,121,143,1.13,0.0,2.31,0.0,0.0,-3.4,2.76,0.0,-2.46},
+	{119,121,143,1.13,0.0,2.31,0.0,0.0,-3.4,2.76,0.0,-2.46},
+	{111,113,134,-1.04,0.0,-1.65,-2.61,0.0,3.95,-4.64,0.0,1.87},
+	{111,113,134,-1.04,0.0,-1.65,-2.61,0.0,3.95,-4.64,0.0,1.87},
+	{111,113,134,0.12,3.55,0.66,0.21,0.0,3.24,1.0,0.0,0.44},
+	{111,113,134,0.12,3.55,0.66,0.21,0.0,3.24,1.0,0.0,0.44},
+	{111,113,134,-4.64,0.0,1.87,-3.23,3.55,-0.29,-3.86,0.0,-0.93},
+	{111,113,134,-4.64,0.0,1.87,-3.23,3.55,-0.29,-3.86,0.0,-0.93},
+	{111,113,134,-0.42,3.55,2.59,-2.61,0.0,3.95,0.21,0.0,3.24},
+	{111,113,134,-0.42,3.55,2.59,-2.61,0.0,3.95,0.21,0.0,3.24},
+	{111,113,134,-1.28,3.55,-0.78,1.0,0.0,0.44,-1.04,0.0,-1.65},
+	{111,113,134,-1.28,3.55,-0.78,1.0,0.0,0.44,-1.04,0.0,-1.65},
+	{111,113,134,-2.37,3.55,3.09,-4.64,0.0,1.87,-2.61,0.0,3.95},
+	{111,113,134,-2.37,3.55,3.09,-4.64,0.0,1.87,-2.61,0.0,3.95},
+	{111,113,134,-3.23,3.55,-0.29,-1.04,0.0,-1.65,-3.86,0.0,-0.93},
+	{111,113,134,-3.23,3.55,-0.29,-1.04,0.0,-1.65,-3.86,0.0,-0.93},
+	{108,109,130,-4.38,0.0,-1.44,-4.14,0.0,3.15,-6.19,0.0,2.11},
+	{108,109,130,-4.38,0.0,-1.44,-4.14,0.0,3.15,-6.19,0.0,2.11},
+	{105,106,127,0.06,0.0,-4.82,-1.76,0.0,-0.59,-3.13,0.0,-2.44},
+	{105,106,127,0.06,0.0,-4.82,-1.76,0.0,-0.59,-3.13,0.0,-2.44},
+}
+
+MeshData.Tower = {
+	{174,182,218,1.42,8.37,3.15,1.42,8.37,-4.95,-1.93,8.37,-4.95},
+	{174,182,218,1.42,8.37,3.15,-1.93,8.37,-4.95,-1.93,8.37,3.15},
+	{152,159,191,1.42,6.94,-4.95,1.42,6.94,3.15,-1.93,6.94,3.15},
+	{152,159,191,1.42,6.94,-4.95,-1.93,6.94,3.15,-1.93,6.94,-4.95},
+	{174,182,218,1.42,8.37,3.15,1.42,8.37,-4.95,-1.93,8.37,-4.95},
+	{174,182,218,1.42,8.37,3.15,-1.93,8.37,-4.95,-1.93,8.37,3.15},
+	{152,159,191,1.42,6.94,-4.95,1.42,6.94,3.15,-1.93,6.94,3.15},
+	{152,159,191,1.42,6.94,-4.95,-1.93,6.94,3.15,-1.93,6.94,-4.95},
+	{109,110,131,1.37,0.0,-4.83,1.37,0.0,3.02,-1.88,0.0,3.02},
+	{109,110,131,1.37,0.0,-4.83,-1.88,0.0,3.02,-1.88,0.0,-4.83},
+	{109,110,131,1.37,0.0,-4.83,1.37,0.0,3.02,-1.88,0.0,3.02},
+	{109,110,131,1.37,0.0,-4.83,-1.88,0.0,3.02,-1.88,0.0,-4.83},
+	{174,182,218,-1.93,8.37,3.15,-1.93,8.37,-4.95,-4.31,8.37,-2.58},
+	{152,159,191,-1.93,6.94,-4.95,-1.93,6.94,3.15,-4.31,6.94,0.78},
+	{174,182,218,-1.93,8.37,3.15,-1.93,8.37,-4.95,-4.31,8.37,-2.58},
+	{152,159,191,-1.93,6.94,-4.95,-1.93,6.94,3.15,-4.31,6.94,0.78},
+	{174,182,218,3.79,8.37,0.78,1.42,8.37,-4.95,1.42,8.37,3.15},
+	{152,159,191,3.79,6.94,-2.58,1.42,6.94,3.15,1.42,6.94,-4.95},
+	{174,182,218,3.79,8.37,0.78,1.42,8.37,-4.95,1.42,8.37,3.15},
+	{152,159,191,3.79,6.94,-2.58,1.42,6.94,3.15,1.42,6.94,-4.95},
+	{109,110,131,-1.88,0.0,-4.83,-1.88,0.0,3.02,-4.18,0.0,0.72},
+	{109,110,131,-1.88,0.0,-4.83,-1.88,0.0,3.02,-4.18,0.0,0.72},
+	{109,110,131,3.67,0.0,-2.53,1.37,0.0,3.02,1.37,0.0,-4.83},
+	{109,110,131,3.67,0.0,-2.53,1.37,0.0,3.02,1.37,0.0,-4.83},
+	{119,122,143,1.1,15.96,2.38,1.1,15.96,-4.18,-1.62,15.96,-4.18},
+	{119,122,143,1.1,15.96,2.38,-1.62,15.96,-4.18,-1.62,15.96,2.38},
+	{119,122,143,1.1,15.96,2.38,1.1,15.96,-4.18,-1.62,15.96,-4.18},
+	{119,122,143,1.1,15.96,2.38,-1.62,15.96,-4.18,-1.62,15.96,2.38},
+	{152,159,191,-1.78,10.61,-4.58,1.27,5.31,-4.58,-1.78,5.31,-4.58},
+	{163,170,204,1.27,5.31,-4.58,-1.78,10.61,-4.58,1.27,10.61,-4.58},
+	{163,170,204,3.42,10.61,0.62,3.42,5.31,-2.42,3.42,10.61,-2.42},
+	{152,159,191,3.42,5.31,-2.42,3.42,10.61,0.62,3.42,5.31,0.62},
+	{152,159,191,1.27,10.61,2.77,-1.78,5.31,2.77,1.27,5.31,2.77},
+	{163,170,204,-1.78,5.31,2.77,1.27,10.61,2.77,-1.78,10.61,2.77},
+	{152,159,191,-3.93,5.31,0.62,-3.93,10.61,-2.42,-3.93,5.31,-2.42},
+	{163,170,204,-3.93,10.61,-2.42,-3.93,5.31,0.62,-3.93,10.61,0.62},
+}
+
+MeshData.Wreck = {
+	{204,120,84,4.12,2.7,-6.74,4.12,6.85,-4.15,4.12,2.7,-0.59},
+	{204,120,84,4.12,2.7,-6.74,4.12,6.85,-4.15,4.12,2.7,-0.59},
+	{229,141,100,-0.61,3.94,10.9,-1.38,3.94,2.78,-4.18,3.94,5.3},
+	{229,141,100,-0.61,3.94,10.9,-1.38,3.94,2.78,-4.18,3.94,5.3},
+	{229,141,100,4.12,3.94,5.3,1.52,3.94,2.58,0.55,3.94,10.9},
+	{229,141,100,4.12,3.94,5.3,1.52,3.94,2.58,0.55,3.94,10.9},
+	{234,145,104,2.25,0.0,-5.7,-2.32,0.0,-0.59,-2.32,0.0,-5.7},
+	{234,145,104,-2.32,0.0,-0.59,2.25,0.0,-5.7,2.25,0.0,-0.59},
+	{234,145,104,2.25,0.0,-5.7,-2.32,0.0,-0.59,-2.32,0.0,-5.7},
+	{234,145,104,-2.32,0.0,-0.59,2.25,0.0,-5.7,2.25,0.0,-0.59},
+	{229,141,100,0.55,3.94,10.9,1.32,3.94,2.78,-1.38,3.94,2.78},
+	{229,141,100,0.55,3.94,10.9,1.32,3.94,2.78,-1.38,3.94,2.78},
+	{200,117,81,-4.18,3.94,-6.74,-4.18,2.7,-0.59,-4.18,6.85,-4.15},
+	{200,117,81,-4.18,3.94,-6.74,-4.18,2.7,-0.59,-4.18,6.85,-4.15},
+	{234,145,104,-2.32,0.0,-0.59,1.16,0.0,5.3,-2.32,0.0,5.3},
+	{234,145,104,-2.32,0.0,-0.59,1.16,0.0,5.3,-2.32,0.0,5.3},
+	{234,145,104,1.69,6.85,-1.96,-1.76,6.85,-7.78,-1.76,6.85,-1.96},
+	{234,145,104,1.69,6.85,-1.96,-1.76,6.85,-7.78,-1.76,6.85,-1.96},
+	{229,141,100,-4.18,3.94,5.3,-1.59,3.94,2.58,-4.18,3.94,-1.96},
+	{229,141,100,-4.18,3.94,5.3,-1.59,3.94,2.58,-4.18,3.94,-1.96},
+	{229,141,100,4.12,3.94,-1.96,1.52,3.94,-0.12,4.12,3.94,5.3},
+	{229,141,100,4.12,3.94,-1.96,1.52,3.94,-0.12,4.12,3.94,5.3},
+	{234,145,104,2.25,0.0,3.42,-2.32,0.0,-0.59,2.25,0.0,-0.59},
+	{234,145,104,2.25,0.0,3.42,-2.32,0.0,-0.59,2.25,0.0,-0.59},
+	{230,142,101,-2.32,0.0,5.3,0.96,0.12,5.65,0.55,1.85,10.9},
+	{230,142,101,-2.32,0.0,5.3,0.96,0.12,5.65,0.55,1.85,10.9},
+	{152,89,65,4.53,2.62,0.76,-3.91,0.79,0.76,-4.6,2.62,0.76},
+	{152,89,65,-3.91,0.79,2.58,4.53,2.62,2.58,-4.6,2.62,2.58},
+	{152,89,65,4.53,2.62,0.76,-3.91,0.79,0.76,-4.6,2.62,0.76},
+	{152,89,65,-3.91,0.79,2.58,4.53,2.62,2.58,-4.6,2.62,2.58},
+	{218,132,93,3.49,1.04,-5.7,-4.18,2.7,-6.74,4.12,2.7,-6.74},
+	{218,132,93,3.49,1.04,-5.7,-4.18,2.7,-6.74,4.12,2.7,-6.74},
+	{201,117,82,-4.18,5.4,-7.78,4.12,3.94,-6.74,-4.18,3.94,-6.74},
+	{197,114,79,4.12,3.94,-6.74,-4.18,5.4,-7.78,4.12,5.4,-7.78},
+	{201,117,82,-4.18,5.4,-7.78,4.12,3.94,-6.74,-4.18,3.94,-6.74},
+	{197,114,79,4.12,3.94,-6.74,-4.18,5.4,-7.78,4.12,5.4,-7.78},
+}
+
+MeshData.Column = {
+	{184,226,232,-2.13,0.0,2.11,2.07,0.0,-2.09,2.07,0.0,2.11},
+	{184,226,232,2.07,0.0,-2.09,-2.13,0.0,2.11,-2.13,0.0,-2.09},
+	{154,181,186,-0.87,10.5,-1.11,0.81,3.5,-1.11,-0.87,3.5,-1.11},
+	{154,181,186,0.81,3.5,-1.11,-0.87,10.5,-1.11,0.81,10.5,-1.11},
+	{154,181,186,-1.15,3.5,0.85,-1.15,10.5,-0.83,-1.15,3.5,-0.83},
+	{154,181,186,-1.15,10.5,-0.83,-1.15,3.5,0.85,-1.15,10.5,0.85},
+	{154,181,186,1.09,3.5,-0.83,1.09,10.5,0.85,1.09,3.5,0.85},
+	{154,181,186,0.81,10.5,1.13,-0.87,3.5,1.13,0.81,3.5,1.13},
+	{154,181,186,-0.87,3.5,1.13,0.81,10.5,1.13,-0.87,10.5,1.13},
+	{184,226,232,-1.57,14.0,-1.53,1.51,14.0,1.55,1.51,14.0,-1.53},
+	{184,226,232,1.51,14.0,1.55,-1.57,14.0,-1.53,-1.57,14.0,1.55},
+	{186,176,150,-1.57,11.2,-1.53,1.51,11.2,1.55,1.51,11.2,-1.53},
+	{186,176,150,1.51,11.2,1.55,-1.57,11.2,-1.53,-1.57,11.2,1.55},
+	{184,226,232,-2.13,2.24,-2.09,2.07,0.0,-2.09,-2.13,0.0,-2.09},
+	{184,226,232,2.07,0.0,-2.09,-2.13,2.24,-2.09,2.07,2.24,-2.09},
+	{184,226,232,2.07,2.24,2.11,-2.13,0.0,2.11,2.07,0.0,2.11},
+	{184,226,232,-2.13,0.0,2.11,2.07,2.24,2.11,-2.13,2.24,2.11},
+	{184,226,232,-2.13,0.0,2.11,-2.13,2.24,-2.09,-2.13,0.0,-2.09},
+	{184,226,232,-2.13,2.24,-2.09,-2.13,0.0,2.11,-2.13,2.24,2.11},
+	{184,226,232,2.07,2.24,2.11,2.07,0.0,-2.09,2.07,2.24,-2.09},
+	{184,226,232,2.07,0.0,-2.09,2.07,2.24,2.11,2.07,0.0,2.11},
+	{184,226,232,2.07,13.44,2.11,-2.13,11.76,2.11,2.07,11.76,2.11},
+	{184,226,232,-2.13,11.76,2.11,2.07,13.44,2.11,-2.13,13.44,2.11},
+	{184,226,232,-2.13,13.44,-2.09,2.07,11.76,-2.09,-2.13,11.76,-2.09},
+}
+
+MeshData.TallRock = {
+	{110,124,112,-1.94,0.0,-3.5,-1.94,0.0,4.5,-5.4,0.0,2.5},
+	{226,131,87,1.11,5.86,-3.24,4.13,0.0,-1.98,1.11,0.0,-3.73},
+	{226,131,87,1.11,0.0,3.25,3.93,2.79,1.39,1.11,5.86,2.76},
+	{226,131,87,4.13,0.0,-1.98,1.11,5.86,-3.24,3.71,5.86,-1.74},
+	{110,124,112,-0.61,0.0,-2.73,0.68,0.0,3.0,-1.94,0.0,4.5},
+	{226,131,87,1.11,0.0,-3.73,-1.23,1.11,-2.29,1.11,5.86,-3.24},
+	{110,124,112,4.13,0.0,-1.98,2.99,0.0,2.16,1.11,0.0,-3.73},
+	{110,124,112,-1.94,0.0,-3.5,-5.4,0.0,2.5,-5.4,0.0,-1.5},
+	{110,124,112,1.11,0.0,-3.73,2.99,0.0,2.16,1.11,0.0,3.25},
+	{226,131,87,-1.78,1.82,1.43,1.11,5.86,2.76,-1.49,5.86,1.26},
+	{110,124,112,1.11,0.0,-3.73,0.68,0.0,3.0,-0.61,0.0,-2.73},
+	{226,131,87,0.9,8.18,0.35,0.38,12.0,-2.21,0.11,8.18,-2.39},
+	{110,124,112,-0.61,0.0,-2.73,-1.94,0.0,4.5,-1.94,0.0,-3.5},
+	{226,131,87,1.22,12.0,-2.69,3.35,8.18,-1.68,1.11,8.18,-2.97},
+	{226,131,87,3.07,12.0,-0.55,0.9,8.18,0.35,3.35,8.18,-0.39},
+	{226,131,87,1.11,5.86,-3.24,-1.71,2.75,-1.87,-1.49,5.86,-1.74},
+	{226,131,87,1.11,5.86,2.76,3.93,2.79,1.39,3.71,5.86,1.26},
+	{226,131,87,0.38,12.0,-2.21,0.9,8.18,0.35,1.04,12.0,0.07},
+	{226,131,87,4.13,0.0,-0.91,3.71,5.86,-1.74,3.71,5.86,-0.24},
+	{226,131,87,4.74,2.79,0.3,6.44,0.0,1.88,5.65,0.0,-0.91},
+	{226,131,87,3.35,8.18,-1.68,1.22,12.0,-2.69,3.07,12.0,-1.62},
+	{226,131,87,5.05,2.79,1.39,4.27,0.0,3.44,6.44,0.0,1.88},
+	{226,131,87,0.9,8.18,0.35,3.07,12.0,-0.55,1.04,12.0,0.07},
+	{110,124,112,4.27,0.0,3.44,5.65,0.0,-0.91,6.44,0.0,1.88},
+}
+
+MeshData.Beach = {
+	{245,215,187,-2.07,0.0,-5.51,-1.93,0.0,6.6,-5.49,0.0,4.98},
+	{245,215,187,5.83,0.0,-7.67,5.2,0.0,4.89,2.73,0.0,-7.67},
+	{245,215,187,2.73,0.0,-7.67,4.3,0.0,6.92,2.24,0.0,6.92},
+	{245,215,187,2.68,1.66,4.72,3.24,1.66,-4.41,-0.1,1.66,-2.48},
+	{245,215,187,-4.34,0.0,-4.44,-5.49,0.0,4.98,-7.43,0.0,-4.44},
+	{245,215,187,-1.13,1.66,5.0,-1.88,1.66,-3.28,-4.45,1.66,4.54},
+	{245,215,187,3.81,1.66,4.72,6.08,1.66,-2.77,3.24,1.66,-4.41},
+	{245,215,187,-0.14,0.0,-3.42,0.83,0.0,4.62,-1.93,0.0,6.6},
+	{245,215,187,-4.45,1.66,4.54,-3.9,1.66,-3.09,-6.79,1.66,-1.02},
+	{245,215,187,2.73,0.0,-7.67,5.2,0.0,4.89,4.3,0.0,6.92},
+	{245,215,187,2.73,0.0,-7.67,2.24,0.0,6.92,1.53,0.0,-4.38},
+	{245,215,187,-0.14,0.0,-3.42,-1.93,0.0,6.6,-1.6,0.0,-4.08},
+	{245,215,187,1.34,0.0,4.91,-0.14,0.0,-3.42,1.53,0.0,-4.38},
+	{245,215,187,-4.45,1.66,4.54,-1.88,1.66,-3.28,-3.9,1.66,-3.09},
+	{245,215,187,3.81,1.66,4.72,7.34,1.66,-0.59,6.08,1.66,-2.77},
+	{245,215,187,-1.13,1.66,5.0,-0.1,1.66,-2.48,-1.88,1.66,-3.28},
+	{245,215,187,-2.07,0.0,-5.51,-5.49,0.0,4.98,-3.38,0.0,-5.51},
+	{245,215,187,0.78,1.66,3.62,-0.1,1.66,-2.48,-1.13,1.66,5.0},
+	{245,215,187,-7.43,0.0,-4.44,-5.49,0.0,4.98,-6.8,0.0,4.98},
+	{245,215,187,6.51,0.0,-3.49,5.2,0.0,4.89,5.83,0.0,-7.67},
+}
+
+return MeshData
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+<Item class="ModuleScript" referent="RBX4">
+<Properties>
+<string name="Name">MeshBuild</string>
+<ProtectedString name="Source"><![CDATA[-- Turns baked triangles into wedge models. Two wedges make one triangle,
+-- which is how a mesh gets into a place with no uploaded MeshId.
+
+local MeshData = require(script.Parent:WaitForChild("MeshData"))
+
+local MeshBuild = {}
+local templates = {}
+
+local function wedge(parent: Instance, color: Color3)
+	local part = Instance.new("WedgePart")
+	part.Name = "Tri"
+	part.Anchored = true
+	part.CanCollide = false
+	part.CanTouch = false
+	part.CanQuery = false
+	part.CastShadow = false
+	part.Material = Enum.Material.SmoothPlastic
+	part.Color = color
+	part.TopSurface = Enum.SurfaceType.Smooth
+	part.BottomSurface = Enum.SurfaceType.Smooth
+	part.Parent = parent
+	return part
+end
+
+local function triangle(parent: Instance, a: Vector3, b: Vector3, c: Vector3, color: Color3)
+	local ab, ac, bc = b - a, c - a, c - b
+	local abd, acd, bcd = ab:Dot(ab), ac:Dot(ac), bc:Dot(bc)
+	if abd > acd and abd > bcd then
+		c, a = a, c
+	elseif acd > bcd and acd > abd then
+		a, b = b, a
+	end
+	ab, ac, bc = b - a, c - a, c - b
+	local right = ac:Cross(ab)
+	if right.Magnitude < 1e-4 then
+		return
+	end
+	right = right.Unit
+	local up = bc:Cross(right)
+	if up.Magnitude < 1e-4 then
+		return
+	end
+	up = up.Unit
+	local back = bc.Unit
+	local height = math.abs(ab:Dot(up))
+	if height < 0.04 then
+		return
+	end
+	local w1 = wedge(parent, color)
+	w1.Size = Vector3.new(0.2, height, math.max(0.05, math.abs(ab:Dot(back))))
+	w1.CFrame = CFrame.fromMatrix((a + b) / 2, right, up, back)
+	local w2 = wedge(parent, color)
+	w2.Size = Vector3.new(0.2, height, math.max(0.05, math.abs(ac:Dot(back))))
+	w2.CFrame = CFrame.fromMatrix((a + c) / 2, -right, up, -back)
+end
+
+local function template(name: string): Model
+	local cached = templates[name]
+	if cached then
+		return cached
+	end
+	local rows = MeshData[name]
+	if not rows then
+		error("missing mesh " .. name)
+	end
+	local model = Instance.new("Model")
+	model.Name = name
+	for _, row in rows do
+		local color = Color3.fromRGB(row[1], row[2], row[3])
+		local a = Vector3.new(row[4], row[5], row[6])
+		local b = Vector3.new(row[7], row[8], row[9])
+		local c = Vector3.new(row[10], row[11], row[12])
+		triangle(model, a, b, c, color)
+	end
+	model.WorldPivot = CFrame.new()
+	local storage = game:GetService("ServerStorage")
+	local folder = storage:FindFirstChild("TideMeshes")
+	if not folder then
+		folder = Instance.new("Folder")
+		folder.Name = "TideMeshes"
+		folder.Parent = storage
+	end
+	model.Parent = folder
+	templates[name] = model
+	return model
+end
+
+function MeshBuild.clone(name: string): Model
+	return template(name):Clone()
+end
+
+return MeshBuild
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+<Item class="ModuleScript" referent="RBX5">
+<Properties>
+<string name="Name">Structures</string>
+<ProtectedString name="Source"><![CDATA[-- Kenney structures dropped into the zones: docks, crates, rocks, a tower, a wreck.
+-- They sit on the sand or on the waterline. The wave script does not move them.
+
+local Config = require(game:GetService("ReplicatedStorage"):WaitForChild("Config"))
+local MeshBuild = require(script.Parent:WaitForChild("MeshBuild"))
+
+local Structures = {}
+
+-- x is world X. z is added to the zone start. on = "floor" or "surface".
+local PLACED = {
+	{ mesh = "Dock", zone = 1, x = -40, z = 36, on = "surface", lift = -1, yaw = 0.4 },
+	{ mesh = "Crate", zone = 1, x = 14, z = 8, on = "surface", lift = 0, yaw = 0.6 },
+	{ mesh = "Barrel", zone = 1, x = 18, z = 14, on = "surface", lift = 0, yaw = 1.2 },
+	{ mesh = "Beach", zone = 1, x = 24, z = 4, on = "surface", lift = -0.4, yaw = 0.2 },
+	{ mesh = "Rocks", zone = 2, x = -24, z = 48, on = "floor", lift = 0, yaw = 0.8 },
+	{ mesh = "TallRock", zone = 2, x = 20, z = 90, on = "floor", lift = 0, yaw = 1.4 },
+	{ mesh = "Crate", zone = 2, x = 36, z = 30, on = "floor", lift = 0, yaw = 0.3 },
+	{ mesh = "Column", zone = 3, x = -16, z = 60, on = "floor", lift = 0, yaw = 0 },
+	{ mesh = "Rocks", zone = 3, x = 28, z = 110, on = "floor", lift = 0, yaw = 2.1 },
+	{ mesh = "Column", zone = 4, x = 10, z = 70, on = "floor", lift = 0, yaw = 0.5 },
+	{ mesh = "Wreck", zone = 4, x = -18, z = 40, on = "floor", lift = 0, yaw = 1.1 },
+	{ mesh = "Tower", zone = 5, x = 0, z = 80, on = "floor", lift = 0, yaw = 0.3 },
+	{ mesh = "Rocks", zone = 5, x = -30, z = 36, on = "floor", lift = 0, yaw = 0.9 },
+	{ mesh = "TallRock", zone = 5, x = 26, z = 120, on = "floor", lift = 0, yaw = 1.7 },
+}
+
+function Structures.start()
+	local parent = workspace:FindFirstChild("TideWorld") or workspace
+	local folder = Instance.new("Folder")
+	folder.Name = "TideStructures"
+	folder.Parent = parent
+	for _, item in PLACED do
+		local zone = Config.Zones[item.zone]
+		local _center, z0 = Config.zoneBounds(item.zone)
+		local y = (if item.on == "floor" then zone.floorY else Config.SurfaceY) + item.lift
+		local model = MeshBuild.clone(item.mesh)
+		model.Name = item.mesh
+		model:PivotTo(CFrame.new(item.x, y, z0 + item.z) * CFrame.Angles(0, item.yaw, 0))
+		model.Parent = folder
+	end
+end
+
+return Structures
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+<Item class="ModuleScript" referent="RBX6">
+<Properties>
+<string name="Name">Swarm</string>
+<ProtectedString name="Source"><![CDATA[-- Schools of Quaternius fish. Classic boids, plus the live wave surface
+-- so the school rises and falls with the water instead of swimming through a flat line.
+
+local RunService = game:GetService("RunService")
+
+local Config = require(game:GetService("ReplicatedStorage"):WaitForChild("Config"))
+local Waves = require(game:GetService("ReplicatedStorage"):WaitForChild("Waves"))
+local MeshBuild = require(script.Parent:WaitForChild("MeshBuild"))
+
+local Swarm = {}
+
+local SCHOOLS = {
+	{ mesh = "Fish1", zone = 1, count = 8, speed = 11, dive = 5 },
+	{ mesh = "Fish2", zone = 2, count = 7, speed = 12, dive = 7 },
+	{ mesh = "Manta", zone = 2, count = 4, speed = 10, dive = 4 },
+	{ mesh = "Dolphin", zone = 3, count = 6, speed = 16, dive = 9 },
+	{ mesh = "Shark", zone = 4, count = 5, speed = 18, dive = 12 },
+	{ mesh = "Whale", zone = 5, count = 3, speed = 13, dive = 11 },
+}
+
+local function clampSpeed(velocity: Vector3, speed: number): Vector3
+	local mag = velocity.Magnitude
+	if mag < 0.05 then
+		return Vector3.new(0, 0, speed)
+	end
+	if mag > speed then
+		return velocity.Unit * speed
+	end
+	if mag < speed * 0.55 then
+		return velocity.Unit * speed * 0.55
+	end
+	return velocity
+end
+
+function Swarm.start()
+	local folder = Instance.new("Folder")
+	folder.Name = "TideSwarm"
+	folder.Parent = workspace
+
+	local schools = {}
+	for index, spec in SCHOOLS do
+		local zone = Config.Zones[spec.zone]
+		local _center, z0, z1 = Config.zoneBounds(spec.zone)
+		local agents = {}
+		for n = 1, spec.count do
+			local model = MeshBuild.clone(spec.mesh)
+			model.Name = spec.mesh
+			local x = (n - spec.count / 2) * 6
+			local z = z0 + 30 + (n * 17) % math.max(20, z1 - z0 - 40)
+			local y = zone.floorY + 10 + spec.dive
+			local pos = Vector3.new(x, y, z)
+			model:PivotTo(CFrame.new(pos))
+			model.Parent = folder
+			table.insert(agents, {
+				model = model,
+				pos = pos,
+				vel = Vector3.new(0, 0, spec.speed),
+				seed = index * 40 + n * 1.7,
+			})
+		end
+		table.insert(schools, {
+			spec = spec,
+			zone = zone,
+			z0 = z0,
+			z1 = z1,
+			agents = agents,
+		})
+	end
+
+	RunService.Heartbeat:Connect(function(dt)
+		local now = os.clock()
+		local half = Config.Width * 0.5 - 14
+		for _, school in schools do
+			local speed = school.spec.speed
+			for _, agent in school.agents do
+				local pos = agent.pos
+				local sep = Vector3.zero
+				local ali = Vector3.zero
+				local coh = Vector3.zero
+				local count = 0
+				for _, other in school.agents do
+					if other ~= agent then
+						local offset = pos - other.pos
+						local dist = offset.Magnitude
+						if dist < 22 and dist > 0.05 then
+							count += 1
+							if dist < 7 then
+								sep += offset.Unit * ((7 - dist) / 7)
+							end
+							ali += other.vel
+							coh += other.pos
+						end
+					end
+				end
+				local steer = Vector3.zero
+				if count > 0 then
+					ali /= count
+					local center = coh / count
+					steer += sep * 2.2
+					if ali.Magnitude > 0.05 then
+						steer += ali.Unit * 0.8
+					end
+					local toCenter = center - pos
+					if toCenter.Magnitude > 0.05 then
+						steer += toCenter.Unit * 0.55
+					end
+				end
+				local wander = Vector3.new(
+					math.noise(now * 0.25, agent.seed, 0),
+					math.noise(agent.seed, now * 0.2, 3) * 0.35,
+					math.noise(0, agent.seed, now * 0.25)
+				)
+				steer += wander
+				if pos.X > half then
+					steer -= Vector3.xAxis * 2.4
+				elseif pos.X < -half then
+					steer += Vector3.xAxis * 2.4
+				end
+				if pos.Z > school.z1 - 12 then
+					steer -= Vector3.zAxis * 2.4
+				elseif pos.Z < school.z0 + 12 then
+					steer += Vector3.zAxis * 2.4
+				end
+				local surface = Waves.surfaceY(pos.X, pos.Z, now)
+				local targetY = surface - school.spec.dive
+				local floorY = school.zone.floorY + 6
+				if targetY < floorY then
+					targetY = floorY
+				end
+				steer += Vector3.yAxis * math.clamp(targetY - pos.Y, -2, 2)
+				local vel = clampSpeed(agent.vel + steer * dt * 6, speed)
+				agent.vel = vel
+				agent.pos = pos + vel * dt
+				local look = agent.pos + vel
+				local wiggle = math.sin(now * 6 + agent.seed) * 0.12
+				agent.model:PivotTo(CFrame.lookAt(agent.pos, look) * CFrame.Angles(wiggle, 0, wiggle * 0.4))
+			end
+		end
+	end)
+end
+
+return Swarm
+]]></ProtectedString>
+<bool name="Disabled">false</bool>
+</Properties>
+</Item>
+<Item class="ModuleScript" referent="RBX7">
+<Properties>
 <string name="Name">Data</string>
 <ProtectedString name="Source"><![CDATA[local DataStoreService = game:GetService("DataStoreService")
 local Players = game:GetService("Players")
@@ -3562,7 +4340,7 @@ return Data
 <bool name="Disabled">false</bool>
 </Properties>
 </Item>
-<Item class="ModuleScript" referent="RBX4">
+<Item class="ModuleScript" referent="RBX8">
 <Properties>
 <string name="Name">Pets</string>
 <ProtectedString name="Source"><![CDATA[local HttpService = game:GetService("HttpService")
@@ -3835,7 +4613,7 @@ return Pets
 <bool name="Disabled">false</bool>
 </Properties>
 </Item>
-<Item class="ModuleScript" referent="RBX5">
+<Item class="ModuleScript" referent="RBX9">
 <Properties>
 <string name="Name">Pearls</string>
 <ProtectedString name="Source"><![CDATA[local Players = game:GetService("Players")
@@ -3995,7 +4773,7 @@ return Pearls
 <bool name="Disabled">false</bool>
 </Properties>
 </Item>
-<Item class="ModuleScript" referent="RBX6">
+<Item class="ModuleScript" referent="RBX10">
 <Properties>
 <string name="Name">Hatch</string>
 <ProtectedString name="Source"><![CDATA[local Players = game:GetService("Players")
@@ -4206,30 +4984,30 @@ return Hatch
 </Item>
 </Item>
 </Item>
-<Item class="ServerStorage" referent="RBX110">
+<Item class="ServerStorage" referent="RBX114">
 <Properties>
 <string name="Name">ServerStorage</string>
 </Properties>
 </Item>
-<Item class="StarterGui" referent="RBX111">
+<Item class="StarterGui" referent="RBX115">
 <Properties>
 <string name="Name">StarterGui</string>
 </Properties>
 </Item>
-<Item class="StarterPack" referent="RBX112">
+<Item class="StarterPack" referent="RBX116">
 <Properties>
 <string name="Name">StarterPack</string>
 </Properties>
 </Item>
-<Item class="StarterPlayer" referent="RBX15">
+<Item class="StarterPlayer" referent="RBX19">
 <Properties>
 <string name="Name">StarterPlayer</string>
 </Properties>
-<Item class="StarterPlayerScripts" referent="RBX14">
+<Item class="StarterPlayerScripts" referent="RBX18">
 <Properties>
 <string name="Name">StarterPlayerScripts</string>
 </Properties>
-<Item class="LocalScript" referent="RBX12">
+<Item class="LocalScript" referent="RBX16">
 <Properties>
 <string name="Name">SwimClient</string>
 <ProtectedString name="Source"><![CDATA[local CollectionService = game:GetService("CollectionService")
@@ -4475,7 +5253,7 @@ end)
 <bool name="Disabled">false</bool>
 </Properties>
 </Item>
-<Item class="LocalScript" referent="RBX13">
+<Item class="LocalScript" referent="RBX17">
 <Properties>
 <string name="Name">UIClient</string>
 <ProtectedString name="Source"><![CDATA[local Players = game:GetService("Players")
@@ -5037,7 +5815,7 @@ refreshHud()
 </Item>
 </Item>
 </Item>
-<Item class="SoundService" referent="RBX113">
+<Item class="SoundService" referent="RBX117">
 <Properties>
 <string name="Name">SoundService</string>
 </Properties>
